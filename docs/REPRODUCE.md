@@ -128,6 +128,32 @@ Outputs under `outputs/latency_audit/`: `results.json`, `future_dependency.csv`,
 they do not measure hardware delay, real streaming output times or per-block
 deadline compliance.
 
+## 6. Check original-window streaming
+
+Added by Mia Lapiere, November 7, 2026.
+
+```bash
+python scripts/validate_streaming.py --threads 1
+```
+
+Requires steps 2 and 3. Takes about a minute. It runs the stateful streamer in
+`scripts/streaming_tse.py` with several push sizes and compares each result
+with whole-file inference that uses the same cached enrollment embedding. Neither
+path applies peak normalization. It also records when each output sample is
+released and the compute time per push. Outputs go to `outputs/streaming/`:
+`results.json`, `streaming_extracted.wav` and `whole_file_raw.wav` (raw float
+audio, so quieter than the normalized `extracted.wav`). The checked-in run is in
+[results/2026-11-07-streaming](../results/2026-11-07-streaming/README.md).
+
+To stream other audio from Python:
+
+```python
+from streaming_tse import StreamingTSE   # with scripts/ on sys.path
+emb = extractor.model.spk_ft.spkemb.compute(enrollment)  # (1, T) at 16 kHz
+streamer = StreamingTSE(extractor.model.eval(), emb)
+out = [streamer.push(block) for block in blocks] + [streamer.flush()]
+```
+
 ## Preserve results and continue
 
 Large models, working audio directories, local environments, and generated

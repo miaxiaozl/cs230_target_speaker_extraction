@@ -14,6 +14,10 @@ Current status: one pretrained CPU example and its English WER scoring are
 working; the future-dependency audit is complete. Streaming, shorter-delay
 frontends, distillation and training have not been implemented or run yet.
 
+Update (Mia Lapiere, November 7, 2026): original-window stateful streaming is
+now implemented and reproduces whole-file inference; see the
+[streaming results](results/2026-11-07-streaming/README.md).
+
 ## Baseline copy
 
 `vendor/wesep-real-tse/` is a complete source snapshot of the official

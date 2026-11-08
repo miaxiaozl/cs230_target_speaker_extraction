@@ -52,6 +52,28 @@ The [reproduction guide](REPRODUCE.md) contains complete setup/run commands.
   hop is also not an 8 ms algorithmic delay. A shorter-delay frontend requires
   design/validation and likely retraining or fine-tuning.
 
+## Streaming update — November 7, 2026 (added by Mia Lapiere)
+
+This section is an addition; the rest of this handoff is unchanged. It covers
+the first part of "Next work" item 1 below.
+
+Original-window stateful streaming is implemented in `scripts/streaming_tse.py`
+and checked by `scripts/validate_streaming.py`. It reuses the unchanged vendored
+modules and weights, carries the time-direction LSTM state, emits raw output
+(no whole-file normalization) and computes the enrollment embedding once.
+
+- Matches whole-file inference to float32 rounding for every push size tested
+  (SNR ≥ 123 dB, including start and end of signal).
+- Output samples are released 24.0–31.9 ms after arriving: 24 ms window
+  lookahead plus up to 8 ms block buffering, confirming the nominal convention.
+- Compute on an M2 Air CPU: median 8.9 ms per 8 ms block (1.11× real time);
+  512-sample (32 ms) pushes run at 0.66× real time. Most time is the across-band
+  `band_comm` LSTM and the 32 mask heads; threads do not help.
+- Still open from item 1: past-only gain control (output is raw). Optional:
+  speed up the per-frame path if real-time 8 ms blocks on a laptop matter.
+
+Details: [streaming results](../results/2026-11-07-streaming/README.md).
+
 ## Not completed
 
 - Stateful streaming inference and measurement of per-block deadlines.
