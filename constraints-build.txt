@@ -1,0 +1,4 @@
+# Older upstream packages still import pkg_resources during wheel builds.
+setuptools==75.8.0
+# Match the runtime NumPy ABI for native extensions such as hdbscan.
+numpy==1.26.4

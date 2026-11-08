@@ -1,0 +1,13 @@
+{
+  "source_repository": "https://github.com/REAL-TSE/wesep-real-tse",
+  "download_url": "https://drive.google.com/uc?export=download&id=1M4UqK2A2EeHmQ0pCevYqBgaYn3RvklgC",
+  "archive": "real-tse-ckpt.zip",
+  "archive_size_bytes": 1048798335,
+  "model": "spk_emb_causal_100",
+  "download_method": "HTTP ranges; extracted only the causal speaker-embedding model",
+  "zip_crc_verified": true,
+  "sha256": {
+    "config.yaml": "80820eb78de6639160f7124d09cbacbc8397e321d8075721e89edb7cec50a0fa",
+    "avg_model.pt": "42b73219eefefcbba4b5da0dcb89dce292359c9f93b1a951c7b6d196da2155b3"
+  }
+}

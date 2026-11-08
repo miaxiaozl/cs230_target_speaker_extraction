@@ -16,3 +16,7 @@ __pycache__/
 *.pt
 *.pth
 *.ckpt
+*.onnx
+*.tar.bz2
+*.tar.gz
+*.zip

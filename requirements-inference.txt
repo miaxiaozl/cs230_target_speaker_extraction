@@ -1,0 +1,23 @@
+# Local CPU inference on Apple Silicon, Python 3.10.
+# Separate from the unchanged upstream training requirements.
+setuptools==75.8.0
+torch==2.7.1
+torchaudio==2.7.1
+numpy==1.26.4
+scipy==1.11.4
+soundfile==0.12.1
+PyYAML==6.0.2
+silero-vad==5.1.2
+kaldiio==2.18.0
+requests==2.32.3
+tqdm==4.67.1
+scikit-learn==1.4.2
+# Imported eagerly by WeSpeaker, including unused frontend/diarization code.
+hdbscan==0.8.37
+umap-learn==0.5.6
+s3prl==0.4.18
+librosa==0.10.1
+openai-whisper==20240930
+transformers==4.51.3
+peft==0.15.2
+wespeaker @ git+https://github.com/wenet-e2e/wespeaker.git@8f53b6485d9f88a207bd17e7f8dba899495ec794

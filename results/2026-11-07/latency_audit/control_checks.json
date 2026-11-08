@@ -1,0 +1,19 @@
+{
+  "scope": "Targeted diagnostic; module dither temporarily disabled only in this process, then restored.",
+  "device": "cpu",
+  "threads": 4,
+  "actual_wrapper_raw_vs_audit_max_abs_difference": 0.0,
+  "actual_wrapper_normalized_vs_audit_max_abs_difference": 0.0,
+  "enrollment_fbank_modules": [
+    {
+      "name": "spk_ft.fbank",
+      "original_dither": 1.0
+    }
+  ],
+  "no_rng_reset_and_dither_disabled": {
+    "max_abs_difference": 0.0,
+    "bit_identical": true
+  },
+  "source_files_or_checkpoint_modified": false,
+  "frozen_gain_note": "The main audit's frozen baseline gain is diagnostic only; it is not a proposed online gain controller."
+}

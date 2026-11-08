@@ -1,0 +1,2 @@
+mixture_utterance,enrolment_speakers_utterance,source,language,total_number_of_speaker,speaker,gender,speaker_ratio,mixture_ratio,enrolment_speakers_duration,mixture_overlap_duration,mixture_duration,ground_truth_transcript
+EN2002d_mixture_590.94_597.38,EN2002a_FEO072_816.53_822.42,AMI,en,3,FEO072,F,0.83,0.81,5.89,5.2,6.44,i mean do we do we care if you know why not w i think you know it would be it would be difficult

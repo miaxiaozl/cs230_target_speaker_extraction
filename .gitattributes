@@ -1,2 +1,3 @@
 # Preserve the upstream snapshot's original bytes, including CRLF files.
 vendor/wesep-real-tse/** -text
+vendor/real-tse-evaluation/** -text

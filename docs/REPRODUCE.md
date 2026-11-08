@@ -1,0 +1,147 @@
+# Reproduce the local baseline, score and audit
+
+Run commands from this repository's root. The verified machine was an M2
+MacBook Air with 16 GB RAM, Python 3.10.22 and four CPU threads. These are local
+CPU instructions; AWS CUDA training needs a separately checked environment.
+
+## 1. Clone and create the environment
+
+```bash
+git clone https://github.com/miaxiaozl/cs230_target_speaker_extraction.git
+cd cs230_target_speaker_extraction
+conda create --name cs230-inference --override-channels -c conda-forge python=3.10 pip -y
+conda activate cs230-inference
+python -m pip install 'pip>=25.3'
+python -m pip install --build-constraint constraints-build.txt -r requirements-inference.txt -r requirements-scoring.txt
+python -m pip check
+```
+
+Use a named environment whose **environment prefix has no spaces**. Older
+native dependencies can fail to compile with Conda prefixes containing spaces.
+On macOS, a working C/C++ toolchain may be needed (Apple Command Line Tools).
+The originally created project-local `.venv` needed separate temporary wheel
+builds for hdbscan and meeteval for this reason; named environments avoid that
+specific path problem. The pinned setuptools build constraint restores the
+`pkg_resources` interface expected by older dependencies, while NumPy is pinned
+to the same ABI for builds and runtime.
+
+The inference requirements adapt older NumPy/SciPy pins for Apple Silicon.
+WeSpeaker is pinned to the upstream-recommended Git revision. Its eager imports
+require several frontend/diarization dependencies even though this experiment
+uses only ECAPA speaker embeddings. Optional ESPnet and deprecated audio-backend
+warnings were observed without preventing these runs.
+
+`requirements-inference.lock.txt` records the earlier inference environment;
+`requirements-scoring.lock.txt` records the combined inference/scoring environment.
+These are macOS arm64 snapshots, not portable AWS GPU lockfiles. Start with the
+direct requirements above on another machine.
+
+For the existing local workspace only, commands can instead use
+`.venv/bin/python` without activating a named environment. Scripts locate the
+project root themselves; no global PYTHONPATH changes are required.
+
+## 2. Download the causal extraction checkpoint
+
+```bash
+python scripts/download_causal_checkpoint.py
+```
+
+This retrieves only `spk_emb_causal_100/config.yaml` and `avg_model.pt` from the
+official archive using resumable HTTP ranges. It verifies ZIP integrity and
+the SHA256 hashes in `configs/spk_emb_causal_100.json`. Existing correct files
+are verified and reused. About 237 MB of compressed checkpoint data is needed;
+the full archive containing all four models is about 1 GB. Downloads and package
+setup took much longer than the actual inference/scoring jobs.
+
+If automatic downloading is unavailable, use the [official archive](https://drive.google.com/uc?export=download&id=1M4UqK2A2EeHmQ0pCevYqBgaYn3RvklgC),
+extract that model folder into `pretrained/`, and rerun the helper to verify it.
+Keep the supplied configuration unchanged. A separate ECAPA checkpoint is not
+needed for this complete-model inference path; training initialization is different.
+
+## 3. Download the pinned REAL-T pair and extract speech
+
+```bash
+python scripts/download_first_example.py
+python scripts/run_local_example.py
+```
+
+The downloader fetches the paired mixture/enrollment WAV files and metadata from
+REAL-T DEV/AMI revision `39ca3b88ffd4ce6078c1d045a3e8711fa2bd2f17`. It verifies
+the original 16 kHz mono audio and expected hashes. Only the selected pair is
+needed; the full dataset is not required for this check.
+
+Outputs:
+
+- `data/real_t_smoke/mixture.wav`, `enrollment.wav`: original audio.
+- `data/real_t_smoke/manifest.json`, `target_transcript.txt`, `dataset_card.md`.
+- `outputs/first_local_baseline/extracted.wav`: target-speaker output.
+- `outputs/first_local_baseline/run.json`: settings, source hashes and timings.
+
+The original run took 2.54 seconds of extraction plus 0.45 seconds for model
+loading; timing varies by machine and startup conditions. This command uses
+whole-file inference and upstream peak normalization, not streaming inference.
+
+## 4. Download English ASR weights and score both audio conditions
+
+```bash
+python vendor/real-tse-evaluation/utils/download_zipformer.py --only en --dest "$PWD/pretrained/asr"
+python scripts/score_local_example.py
+```
+
+The English ASR archive is approximately 310 MB. The official backend prefers
+FP32 encoder/decoder/joiner weights and uses greedy decoding. The scoring script
+calls the unchanged official ASR backend and TER/WER functions. It uses only one
+reference metadata row, avoiding accidental penalties for unprocessed trials.
+
+Outputs are in `outputs/first_local_baseline/scoring/`: `results.json`,
+`summary.csv`, each condition's official `TER.csv` and raw `predicted.csv`.
+The JSON contains normalized reference/hypothesis strings and one minimum-edit
+alignment. Error locations can be ambiguous when words repeat; official error
+counts and WER are the reported scores. The first run produced 13/24 errors for
+the mixture and 1/24 for extraction; the remaining extracted error omits `w`.
+
+The checked-in transcript comparison and evidence from that run are available
+without running anything under [results/2026-11-07](../results/2026-11-07/README.md).
+
+## 5. Run the future-dependency audit and controls
+
+```bash
+python scripts/audit_local_latency.py
+python scripts/check_latency_controls.py
+```
+
+Allow roughly a couple of minutes on the tested laptop. The main audit uses
+the original model and verifier settings, synthetic and real speech inputs,
+multiple hop positions and thresholds. RNG state is held fixed between each
+baseline/perturbed pair. It records the earliest threshold-crossing output
+change, with an explicit no-response case, for raw output and two normalization
+controls. A frozen baseline gain isolates the effect of changing the global
+peak; that frozen gain is diagnostic only, not an online controller.
+
+The second command confirms equivalence to the actual inference wrapper and
+temporarily disables enrollment dither to identify the source of repeatability
+variation. It restores the setting within its process. Neither command edits
+upstream source files, checkpoint files, or the existing extracted audio.
+
+Outputs under `outputs/latency_audit/`: `results.json`, `future_dependency.csv`,
+`control_checks.json` and saved NPZ traces. These measure **future dependence**;
+they do not measure hardware delay, real streaming output times or per-block
+deadline compliance.
+
+## Preserve results and continue
+
+Large models, working audio directories, local environments, and generated
+output are ignored by Git. Compact evidence and the three short example audio
+clips from the completed run are checked in under `results/`.
+Do not overwrite that snapshot with a different run; save later experiments
+under a new clearly identified result directory with their configuration and
+source revisions. Keep final evaluation data out of model tuning/training.
+
+The copied evaluator's optional upstream Git submodules are not initialized;
+their pinned commits are listed in `configs/evaluation_source.json`. They are
+not required by the verified English ASR/WER path. The full upstream CUDA/VAD
+pipeline would need its own setup and validation.
+
+See [HANDOFF.md](HANDOFF.md) for the current blockers, proposed training
+configuration and prioritized next tasks. No student training, asymmetric
+frontend, distillation or stateful streaming implementation is included yet.

@@ -1,0 +1,7 @@
+# Additional packages for the official REAL-T English ASR + TER component.
+# Install alongside the local inference environment.
+sherpa-onnx==1.12.30
+whisper-normalizer==0.1.12
+pandas==2.3.0
+meeteval==0.4.2
+opencc==1.1.9

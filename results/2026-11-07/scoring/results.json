@@ -1,0 +1,361 @@
+{
+  "evaluation_source": {
+    "repository": "https://github.com/REAL-TSE/REAL-TSE-Challenge",
+    "commit": "8bde4f147d452de43834b5c0a4efdb85811fd5dd",
+    "path": "vendor/real-tse-evaluation",
+    "source_files_modified": false,
+    "scope": "English Zipformer ASR and official TER/WER scoring on one DEV sample"
+  },
+  "model": "zipformer-en",
+  "sherpa_onnx_version": "1.12.30",
+  "model_files": {
+    "encoder-epoch-30-avg-1.onnx": "a43b4e5e83805a9e783d1f56c273a8658ac2ccae469ae39346fb7606f5f2029a",
+    "decoder-epoch-30-avg-1.onnx": "852b65653e65ec5436b61ab8cea819847666c1dd4c5821a94989788f85adbe76",
+    "joiner-epoch-30-avg-1.onnx": "4cfc9594c182ec1bfaf7327585a2991c0c6083010fd3eb91cfd03d82c72b3643",
+    "tokens.txt": "0ef7d736bf4de3ef947292e4b119ef13f6808cd5f3aec225a843a7135ac1c2ce"
+  },
+  "decoding": "greedy_search",
+  "precision": "fp32",
+  "device": "cpu",
+  "threads": 4,
+  "dataset": {
+    "dataset": "REAL-TSE/REAL-T",
+    "revision": "39ca3b88ffd4ce6078c1d045a3e8711fa2bd2f17",
+    "split": "DEV",
+    "subset": "AMI",
+    "row": {
+      "mixture_utterance": "EN2002d_mixture_590.94_597.38",
+      "enrolment_speakers_utterance": "EN2002a_FEO072_816.53_822.42",
+      "source": "AMI",
+      "language": "en",
+      "total_number_of_speaker": "3",
+      "speaker": "FEO072",
+      "gender": "F",
+      "speaker_ratio": "0.83",
+      "mixture_ratio": "0.81",
+      "enrolment_speakers_duration": "5.89",
+      "mixture_overlap_duration": "5.2",
+      "mixture_duration": "6.44",
+      "ground_truth_transcript": "i mean do we do we care if you know why not w i think you know it would be it would be difficult"
+    },
+    "files": {
+      "mixture": {
+        "path": "data/real_t_smoke/mixture.wav",
+        "source_path": "REAL-T-dev/mixtures/EN2002d_mixture_590.94_597.38.wav",
+        "url": "https://huggingface.co/datasets/REAL-TSE/REAL-T/resolve/39ca3b88ffd4ce6078c1d045a3e8711fa2bd2f17/REAL-T-dev/mixtures/EN2002d_mixture_590.94_597.38.wav",
+        "sha256": "9e3b839a2cc7806eab46d25f9024ecc1daad705e355782b6f43b4158341cf310",
+        "sample_rate": 16000,
+        "samples": 103040,
+        "duration_seconds": 6.44,
+        "channels": 1
+      },
+      "enrollment": {
+        "path": "data/real_t_smoke/enrollment.wav",
+        "source_path": "REAL-T-dev/enrolment_speakers/EN2002a_FEO072_816.53_822.42.wav",
+        "url": "https://huggingface.co/datasets/REAL-TSE/REAL-T/resolve/39ca3b88ffd4ce6078c1d045a3e8711fa2bd2f17/REAL-T-dev/enrolment_speakers/EN2002a_FEO072_816.53_822.42.wav",
+        "sha256": "d971b9f0d97d772f819e7fe7e253bb3226b2a8254ada4138e6bfee915d77be03",
+        "sample_rate": 16000,
+        "samples": 94240,
+        "duration_seconds": 5.89,
+        "channels": 1
+      }
+    }
+  },
+  "asr_model_load_seconds": 0.8583360830089077,
+  "results": {
+    "mixture": {
+      "audio": "data/real_t_smoke/mixture.wav",
+      "audio_sha256": "9e3b839a2cc7806eab46d25f9024ecc1daad705e355782b6f43b4158341cf310",
+      "raw_transcript": "I MEAN DO I DO WE CAB IF YOU KNOW WHY NOT DOESN'T REALLY MATTER I THINK YOU KNOW FILTER THESE",
+      "normalized_reference": "i mean do we do we care if you know why not w i think you know it would be it would be difficult",
+      "normalized_hypothesis": "i mean do i do we cab if you know why not does not really matter i think you know filter these",
+      "wer": 0.5416666666666666,
+      "reference_words": 24,
+      "errors": 13,
+      "substitutions": 5,
+      "deletions": 5,
+      "insertions": 3,
+      "asr_seconds": 0.13489149999804795,
+      "alignment": [
+        {
+          "operation": "match",
+          "reference": "i",
+          "hypothesis": "i"
+        },
+        {
+          "operation": "match",
+          "reference": "mean",
+          "hypothesis": "mean"
+        },
+        {
+          "operation": "match",
+          "reference": "do",
+          "hypothesis": "do"
+        },
+        {
+          "operation": "substitution",
+          "reference": "we",
+          "hypothesis": "i"
+        },
+        {
+          "operation": "match",
+          "reference": "do",
+          "hypothesis": "do"
+        },
+        {
+          "operation": "match",
+          "reference": "we",
+          "hypothesis": "we"
+        },
+        {
+          "operation": "substitution",
+          "reference": "care",
+          "hypothesis": "cab"
+        },
+        {
+          "operation": "match",
+          "reference": "if",
+          "hypothesis": "if"
+        },
+        {
+          "operation": "match",
+          "reference": "you",
+          "hypothesis": "you"
+        },
+        {
+          "operation": "match",
+          "reference": "know",
+          "hypothesis": "know"
+        },
+        {
+          "operation": "match",
+          "reference": "why",
+          "hypothesis": "why"
+        },
+        {
+          "operation": "insertion",
+          "reference": "",
+          "hypothesis": "not"
+        },
+        {
+          "operation": "insertion",
+          "reference": "",
+          "hypothesis": "does"
+        },
+        {
+          "operation": "match",
+          "reference": "not",
+          "hypothesis": "not"
+        },
+        {
+          "operation": "insertion",
+          "reference": "",
+          "hypothesis": "really"
+        },
+        {
+          "operation": "substitution",
+          "reference": "w",
+          "hypothesis": "matter"
+        },
+        {
+          "operation": "match",
+          "reference": "i",
+          "hypothesis": "i"
+        },
+        {
+          "operation": "match",
+          "reference": "think",
+          "hypothesis": "think"
+        },
+        {
+          "operation": "match",
+          "reference": "you",
+          "hypothesis": "you"
+        },
+        {
+          "operation": "match",
+          "reference": "know",
+          "hypothesis": "know"
+        },
+        {
+          "operation": "deletion",
+          "reference": "it",
+          "hypothesis": ""
+        },
+        {
+          "operation": "deletion",
+          "reference": "would",
+          "hypothesis": ""
+        },
+        {
+          "operation": "deletion",
+          "reference": "be",
+          "hypothesis": ""
+        },
+        {
+          "operation": "deletion",
+          "reference": "it",
+          "hypothesis": ""
+        },
+        {
+          "operation": "deletion",
+          "reference": "would",
+          "hypothesis": ""
+        },
+        {
+          "operation": "substitution",
+          "reference": "be",
+          "hypothesis": "filter"
+        },
+        {
+          "operation": "substitution",
+          "reference": "difficult",
+          "hypothesis": "these"
+        }
+      ]
+    },
+    "extracted": {
+      "audio": "outputs/first_local_baseline/extracted.wav",
+      "audio_sha256": "67e0cd8a4525ad4375f3b971e705a1f1a9b76652d63ea722d6601ec66ce2a25d",
+      "raw_transcript": "I MEAN DO WE DO WE CARE IF YOU KNOW WHY NOT I THINK YOU KNOW IT'D BE IT'D BE DIFFICULT",
+      "normalized_reference": "i mean do we do we care if you know why not w i think you know it would be it would be difficult",
+      "normalized_hypothesis": "i mean do we do we care if you know why not i think you know it would be it would be difficult",
+      "wer": 0.041666666666666664,
+      "reference_words": 24,
+      "errors": 1,
+      "substitutions": 0,
+      "deletions": 1,
+      "insertions": 0,
+      "asr_seconds": 0.09022154193371534,
+      "alignment": [
+        {
+          "operation": "match",
+          "reference": "i",
+          "hypothesis": "i"
+        },
+        {
+          "operation": "match",
+          "reference": "mean",
+          "hypothesis": "mean"
+        },
+        {
+          "operation": "match",
+          "reference": "do",
+          "hypothesis": "do"
+        },
+        {
+          "operation": "match",
+          "reference": "we",
+          "hypothesis": "we"
+        },
+        {
+          "operation": "match",
+          "reference": "do",
+          "hypothesis": "do"
+        },
+        {
+          "operation": "match",
+          "reference": "we",
+          "hypothesis": "we"
+        },
+        {
+          "operation": "match",
+          "reference": "care",
+          "hypothesis": "care"
+        },
+        {
+          "operation": "match",
+          "reference": "if",
+          "hypothesis": "if"
+        },
+        {
+          "operation": "match",
+          "reference": "you",
+          "hypothesis": "you"
+        },
+        {
+          "operation": "match",
+          "reference": "know",
+          "hypothesis": "know"
+        },
+        {
+          "operation": "match",
+          "reference": "why",
+          "hypothesis": "why"
+        },
+        {
+          "operation": "match",
+          "reference": "not",
+          "hypothesis": "not"
+        },
+        {
+          "operation": "deletion",
+          "reference": "w",
+          "hypothesis": ""
+        },
+        {
+          "operation": "match",
+          "reference": "i",
+          "hypothesis": "i"
+        },
+        {
+          "operation": "match",
+          "reference": "think",
+          "hypothesis": "think"
+        },
+        {
+          "operation": "match",
+          "reference": "you",
+          "hypothesis": "you"
+        },
+        {
+          "operation": "match",
+          "reference": "know",
+          "hypothesis": "know"
+        },
+        {
+          "operation": "match",
+          "reference": "it",
+          "hypothesis": "it"
+        },
+        {
+          "operation": "match",
+          "reference": "would",
+          "hypothesis": "would"
+        },
+        {
+          "operation": "match",
+          "reference": "be",
+          "hypothesis": "be"
+        },
+        {
+          "operation": "match",
+          "reference": "it",
+          "hypothesis": "it"
+        },
+        {
+          "operation": "match",
+          "reference": "would",
+          "hypothesis": "would"
+        },
+        {
+          "operation": "match",
+          "reference": "be",
+          "hypothesis": "be"
+        },
+        {
+          "operation": "match",
+          "reference": "difficult",
+          "hypothesis": "difficult"
+        }
+      ]
+    }
+  },
+  "absolute_wer_reduction_percentage_points": 49.99999999999999,
+  "relative_wer_reduction": 0.923076923076923,
+  "total_script_seconds": 12.159315624972805,
+  "scope": "English ASR + official TER/WER component only; one DEV example. Speaker similarity, activity F1 and DNSMOS were not run.",
+  "alignment_note": "One optimal alignment; repeated words can make error locations ambiguous.",
+  "asr_model_release": "sherpa-onnx-zipformer-gigaspeech-2023-12-12",
+  "asr_checkpoint_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-zipformer-gigaspeech-2023-12-12.tar.bz2"
+}

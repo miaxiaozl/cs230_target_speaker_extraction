@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/REAL-TSE/REAL-TSE-Challenge",
+  "commit": "8bde4f147d452de43834b5c0a4efdb85811fd5dd",
+  "path": "vendor/real-tse-evaluation",
+  "source_files_modified": false,
+  "scope": "English Zipformer ASR and official TER/WER scoring on one DEV sample",
+  "uninitialized_upstream_submodules": [
+    {
+      "path": "FireRedASR2S",
+      "commit": "466c9bb718240132f42ec1b9df14cc6aecae587d"
+    },
+    {
+      "path": "wesep_real_tse",
+      "commit": "b812a4997ccce546a86f81bbe3fe999d4adfca27"
+    }
+  ]
+}
