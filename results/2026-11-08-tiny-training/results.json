@@ -1,0 +1,239 @@
+{
+  "passed": true,
+  "checks": {
+    "first_completed": true,
+    "resume_completed": true,
+    "first_updates": true,
+    "resumed_updates": true,
+    "checkpoint1_optimizer_step": true,
+    "restored_optimizer_step": true,
+    "checkpoint2_optimizer_step": true,
+    "resumed_epoch": true,
+    "model_exact": true,
+    "optimizer_exact": true,
+    "scheduler_exact": true,
+    "scaler_exact": true
+  },
+  "run_dir": "runs/tiny_training_check_20261108_v2",
+  "source_commit": "17eab1e698a931489e9ee59fadbc27950e994d67",
+  "train_updates": 64,
+  "first_8_loss_mean": -14.02133047580719,
+  "last_8_loss_mean": -16.243728399276733,
+  "first": {
+    "stage": "first",
+    "losses": {
+      "train": [
+        -12.299253463745117,
+        -9.572052001953125,
+        -14.121216773986816,
+        -18.990718841552734,
+        -15.704813003540039,
+        -13.397708892822266,
+        -12.753982543945312,
+        -15.33089828491211,
+        -9.42135238647461,
+        -12.717876434326172,
+        -14.021513938903809,
+        -13.276399612426758,
+        -10.236957550048828,
+        -15.396934509277344,
+        -11.12582778930664,
+        -15.742624282836914,
+        -17.931737899780273,
+        -15.245258331298828,
+        -15.284673690795898,
+        -20.868741989135742,
+        -17.06444549560547,
+        -14.872672080993652,
+        -14.046361923217773,
+        -16.515193939208984,
+        -13.278892517089844,
+        -13.982419967651367,
+        -14.700855255126953,
+        -15.863733291625977,
+        -15.802044868469238,
+        -16.121646881103516,
+        -14.09499454498291,
+        -17.11600685119629
+      ],
+      "val": [
+        0.5531723499298096,
+        0.3683040142059326,
+        -0.9351552724838257,
+        -1.0608594417572021
+      ]
+    },
+    "epochs": [
+      {
+        "epoch": 1,
+        "train_loss": -14.590619057416916,
+        "updates": 32,
+        "seconds": 22.840872509999826,
+        "seconds_per_update": 0.7137772659374946,
+        "peak_allocated_mib": 4154.6279296875,
+        "peak_reserved_mib": 4630.0,
+        "val_loss": -0.2686345875263214
+      }
+    ],
+    "checkpoints": [
+      {
+        "path": "runs/tiny_training_check_20261108_v2/models/checkpoint_1.pt",
+        "bytes": 251868121,
+        "model_finite": true,
+        "parameter_changed": true,
+        "optimizer_steps": {
+          "min": 32,
+          "max": 32,
+          "state_entries": 506
+        },
+        "scheduler": {
+          "max_iter": 64,
+          "initial_lr": 0.0001,
+          "final_lr": 2.5e-05,
+          "scale_ratio": 1.0,
+          "current_iter": 32,
+          "warm_up_iter": 0,
+          "warm_from_zero": false,
+          "best": -0.2686345875263214
+        },
+        "scaler": {}
+      }
+    ],
+    "resume_checks": {},
+    "gradient_checks": 32,
+    "max_parameter_gradient_norm": 214.5873260498047,
+    "backend": "single-GPU NCCL/DDP, FP32, cuDNN benchmark off",
+    "representative_parameter": "sep_model.subband_norm.BN.0.0.weight",
+    "trainable_parameters": 18858888,
+    "frozen_parameters": 6190720,
+    "collated_mix_shape": [
+      2,
+      1,
+      48000
+    ],
+    "collated_target_shape": [
+      2,
+      1,
+      48000
+    ],
+    "completed": true,
+    "deliberate_stop_after_checkpoint": true,
+    "elapsed_seconds": 26.236365346000184
+  },
+  "resumed": {
+    "stage": "resume",
+    "losses": {
+      "train": [
+        -18.94629669189453,
+        -17.535625457763672,
+        -15.673240661621094,
+        -21.58646011352539,
+        -17.565696716308594,
+        -15.482090950012207,
+        -14.679821968078613,
+        -16.967212677001953,
+        -14.261322975158691,
+        -14.728851318359375,
+        -15.162721633911133,
+        -16.83393096923828,
+        -16.674915313720703,
+        -16.44596290588379,
+        -14.950800895690918,
+        -18.0462646484375,
+        -19.271808624267578,
+        -18.009883880615234,
+        -15.863068580627441,
+        -22.038742065429688,
+        -17.817663192749023,
+        -16.18408966064453,
+        -14.974933624267578,
+        -17.289363861083984,
+        -14.699396133422852,
+        -15.143316268920898,
+        -15.399941444396973,
+        -17.336956024169922,
+        -17.049800872802734,
+        -16.627277374267578,
+        -15.33903980255127,
+        -18.35409927368164
+      ],
+      "val": [
+        -0.01622915267944336,
+        0.8482905626296997,
+        -0.31880247592926025,
+        0.10683310031890869
+      ]
+    },
+    "epochs": [
+      {
+        "epoch": 2,
+        "train_loss": -16.779393643140793,
+        "updates": 32,
+        "seconds": 19.387992639999993,
+        "seconds_per_update": 0.6058747699999998,
+        "peak_allocated_mib": 4154.6279296875,
+        "peak_reserved_mib": 4630.0,
+        "val_loss": 0.1550230085849762
+      }
+    ],
+    "checkpoints": [
+      {
+        "path": "runs/tiny_training_check_20261108_v2/models/checkpoint_2.pt",
+        "bytes": 251868121,
+        "model_finite": true,
+        "parameter_changed": true,
+        "optimizer_steps": {
+          "min": 64,
+          "max": 64,
+          "state_entries": 506
+        },
+        "scheduler": {
+          "max_iter": 64,
+          "initial_lr": 0.0001,
+          "final_lr": 2.5e-05,
+          "scale_ratio": 1.0,
+          "current_iter": 64,
+          "warm_up_iter": 0,
+          "warm_from_zero": false,
+          "best": 0.1550230085849762
+        },
+        "scaler": {}
+      }
+    ],
+    "resume_checks": {
+      "model_exact": true,
+      "optimizer_exact": true,
+      "scheduler_exact": true,
+      "scaler_exact": true
+    },
+    "gradient_checks": 32,
+    "max_parameter_gradient_norm": 17.579954147338867,
+    "backend": "single-GPU NCCL/DDP, FP32, cuDNN benchmark off",
+    "restored_optimizer_steps": {
+      "min": 32,
+      "max": 32,
+      "state_entries": 506
+    },
+    "representative_parameter": "sep_model.subband_norm.BN.0.0.weight",
+    "trainable_parameters": 18858888,
+    "frozen_parameters": 6190720,
+    "collated_mix_shape": [
+      2,
+      1,
+      48000
+    ],
+    "collated_target_shape": [
+      2,
+      1,
+      48000
+    ],
+    "completed": true,
+    "elapsed_seconds": 23.485218200999952
+  },
+  "data_description": "Custom clean two-speaker smoke mixtures, not official LibriMix; no REAL-T data.",
+  "limitations": [
+    "Warm-started checkpoint on custom tiny mixtures, not official LibriMix reproduction.",
+    "No representative quality claim or lower-delay model.",
+    "Upstream checkpoint does not restore RNG or data-loader position; exact trajectory equivalence is not tested."
+  ]
+}

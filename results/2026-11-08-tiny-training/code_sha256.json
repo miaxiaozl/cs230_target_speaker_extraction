@@ -1,0 +1,9 @@
+{
+  "scripts/prepare_tiny_training.py": "90248f1b7e1f25e2532ffcb3078773f8134c33c8331726f710e47727e4463808",
+  "scripts/run_tiny_training.py": "e70830adc7509f836a1e1cb94e1ac659a5333dfd84aba3aeca9466984a3396e9",
+  "scripts/tiny_training_worker.py": "7c778220893d9ea01f41fc4daa04ca40894e87833c331c8d5fe091730d643838",
+  "requirements-training-smoke.txt": "e1036455c4902531c1f71f09d8f62d9b70b838892386bbeeefc55de19a1765ab",
+  "vendor/wesep-real-tse/wesep/bin/train.py": "c59f7d31127ae751c40d271b70113bf5141130ca31ebc831cb6dc5965a7a5bda",
+  "vendor/wesep-real-tse/wesep/utils/executor.py": "78ccd3de901b975089e2adf2c2f1b5c6638c3fb1303854e4070f1d28d6008b23",
+  "vendor/wesep-real-tse/wesep/utils/checkpoint.py": "02befefff83b192a823aa126e7f7c9d6e16f607ff6813fd461997abde634c257"
+}

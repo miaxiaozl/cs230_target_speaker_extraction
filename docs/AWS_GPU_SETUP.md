@@ -48,7 +48,8 @@ and project inference requirements with build and CUDA constraints. It does
 not modify the system NVIDIA driver. The macOS-labeled direct dependency pins
 were verified on this Linux machine; `requirements-aws-inference.lock.txt`
 records the actual installed Linux environment. It is an inference environment;
-additional trainer dependencies and a training smoke check are separate work.
+additional trainer dependencies and the completed training/save/resume smoke
+check are documented in [TINY_TRAINING.md](TINY_TRAINING.md).
 
 For the first run, existing checkpoint/audio assets were transferred from the
 local workspace and their SHA256 hashes rechecked. No model code, weights or

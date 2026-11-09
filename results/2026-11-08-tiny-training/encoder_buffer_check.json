@@ -1,0 +1,14 @@
+{
+  "changed_encoder_state_entries": 174,
+  "changed_batchnorm_buffer_entries": 174,
+  "changed_other_encoder_entries": [],
+  "example_changed_buffers": [
+    "spk_ft.encoder.spk_model.layer1.bn.running_mean",
+    "spk_ft.encoder.spk_model.layer1.bn.running_var",
+    "spk_ft.encoder.spk_model.layer1.bn.num_batches_tracked",
+    "spk_ft.encoder.spk_model.layer2.se_res2block.0.bn.running_mean",
+    "spk_ft.encoder.spk_model.layer2.se_res2block.0.bn.running_var",
+    "spk_ft.encoder.spk_model.layer2.se_res2block.0.bn.num_batches_tracked"
+  ],
+  "note": "Frozen encoder parameters do not prevent train-mode BatchNorm buffer updates. This diagnoses state drift, not the cause of validation loss changes."
+}

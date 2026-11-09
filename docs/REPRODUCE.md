@@ -2,7 +2,8 @@
 
 Run commands from this repository's root. The verified machine was an M2
 MacBook Air with 16 GB RAM, Python 3.10.22 and four CPU threads. These are local
-CPU instructions; AWS CUDA training needs a separately checked environment.
+CPU instructions; the separately checked CUDA environment and tiny training
+run are in [AWS setup](AWS_GPU_SETUP.md) and [tiny training](TINY_TRAINING.md).
 
 ## 1. Clone and create the environment
 
@@ -212,5 +213,7 @@ pipeline would need its own setup and validation.
 
 See [HANDOFF.md](HANDOFF.md) for the current blockers, proposed training
 configuration and prioritized next tasks. No student training, asymmetric
-frontend or distillation is included yet. Original-window stateful streaming
+frontend or distillation is included yet. A warm-started original-window
+training/save/resume smoke check passed on CUDA; full benchmark training is pending.
+Original-window stateful streaming
 is implemented and validated as described in section 6.

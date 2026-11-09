@@ -1,0 +1,7 @@
+# Additional dependencies for the vendored trainer; install after AWS inference.
+fire==0.4.0
+tableprint==0.9.1
+matplotlib==3.8.4
+lmdb==1.4.1
+auraloss==0.4.0
+torchmetrics==1.2.0

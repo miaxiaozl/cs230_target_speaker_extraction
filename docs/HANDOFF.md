@@ -6,7 +6,9 @@ The official pretrained causal baseline runs locally on an M2 MacBook Air
 (16 GB RAM). One English REAL-T DEV/AMI trial has been extracted, scored with
 the official English ASR/WER functions, and used in a future-dependency audit.
 Original-window stateful streaming and its validation are now implemented on
-this branch. This verifies the implementation and evaluation pipeline. It is preliminary
+this branch. The AWS T4 environment, GPU inference, and a 64-update
+training/save/resume smoke check also passed. This verifies implementation and
+basic training infrastructure. It is preliminary
 engineering progress, not a new research result or reproduction of the full
 published benchmark.
 
@@ -25,6 +27,8 @@ records and documentation.
 | Raw model future dependence | REAL-T: 23.25–25.56 ms; synthetic including hop sweep: 23.50–27.44 ms, threshold 1e-5 | Window-sized future access remains |
 | Whole-file peak normalization | Changing later input also changes output at sample 0 | Must be removed from the online path or replaced with past-only gain control |
 | Repeatability | Enrollment dither changes repeated predictions; fixed RNG gives identical repeats | Cache one enrollment embedding / control randomness in comparisons |
+| GPU inference | 6.44-second example in 0.2145 seconds warm; first call 24.57 seconds | Whole-file throughput, not streaming latency |
+| Training/save/resume smoke | 32 updates, checkpoint, fresh-process restoration, 32 more updates; all 12 assertions passed | Model/Adam/scheduler/disabled-scaler restoration verified |
 
 See the [checked-in evidence](../results/2026-11-07/README.md) for exact inputs,
 source versions, hypotheses, error counts, hashes, thresholds and control checks.
@@ -83,13 +87,37 @@ modules and weights, carries the time-direction LSTM state, emits raw output
 Details: [original streaming results](../results/2026-11-07-streaming/README.md)
 and [local review and hardened validation](../results/2026-11-08-streaming-validation/README.md).
 
+## Training smoke update — November 8, 2026
+
+See [tiny training instructions](TINY_TRAINING.md) and
+[evidence](../results/2026-11-08-tiny-training/README.md). The original upstream
+trainer ran on one T4 with the released causal checkpoint, original 32/8 ms
+frontend, batch size 1 (collated into two target examples), two workers,
+prefetch 2, FP32, and a debug 1e-4 initial LR. Encoder parameters were frozen;
+their values came from the complete checkpoint, avoiding an external encoder
+initialization dependency for this warm-started check.
+
+All 64 gradient/loss checks were finite, optimizer steps continued 32 → 64,
+and all checkpoint states matched exactly on restoration. Peak PyTorch
+allocated GPU memory was 4.06 GiB; train-loop averages were 0.714 and 0.606
+seconds/update. Training loss improved (-14.591 → -16.779), while the tiny
+validation loss worsened (-0.269 → +0.155). No quality improvement is claimed.
+
+The custom fixture has 16 unique three-second LibriSpeech train.100 mixtures,
+repeated twice per epoch, and four validation mixtures using two other speakers.
+It is not official LibriMix and uses no REAL-T training audio. The complete
+checkpoint may already have seen all these speakers in pretraining.
+Frozen encoder parameters still permit upstream train-mode BatchNorm buffer
+updates; decide that policy before controlled longer runs. Epoch-boundary
+state restoration is verified, but exact RNG/data-loader replay is not.
+
 ## Not completed
 
 - Reliable real-time execution on the tested laptop, physical audio-device
   latency measurement, and optional past-only gain control.
 - A fixed multi-example English development evaluation set.
 - An 8 ms frontend or a trained low-delay student.
-- Libri2Mix training-data preparation or a verified GPU training run.
+- Full Libri2Mix training-data preparation and a benchmark training run.
 - Distillation, asymmetric-window ablations, or a latency–quality curve.
 
 ## Next work, in order
@@ -102,7 +130,8 @@ and [local review and hardened validation](../results/2026-11-08-streaming-valid
    Keep final evaluation splits for later evaluation and keep DEV out of training.
 3. Prepare valid short-delay frontend candidates. Check reconstruction and
    future dependence before committing GPU time.
-4. Verify the training data path and a tiny training/save/resume run on a GPU.
+4. Expand training data/storage beyond the verified smoke fixture. Decide the
+   frozen-encoder BatchNorm policy before a longer controlled training run.
 5. Train the low-delay control first; then compare distillation, asymmetric
    windows, and both with matched data/training budgets.
 
@@ -111,27 +140,30 @@ and [local review and hardened validation](../results/2026-11-08-streaming-valid
 The milestone is Tuesday night, November 10, 2026. AWS credits were redeemed;
 the user reported the Oregon EC2 G/VT quota increase approved on November 8.
 Verify the applied quota has at least four available vCPUs in `us-west-2`.
-No AWS instance was launched through this work. The instructors recommend one
+The user launched the shared instance; its PyTorch environment and tiny
+training run are now verified. The instructors recommend one
 On-Demand `g4dn.xlarge` (T4 16 GB) in `us-west-2`; four G/VT vCPUs are required.
 The current upstream trainer explicitly uses CUDA/NCCL and has not been adapted
 for CPU or Apple MPS training.
 
-The discussed initial GPU configuration is **proposed, not implemented**:
-causal model, one GPU, batch size 1, two workers, prefetch factor 2; retain the
-original window/hop, loss and learning-rate recipe initially. Use a separate
-tiny debug run (two epochs, save every epoch, one checkpoint to average).
-The example training recipe defaults to noncausal and requires a separate
-pretrained speaker encoder when initializing training; do not launch it unchanged.
+The causal, one-GPU, batch-size-1, two-worker, prefetch-2 configuration is now
+implemented for the two-epoch smoke check, retaining original window/hop/loss.
+Its debug warm-start LR is 1e-4; the untouched full recipe starts at 1e-3.
+The example recipe still defaults to noncausal and an external pretrained
+speaker encoder path; do not launch it unchanged. The smoke check instead
+loads all weights from the complete released model with encoder parameters frozen.
 
-The next course-guide step is EC2 launch: Amazon-published Deep Learning Base
+The course-guide launch settings are: Amazon-published Deep Learning Base
 OSS Nvidia Driver GPU AMI (Ubuntu 24.04), x86_64, one On-Demand `g4dn.xlarge`,
 an RSA `.pem` key, public subnet/public IP, SSH from My IP only, and the AMI's
 default root EBS size or larger (`gp3` where offered). Keep port 8888 closed.
 After SSH as `ubuntu`, check `nvidia-smi` and disk space. The course guide's
 Python 3.12/TensorFlow neural-style example is not our project's environment;
-prepare a separately verified Python/PyTorch CUDA environment, then test GPU
-inference and a tiny training/save/resume job before a full run. The existing
-macOS lockfiles are not AWS GPU lockfiles. Stop EC2 when idle; EBS storage
+the separately verified Python 3.10/PyTorch CUDA environment is documented in
+[AWS setup](AWS_GPU_SETUP.md). GPU inference and the tiny training/save/resume
+job passed. The existing macOS lockfiles are not AWS GPU lockfiles; the tested
+Linux snapshots are `requirements-aws-inference.lock.txt` and
+`requirements-aws-training.lock.txt`. Stop EC2 when idle; EBS storage
 continues to incur charges. The milestone rubric has not been reviewed here.
 
 ## Repository layout

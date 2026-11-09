@@ -1,0 +1,555 @@
+{
+  "dataset": "openslr/librispeech_asr",
+  "revision": "71cacbfb7e2354c4226d01e70d77d5fca3d04ba1",
+  "config": "clean",
+  "split": "train.100",
+  "license": "CC-BY-4.0",
+  "sources": [
+    {
+      "id": "374-180298-0000",
+      "speaker_id": 374,
+      "dataset_row": 0,
+      "source_url": "https://datasets-server.huggingface.co/cached-assets/openslr/librispeech_asr/--/71cacbfb7e2354c4226d01e70d77d5fca3d04ba1/--/clean/train.100/0/audio/audio.flac",
+      "source_sha256": "86baa11fd8abd6f5dd08207833f00602f4fd5e01ee80757ee12745bf14cf6c5c",
+      "source_samples": 232480
+    },
+    {
+      "id": "374-180298-0001",
+      "speaker_id": 374,
+      "dataset_row": 1,
+      "source_url": "https://datasets-server.huggingface.co/cached-assets/openslr/librispeech_asr/--/71cacbfb7e2354c4226d01e70d77d5fca3d04ba1/--/clean/train.100/1/audio/audio.flac",
+      "source_sha256": "70df09073f748a8ada0513c90bead9706938a93e9882acd4bd351c2f1c632b98",
+      "source_samples": 257360
+    },
+    {
+      "id": "374-180298-0002",
+      "speaker_id": 374,
+      "dataset_row": 2,
+      "source_url": "https://datasets-server.huggingface.co/cached-assets/openslr/librispeech_asr/--/71cacbfb7e2354c4226d01e70d77d5fca3d04ba1/--/clean/train.100/2/audio/audio.flac",
+      "source_sha256": "5036cb8b63d7e67e5d75d279913521f9fbfa323fe13fe49029aaf78ee5d0f6f6",
+      "source_samples": 212720
+    },
+    {
+      "id": "374-180298-0003",
+      "speaker_id": 374,
+      "dataset_row": 3,
+      "source_url": "https://datasets-server.huggingface.co/cached-assets/openslr/librispeech_asr/--/71cacbfb7e2354c4226d01e70d77d5fca3d04ba1/--/clean/train.100/3/audio/audio.flac",
+      "source_sha256": "9a99c5d38fbf35836b9f37ec3c3c232854d02e24570e6f307f5796555ad2c454",
+      "source_samples": 178000
+    },
+    {
+      "id": "374-180298-0004",
+      "speaker_id": 374,
+      "dataset_row": 4,
+      "source_url": "https://datasets-server.huggingface.co/cached-assets/openslr/librispeech_asr/--/71cacbfb7e2354c4226d01e70d77d5fca3d04ba1/--/clean/train.100/4/audio/audio.flac",
+      "source_sha256": "f51fc90cedc987cff2bd80601dbcb7315cdd3f4f29289cdcf55c416556065274",
+      "source_samples": 225280
+    },
+    {
+      "id": "8238-274553-0026",
+      "speaker_id": 8238,
+      "dataset_row": 1000,
+      "source_url": "https://datasets-server.huggingface.co/cached-assets/openslr/librispeech_asr/--/71cacbfb7e2354c4226d01e70d77d5fca3d04ba1/--/clean/train.100/1000/audio/audio.flac",
+      "source_sha256": "b53c0379ac0481ffc6d7ef20c53232a3698e6388c61ca48c2281672265269737",
+      "source_samples": 218000
+    },
+    {
+      "id": "8238-274553-0027",
+      "speaker_id": 8238,
+      "dataset_row": 1001,
+      "source_url": "https://datasets-server.huggingface.co/cached-assets/openslr/librispeech_asr/--/71cacbfb7e2354c4226d01e70d77d5fca3d04ba1/--/clean/train.100/1001/audio/audio.flac",
+      "source_sha256": "39e8af8df8aa203b5a7ad5474c06591d90feac9736c5223dd31b0f635f2414ce",
+      "source_samples": 196640
+    },
+    {
+      "id": "8238-274553-0028",
+      "speaker_id": 8238,
+      "dataset_row": 1002,
+      "source_url": "https://datasets-server.huggingface.co/cached-assets/openslr/librispeech_asr/--/71cacbfb7e2354c4226d01e70d77d5fca3d04ba1/--/clean/train.100/1002/audio/audio.flac",
+      "source_sha256": "e8ffceeb0bc31d5aa897ba7fa90abba67bb9229fe41ca08d197d969da6fcffed",
+      "source_samples": 239280
+    },
+    {
+      "id": "8238-274553-0029",
+      "speaker_id": 8238,
+      "dataset_row": 1003,
+      "source_url": "https://datasets-server.huggingface.co/cached-assets/openslr/librispeech_asr/--/71cacbfb7e2354c4226d01e70d77d5fca3d04ba1/--/clean/train.100/1003/audio/audio.flac",
+      "source_sha256": "dd16f84d23f88a8380882da9f2f1a2c80d78561cfaf8ac5aa07a132cdf648644",
+      "source_samples": 229360
+    },
+    {
+      "id": "8238-274553-0030",
+      "speaker_id": 8238,
+      "dataset_row": 1004,
+      "source_url": "https://datasets-server.huggingface.co/cached-assets/openslr/librispeech_asr/--/71cacbfb7e2354c4226d01e70d77d5fca3d04ba1/--/clean/train.100/1004/audio/audio.flac",
+      "source_sha256": "baa87e1f3586d6ebedfb9881353e7813fda72b3c975020f4eb1227c2fef60584",
+      "source_samples": 182720
+    },
+    {
+      "id": "5390-24512-0019",
+      "speaker_id": 5390,
+      "dataset_row": 2000,
+      "source_url": "https://datasets-server.huggingface.co/cached-assets/openslr/librispeech_asr/--/71cacbfb7e2354c4226d01e70d77d5fca3d04ba1/--/clean/train.100/2000/audio/audio.flac",
+      "source_sha256": "56bc5d1c99d5be88e6b95cf628aa3e50906a08cf678a0713581de97341e00668",
+      "source_samples": 247760
+    },
+    {
+      "id": "5390-24512-0020",
+      "speaker_id": 5390,
+      "dataset_row": 2001,
+      "source_url": "https://datasets-server.huggingface.co/cached-assets/openslr/librispeech_asr/--/71cacbfb7e2354c4226d01e70d77d5fca3d04ba1/--/clean/train.100/2001/audio/audio.flac",
+      "source_sha256": "c4d521443da9bf918a238ee1119b6a8d59f40a4967c4ed4abb89d19ccc6548b4",
+      "source_samples": 212400
+    },
+    {
+      "id": "5390-24512-0021",
+      "speaker_id": 5390,
+      "dataset_row": 2002,
+      "source_url": "https://datasets-server.huggingface.co/cached-assets/openslr/librispeech_asr/--/71cacbfb7e2354c4226d01e70d77d5fca3d04ba1/--/clean/train.100/2002/audio/audio.flac",
+      "source_sha256": "6f34817844682398e7679689c724b5a3b5fe1ce05252c44e8197bf454b6079c6",
+      "source_samples": 217120
+    },
+    {
+      "id": "5390-24512-0022",
+      "speaker_id": 5390,
+      "dataset_row": 2003,
+      "source_url": "https://datasets-server.huggingface.co/cached-assets/openslr/librispeech_asr/--/71cacbfb7e2354c4226d01e70d77d5fca3d04ba1/--/clean/train.100/2003/audio/audio.flac",
+      "source_sha256": "707264e3ccb471e6d8c6c5b9410daea305f1fa17f729b3b6a9a4435f7e90c68d",
+      "source_samples": 239600
+    },
+    {
+      "id": "5390-24512-0023",
+      "speaker_id": 5390,
+      "dataset_row": 2004,
+      "source_url": "https://datasets-server.huggingface.co/cached-assets/openslr/librispeech_asr/--/71cacbfb7e2354c4226d01e70d77d5fca3d04ba1/--/clean/train.100/2004/audio/audio.flac",
+      "source_sha256": "e8d1cf23d174abb6aabc9cd15284231a0a313e30db27cd5fb5a9309d0b2ce28b",
+      "source_samples": 189040
+    },
+    {
+      "id": "6181-216552-0072",
+      "speaker_id": 6181,
+      "dataset_row": 3000,
+      "source_url": "https://datasets-server.huggingface.co/cached-assets/openslr/librispeech_asr/--/71cacbfb7e2354c4226d01e70d77d5fca3d04ba1/--/clean/train.100/3000/audio/audio.flac",
+      "source_sha256": "087807948b73589abefeb0689317f9180b11a14416292a988f2dcb75008cc876",
+      "source_samples": 232080
+    },
+    {
+      "id": "6181-216552-0073",
+      "speaker_id": 6181,
+      "dataset_row": 3001,
+      "source_url": "https://datasets-server.huggingface.co/cached-assets/openslr/librispeech_asr/--/71cacbfb7e2354c4226d01e70d77d5fca3d04ba1/--/clean/train.100/3001/audio/audio.flac",
+      "source_sha256": "5d7144bce65be488dc41826d2bb18df6bb4f88fc2ddbb620de12262308f9b683",
+      "source_samples": 100480
+    },
+    {
+      "id": "6181-216552-0074",
+      "speaker_id": 6181,
+      "dataset_row": 3002,
+      "source_url": "https://datasets-server.huggingface.co/cached-assets/openslr/librispeech_asr/--/71cacbfb7e2354c4226d01e70d77d5fca3d04ba1/--/clean/train.100/3002/audio/audio.flac",
+      "source_sha256": "1bcc69619dee2b63951473eaa1106deaf1972275f5552457e71edc103acd8045",
+      "source_samples": 272320
+    },
+    {
+      "id": "6181-216552-0075",
+      "speaker_id": 6181,
+      "dataset_row": 3003,
+      "source_url": "https://datasets-server.huggingface.co/cached-assets/openslr/librispeech_asr/--/71cacbfb7e2354c4226d01e70d77d5fca3d04ba1/--/clean/train.100/3003/audio/audio.flac",
+      "source_sha256": "9f20b176f335e87f3e4cfce74458506bb14caeb2b4be35d04655f01107d12a72",
+      "source_samples": 246560
+    },
+    {
+      "id": "6181-216552-0076",
+      "speaker_id": 6181,
+      "dataset_row": 3004,
+      "source_url": "https://datasets-server.huggingface.co/cached-assets/openslr/librispeech_asr/--/71cacbfb7e2354c4226d01e70d77d5fca3d04ba1/--/clean/train.100/3004/audio/audio.flac",
+      "source_sha256": "e939ae16637225c09c01720ff628d4226cf53441e734005e7109320015ff9453",
+      "source_samples": 249840
+    }
+  ],
+  "train_speakers": [
+    "374",
+    "8238"
+  ],
+  "val_speakers": [
+    "5390",
+    "6181"
+  ],
+  "mixture_samples": 48000,
+  "enrollment_samples": 48000,
+  "sample_rate": 16000,
+  "train_unique_mixtures": 16,
+  "train_rows": 32,
+  "val_rows": 4,
+  "description": "Custom clean two-speaker smoke mixtures, not official LibriMix; no REAL-T data.",
+  "mixing": "Crop 0.5\u20133.5 s, RMS 0.05, interferer gain -3/0/3 dB, shared peak limit 0.8.",
+  "files": [
+    {
+      "path": "data/tiny_training/originals/374-180298-0000.flac",
+      "sha256": "86baa11fd8abd6f5dd08207833f00602f4fd5e01ee80757ee12745bf14cf6c5c"
+    },
+    {
+      "path": "data/tiny_training/originals/374-180298-0001.flac",
+      "sha256": "70df09073f748a8ada0513c90bead9706938a93e9882acd4bd351c2f1c632b98"
+    },
+    {
+      "path": "data/tiny_training/originals/374-180298-0002.flac",
+      "sha256": "5036cb8b63d7e67e5d75d279913521f9fbfa323fe13fe49029aaf78ee5d0f6f6"
+    },
+    {
+      "path": "data/tiny_training/originals/374-180298-0003.flac",
+      "sha256": "9a99c5d38fbf35836b9f37ec3c3c232854d02e24570e6f307f5796555ad2c454"
+    },
+    {
+      "path": "data/tiny_training/originals/374-180298-0004.flac",
+      "sha256": "f51fc90cedc987cff2bd80601dbcb7315cdd3f4f29289cdcf55c416556065274"
+    },
+    {
+      "path": "data/tiny_training/originals/5390-24512-0019.flac",
+      "sha256": "56bc5d1c99d5be88e6b95cf628aa3e50906a08cf678a0713581de97341e00668"
+    },
+    {
+      "path": "data/tiny_training/originals/5390-24512-0020.flac",
+      "sha256": "c4d521443da9bf918a238ee1119b6a8d59f40a4967c4ed4abb89d19ccc6548b4"
+    },
+    {
+      "path": "data/tiny_training/originals/5390-24512-0021.flac",
+      "sha256": "6f34817844682398e7679689c724b5a3b5fe1ce05252c44e8197bf454b6079c6"
+    },
+    {
+      "path": "data/tiny_training/originals/5390-24512-0022.flac",
+      "sha256": "707264e3ccb471e6d8c6c5b9410daea305f1fa17f729b3b6a9a4435f7e90c68d"
+    },
+    {
+      "path": "data/tiny_training/originals/5390-24512-0023.flac",
+      "sha256": "e8d1cf23d174abb6aabc9cd15284231a0a313e30db27cd5fb5a9309d0b2ce28b"
+    },
+    {
+      "path": "data/tiny_training/originals/6181-216552-0072.flac",
+      "sha256": "087807948b73589abefeb0689317f9180b11a14416292a988f2dcb75008cc876"
+    },
+    {
+      "path": "data/tiny_training/originals/6181-216552-0073.flac",
+      "sha256": "5d7144bce65be488dc41826d2bb18df6bb4f88fc2ddbb620de12262308f9b683"
+    },
+    {
+      "path": "data/tiny_training/originals/6181-216552-0074.flac",
+      "sha256": "1bcc69619dee2b63951473eaa1106deaf1972275f5552457e71edc103acd8045"
+    },
+    {
+      "path": "data/tiny_training/originals/6181-216552-0075.flac",
+      "sha256": "9f20b176f335e87f3e4cfce74458506bb14caeb2b4be35d04655f01107d12a72"
+    },
+    {
+      "path": "data/tiny_training/originals/6181-216552-0076.flac",
+      "sha256": "e939ae16637225c09c01720ff628d4226cf53441e734005e7109320015ff9453"
+    },
+    {
+      "path": "data/tiny_training/originals/8238-274553-0026.flac",
+      "sha256": "b53c0379ac0481ffc6d7ef20c53232a3698e6388c61ca48c2281672265269737"
+    },
+    {
+      "path": "data/tiny_training/originals/8238-274553-0027.flac",
+      "sha256": "39e8af8df8aa203b5a7ad5474c06591d90feac9736c5223dd31b0f635f2414ce"
+    },
+    {
+      "path": "data/tiny_training/originals/8238-274553-0028.flac",
+      "sha256": "e8ffceeb0bc31d5aa897ba7fa90abba67bb9229fe41ca08d197d969da6fcffed"
+    },
+    {
+      "path": "data/tiny_training/originals/8238-274553-0029.flac",
+      "sha256": "dd16f84d23f88a8380882da9f2f1a2c80d78561cfaf8ac5aa07a132cdf648644"
+    },
+    {
+      "path": "data/tiny_training/originals/8238-274553-0030.flac",
+      "sha256": "baa87e1f3586d6ebedfb9881353e7813fda72b3c975020f4eb1227c2fef60584"
+    },
+    {
+      "path": "data/tiny_training/train/audio.json",
+      "sha256": "0a305619b935f4295e2a27b12332a5e5b7f6287075cf902b071828a90d9c0910"
+    },
+    {
+      "path": "data/tiny_training/train/cues.yaml",
+      "sha256": "28aa035db920b84d746bff392e4ebd49f11143d0ae3eca5d7d25ea35a6d6820e"
+    },
+    {
+      "path": "data/tiny_training/train/enroll_374.wav",
+      "sha256": "4c5a43053ada13601480c85d9517d066c6b575b8c5505819cb1e86ae90166a40"
+    },
+    {
+      "path": "data/tiny_training/train/enroll_8238.wav",
+      "sha256": "7c7a49d1cffe20030771bf6c4b07db8d36e0ae4b6efa8ab137fb2e5f855c646f"
+    },
+    {
+      "path": "data/tiny_training/train/raw.list",
+      "sha256": "1a0c33803e414b19b78542417867703317da2e66111f73f7b8a6fc3dc98e558d"
+    },
+    {
+      "path": "data/tiny_training/train/samples.jsonl",
+      "sha256": "1a0c33803e414b19b78542417867703317da2e66111f73f7b8a6fc3dc98e558d"
+    },
+    {
+      "path": "data/tiny_training/train/train_000_mix.wav",
+      "sha256": "b40e14540f5e3464c64632bdddad266c635fd124f831d101fa0836ef9919a814"
+    },
+    {
+      "path": "data/tiny_training/train/train_000_s1.wav",
+      "sha256": "649bf4ae101eb4b222508d1b10ead4de267dba8e9cf6565ff9a2e731246a186f"
+    },
+    {
+      "path": "data/tiny_training/train/train_000_s2.wav",
+      "sha256": "114c9203382a33a31fdbbdcfd56c826a9a5057c17d466201e9120df83d62d1aa"
+    },
+    {
+      "path": "data/tiny_training/train/train_001_mix.wav",
+      "sha256": "fc356b258e35835452b5f8f490648b2199ef26922b293121b345b61105cca69f"
+    },
+    {
+      "path": "data/tiny_training/train/train_001_s1.wav",
+      "sha256": "835a52021d0be2ea8f5d60a5f97b6728f7b1b5efb814d3c7fce622a7697bcd36"
+    },
+    {
+      "path": "data/tiny_training/train/train_001_s2.wav",
+      "sha256": "0b62c99dab68b6d9d61216128bed4fa2b729e89b7a71c06958b7f971b0284b8c"
+    },
+    {
+      "path": "data/tiny_training/train/train_002_mix.wav",
+      "sha256": "e50b478bf4ab42220602621cb2cce5488ff13cdf54da63e87a046f9b8527a463"
+    },
+    {
+      "path": "data/tiny_training/train/train_002_s1.wav",
+      "sha256": "bc8ea10fba2b9a6a8ecf380cb61285aab612a75787e7ed5f80fe3f46c5282b05"
+    },
+    {
+      "path": "data/tiny_training/train/train_002_s2.wav",
+      "sha256": "8811532e9bba7448a10ec117f2b2a14883b7a04c92fa7757773d686ab24d9846"
+    },
+    {
+      "path": "data/tiny_training/train/train_003_mix.wav",
+      "sha256": "f202c04cfbeed9fc07c81fda5a6f4763cafa52f5a5bf60fa553b6201dfec07d5"
+    },
+    {
+      "path": "data/tiny_training/train/train_003_s1.wav",
+      "sha256": "649bf4ae101eb4b222508d1b10ead4de267dba8e9cf6565ff9a2e731246a186f"
+    },
+    {
+      "path": "data/tiny_training/train/train_003_s2.wav",
+      "sha256": "c4e61d312deec8b9d3f38ee88d89fe1cb1c893f26efdf03a340e72a063b48c1b"
+    },
+    {
+      "path": "data/tiny_training/train/train_004_mix.wav",
+      "sha256": "367c673b7cdc64cdb13d71e605a5b35134b0e56a559378d15782d806fb1d3868"
+    },
+    {
+      "path": "data/tiny_training/train/train_004_s1.wav",
+      "sha256": "7032d46a0ca5aa017f5e67ba1192e69a0e82f02c8c0a40e109d4d7851461acb7"
+    },
+    {
+      "path": "data/tiny_training/train/train_004_s2.wav",
+      "sha256": "f9e422505efa55472e7f38f6d1737483ebe3f808a634468363d8c2e57e57bd3c"
+    },
+    {
+      "path": "data/tiny_training/train/train_005_mix.wav",
+      "sha256": "1c3e330e4308440d4bf89c6da5c8449c2af50321bfb05681b60095e0190ab529"
+    },
+    {
+      "path": "data/tiny_training/train/train_005_s1.wav",
+      "sha256": "12d8e9de848c36bd0a365948ef7929a068e828d23290575aa1459ecfe895258f"
+    },
+    {
+      "path": "data/tiny_training/train/train_005_s2.wav",
+      "sha256": "ec928bcf7ea13b4359b6fef4816b78ed4946cbbf139aa1f757b510e2b28b73e4"
+    },
+    {
+      "path": "data/tiny_training/train/train_006_mix.wav",
+      "sha256": "4d61e5189fb27d683a2d064ec70d4d7ce932226299402346f0e1c9eba6dabe50"
+    },
+    {
+      "path": "data/tiny_training/train/train_006_s1.wav",
+      "sha256": "7032d46a0ca5aa017f5e67ba1192e69a0e82f02c8c0a40e109d4d7851461acb7"
+    },
+    {
+      "path": "data/tiny_training/train/train_006_s2.wav",
+      "sha256": "39991077de2a97ab7d8f868a9f6a4089fa2f4787b76c54085fea50458ed3b21a"
+    },
+    {
+      "path": "data/tiny_training/train/train_007_mix.wav",
+      "sha256": "c4b8288e4edc4893004366bee022e58d24a9566a0c07d1d6447b4234f670f371"
+    },
+    {
+      "path": "data/tiny_training/train/train_007_s1.wav",
+      "sha256": "7032d46a0ca5aa017f5e67ba1192e69a0e82f02c8c0a40e109d4d7851461acb7"
+    },
+    {
+      "path": "data/tiny_training/train/train_007_s2.wav",
+      "sha256": "53bb7761abe0149a09ed9b4092e9f9a26bd70aa285d63ec8bd2a54825bc003ec"
+    },
+    {
+      "path": "data/tiny_training/train/train_008_mix.wav",
+      "sha256": "30d31165ca97a54104200cfbe36cd87cabda187c677170b79a31646c0d08b049"
+    },
+    {
+      "path": "data/tiny_training/train/train_008_s1.wav",
+      "sha256": "fa270bf934f9f5517908c9b4e974177b5eb03f5927e94cc92ed74211b5bcfbb2"
+    },
+    {
+      "path": "data/tiny_training/train/train_008_s2.wav",
+      "sha256": "42fdc76f4d36726306d24bd6327d2f27dd798b23620f5b3a90b7b5de41b87a20"
+    },
+    {
+      "path": "data/tiny_training/train/train_009_mix.wav",
+      "sha256": "a82912b5da0b1e760f02158514d906ebeb680603bc5f97804634e670013bd322"
+    },
+    {
+      "path": "data/tiny_training/train/train_009_s1.wav",
+      "sha256": "3369693c3d1817bf693865faa52267171409d2a5d99891215897b15528c17b8a"
+    },
+    {
+      "path": "data/tiny_training/train/train_009_s2.wav",
+      "sha256": "b976be44fa77faf4152397fc48394e609d51a9514b3b7f3df2262238c30abe96"
+    },
+    {
+      "path": "data/tiny_training/train/train_010_mix.wav",
+      "sha256": "6a46e4ea843aaef40e588c25b2d7b3ba5cc3d5e96ee810aef05589dc81738984"
+    },
+    {
+      "path": "data/tiny_training/train/train_010_s1.wav",
+      "sha256": "3369693c3d1817bf693865faa52267171409d2a5d99891215897b15528c17b8a"
+    },
+    {
+      "path": "data/tiny_training/train/train_010_s2.wav",
+      "sha256": "38e8074e2120dbd2dc6fff935a84977f7e316dfbc549c65da92088955bf5fdb8"
+    },
+    {
+      "path": "data/tiny_training/train/train_011_mix.wav",
+      "sha256": "d6bc4f1cdaa4312272df30b65a2d2635d15d154690446a91d863da675c89cfc4"
+    },
+    {
+      "path": "data/tiny_training/train/train_011_s1.wav",
+      "sha256": "3369693c3d1817bf693865faa52267171409d2a5d99891215897b15528c17b8a"
+    },
+    {
+      "path": "data/tiny_training/train/train_011_s2.wav",
+      "sha256": "3902cc2ecb032e77fb9af75683fe9d3aa6d3b6dc02c741ff44325477f3e35ae8"
+    },
+    {
+      "path": "data/tiny_training/train/train_012_mix.wav",
+      "sha256": "210fb6a0149d79d2614265ebf2cb5021fd8a833a5d3782a557ca93186a379a44"
+    },
+    {
+      "path": "data/tiny_training/train/train_012_s1.wav",
+      "sha256": "8eb9bb2599f1a1e7b7f3a86ec7b1a3a428313910eb3bbf2c0f9fd3d95e489db2"
+    },
+    {
+      "path": "data/tiny_training/train/train_012_s2.wav",
+      "sha256": "114c9203382a33a31fdbbdcfd56c826a9a5057c17d466201e9120df83d62d1aa"
+    },
+    {
+      "path": "data/tiny_training/train/train_013_mix.wav",
+      "sha256": "74d302c5bd485e3ce935c06e897a78e2ade2668094469ee03b076c72e73aab60"
+    },
+    {
+      "path": "data/tiny_training/train/train_013_s1.wav",
+      "sha256": "8eb9bb2599f1a1e7b7f3a86ec7b1a3a428313910eb3bbf2c0f9fd3d95e489db2"
+    },
+    {
+      "path": "data/tiny_training/train/train_013_s2.wav",
+      "sha256": "f0694207c603624a27775f8721f83666908279dc23499778fab180368063ce03"
+    },
+    {
+      "path": "data/tiny_training/train/train_014_mix.wav",
+      "sha256": "a5fda7f3c1abaa93329195de979593ea43553a61113ac9b2634b50de7c6c092f"
+    },
+    {
+      "path": "data/tiny_training/train/train_014_s1.wav",
+      "sha256": "5a4d5453b759d9657d13ea55e3d8f3aa35634bb6dca26987a4dd9d1a5330a406"
+    },
+    {
+      "path": "data/tiny_training/train/train_014_s2.wav",
+      "sha256": "c0a490bcd0fdac6717d08b0aacb62e842d7de27581fe7ff06138c023d45ac5ac"
+    },
+    {
+      "path": "data/tiny_training/train/train_015_mix.wav",
+      "sha256": "63a213d581cdd38c06418bb6ae370122a94e7ff3e962bdd35dbc0eddd6ffb1b5"
+    },
+    {
+      "path": "data/tiny_training/train/train_015_s1.wav",
+      "sha256": "8eb9bb2599f1a1e7b7f3a86ec7b1a3a428313910eb3bbf2c0f9fd3d95e489db2"
+    },
+    {
+      "path": "data/tiny_training/train/train_015_s2.wav",
+      "sha256": "c4e61d312deec8b9d3f38ee88d89fe1cb1c893f26efdf03a340e72a063b48c1b"
+    },
+    {
+      "path": "data/tiny_training/val/audio.json",
+      "sha256": "dd7eb19a7fd2712b3be1686f504a437570dd60dd71414001f6be5a73c1642bfe"
+    },
+    {
+      "path": "data/tiny_training/val/cues.yaml",
+      "sha256": "1eadbdddf13072d7429c0a4e773bde2659f14d950890d1d80771724250a93369"
+    },
+    {
+      "path": "data/tiny_training/val/enroll_5390.wav",
+      "sha256": "63a3934a5d0f4ac88a9fd044c0ece7ebc2c9dc38471fac1130936dfadfce7fa4"
+    },
+    {
+      "path": "data/tiny_training/val/enroll_6181.wav",
+      "sha256": "4be0bc2652fb32ba148bd297471c379b12c82fad158447d9e56f1dbe8201b373"
+    },
+    {
+      "path": "data/tiny_training/val/raw.list",
+      "sha256": "764b50a1ee192a9592f18c073d82c2c17b4876364296b8eb3e99d166d695acad"
+    },
+    {
+      "path": "data/tiny_training/val/samples.jsonl",
+      "sha256": "764b50a1ee192a9592f18c073d82c2c17b4876364296b8eb3e99d166d695acad"
+    },
+    {
+      "path": "data/tiny_training/val/val_000_mix.wav",
+      "sha256": "f04c91cb6f05ce4c5a3d3cdcc6c27698d090fbdbd7d29329a5feb8a51a7f0935"
+    },
+    {
+      "path": "data/tiny_training/val/val_000_s1.wav",
+      "sha256": "bc0162fd2587436b83e8274a7bcfb2f216170b0dbefe79c8ef6b375b986b71cc"
+    },
+    {
+      "path": "data/tiny_training/val/val_000_s2.wav",
+      "sha256": "488610f773bbedb8031399863e87af4be1d3c09f462cefbc63629ddc498ee9fe"
+    },
+    {
+      "path": "data/tiny_training/val/val_001_mix.wav",
+      "sha256": "79ed3ceec41a99691c6dc63fe188936bd5770a337b794580f87dab2af4b51fc1"
+    },
+    {
+      "path": "data/tiny_training/val/val_001_s1.wav",
+      "sha256": "bc0162fd2587436b83e8274a7bcfb2f216170b0dbefe79c8ef6b375b986b71cc"
+    },
+    {
+      "path": "data/tiny_training/val/val_001_s2.wav",
+      "sha256": "95bd3b97139d0fc47e728f1b43e80e438cc3f3c002c39297c7cb95b771490256"
+    },
+    {
+      "path": "data/tiny_training/val/val_002_mix.wav",
+      "sha256": "5b016b7e802bf231d8fbf40d843636909a5566a44003ffa3351f541b2294435c"
+    },
+    {
+      "path": "data/tiny_training/val/val_002_s1.wav",
+      "sha256": "bc0162fd2587436b83e8274a7bcfb2f216170b0dbefe79c8ef6b375b986b71cc"
+    },
+    {
+      "path": "data/tiny_training/val/val_002_s2.wav",
+      "sha256": "e51070b89e28ffa57e27c011e9cb019e475e9b6d9bd5733efb3a680759048747"
+    },
+    {
+      "path": "data/tiny_training/val/val_003_mix.wav",
+      "sha256": "0030303181025b87969bd9853bc741b748ddd88085db693b4bcdfd8fb23ba441"
+    },
+    {
+      "path": "data/tiny_training/val/val_003_s1.wav",
+      "sha256": "bc0162fd2587436b83e8274a7bcfb2f216170b0dbefe79c8ef6b375b986b71cc"
+    },
+    {
+      "path": "data/tiny_training/val/val_003_s2.wav",
+      "sha256": "2893ab06e6e67c4e02e88a01beebe552ab943327c365ee2c2258d0298eb5d899"
+    }
+  ]
+}

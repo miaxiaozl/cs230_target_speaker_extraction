@@ -13,7 +13,8 @@ analysis/synthesis windows as proposed interventions.
 Current status: one pretrained CPU example and its English WER scoring are
 working; the future-dependency audit is complete. Original-window streaming is
 implemented on this branch, with numerical, future-audio and state/boundary
-validation. Shorter-delay frontends, distillation and training are not yet run.
+validation. GPU inference and a 64-update training/save/resume smoke check are
+complete. Shorter-delay frontends, distillation and benchmark training are pending.
 
 Update (Mia Lapiere, November 7, 2026): original-window stateful streaming is
 now implemented and reproduces whole-file inference; see the
@@ -22,11 +23,13 @@ now implemented and reproduces whole-file inference; see the
 November 8 follow-up: validation now fails on incorrect output and checks that
 future input cannot change already-released samples. See the
 [validation results](results/2026-11-08-streaming-validation/README.md).
-The EC2 GPU quota increase is reported approved; GPU setup is the next step.
+The EC2 GPU quota increase is approved and the shared GPU environment is ready.
 
 AWS update: the [GPU environment and first inference check](docs/AWS_GPU_SETUP.md)
 are complete; [results and output audio](results/2026-11-08-aws-gpu/README.md)
-are available directly in the repository. Training smoke-check work is next.
+are available directly in the repository. The
+[tiny training/save/resume check](docs/TINY_TRAINING.md) also passed, with
+[logs, configurations and results](results/2026-11-08-tiny-training/README.md).
 
 ## Baseline copy
 
@@ -107,8 +110,9 @@ below.
 For AWS training, start from the upstream Python 3.10 setup instructions
 in `vendor/wesep-real-tse/README.md`. Install a CUDA-enabled matching
 PyTorch/torchaudio pair, the upstream requirements, and the pinned WeSpeaker
-dependency documented there. The AWS GPU environment has not yet been installed
-or validated. For local CPU inference, use the verified environment described
+dependency documented there. Our tested GPU environment and training-smoke
+commands are now documented in [AWS setup](docs/AWS_GPU_SETUP.md) and
+[tiny training](docs/TINY_TRAINING.md). For local CPU inference, use the environment described
 above. Do not assume the example training recipe works unchanged on a new machine.
 
 Download the official `spk_emb_causal_100` checkpoint and its matching
@@ -380,5 +384,6 @@ PyTorch environment.
    for the only copy of results.
 
 No AWS resources have been created through this work. Local pretrained CPU inference and English
-ASR/WER scoring have been verified on one REAL-T DEV example. Training and
-evaluation across a benchmark set have not yet been run.
+ASR/WER scoring have been verified on one REAL-T DEV example. A 64-update
+warm-started training/save/resume check passed on custom LibriSpeech fixtures.
+Training and evaluation across a benchmark set have not yet been run.
