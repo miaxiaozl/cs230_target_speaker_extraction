@@ -24,6 +24,10 @@ future input cannot change already-released samples. See the
 [validation results](results/2026-11-08-streaming-validation/README.md).
 The EC2 GPU quota increase is reported approved; GPU setup is the next step.
 
+AWS update: the [GPU environment and first inference check](docs/AWS_GPU_SETUP.md)
+are complete; [results and output audio](results/2026-11-08-aws-gpu/README.md)
+are available directly in the repository. Training smoke-check work is next.
+
 ## Baseline copy
 
 `vendor/wesep-real-tse/` is a complete source snapshot of the official

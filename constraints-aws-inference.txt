@@ -1,0 +1,3 @@
+# Install official cu126 wheels first; preserve them during dependency resolution.
+torch==2.7.1+cu126
+torchaudio==2.7.1+cu126

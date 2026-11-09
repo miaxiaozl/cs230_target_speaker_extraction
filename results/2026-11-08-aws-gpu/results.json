@@ -1,0 +1,107 @@
+{
+  "scope": "Whole-file pretrained CUDA inference smoke check, not streaming latency or training.",
+  "source_commit": "0e7fefa911c38bbe15df47cbe94319b5d68d75cf",
+  "python": "3.10.22",
+  "platform": "Linux-6.17.0-1013-aws-x86_64-with-glibc2.39",
+  "torch": "2.7.1+cu126",
+  "torchaudio": "2.7.1+cu126",
+  "torch_cuda_runtime": "12.6",
+  "cudnn": 92000,
+  "cuda_available": true,
+  "gpu": "Tesla T4",
+  "driver_info": "Tesla T4, 595.58.03, 15360 MiB",
+  "cpu_threads": 4,
+  "model": "spk_emb_causal_100",
+  "checkpoint": {
+    "source_repository": "https://github.com/REAL-TSE/wesep-real-tse",
+    "download_url": "https://drive.google.com/uc?export=download&id=1M4UqK2A2EeHmQ0pCevYqBgaYn3RvklgC",
+    "archive": "real-tse-ckpt.zip",
+    "archive_size_bytes": 1048798335,
+    "model": "spk_emb_causal_100",
+    "download_method": "HTTP ranges; extracted only the causal speaker-embedding model",
+    "zip_crc_verified": true,
+    "sha256": {
+      "config.yaml": "80820eb78de6639160f7124d09cbacbc8397e321d8075721e89edb7cec50a0fa",
+      "avg_model.pt": "42b73219eefefcbba4b5da0dcb89dce292359c9f93b1a951c7b6d196da2155b3"
+    }
+  },
+  "example": {
+    "dataset": "REAL-TSE/REAL-T",
+    "revision": "39ca3b88ffd4ce6078c1d045a3e8711fa2bd2f17",
+    "split": "DEV",
+    "subset": "AMI",
+    "row": {
+      "mixture_utterance": "EN2002d_mixture_590.94_597.38",
+      "enrolment_speakers_utterance": "EN2002a_FEO072_816.53_822.42",
+      "source": "AMI",
+      "language": "en",
+      "total_number_of_speaker": "3",
+      "speaker": "FEO072",
+      "gender": "F",
+      "speaker_ratio": "0.83",
+      "mixture_ratio": "0.81",
+      "enrolment_speakers_duration": "5.89",
+      "mixture_overlap_duration": "5.2",
+      "mixture_duration": "6.44",
+      "ground_truth_transcript": "i mean do we do we care if you know why not w i think you know it would be it would be difficult"
+    },
+    "files": {
+      "mixture": {
+        "path": "data/real_t_smoke/mixture.wav",
+        "source_path": "REAL-T-dev/mixtures/EN2002d_mixture_590.94_597.38.wav",
+        "url": "https://huggingface.co/datasets/REAL-TSE/REAL-T/resolve/39ca3b88ffd4ce6078c1d045a3e8711fa2bd2f17/REAL-T-dev/mixtures/EN2002d_mixture_590.94_597.38.wav",
+        "sha256": "9e3b839a2cc7806eab46d25f9024ecc1daad705e355782b6f43b4158341cf310",
+        "sample_rate": 16000,
+        "samples": 103040,
+        "duration_seconds": 6.44,
+        "channels": 1
+      },
+      "enrollment": {
+        "path": "data/real_t_smoke/enrollment.wav",
+        "source_path": "REAL-T-dev/enrolment_speakers/EN2002a_FEO072_816.53_822.42.wav",
+        "url": "https://huggingface.co/datasets/REAL-TSE/REAL-T/resolve/39ca3b88ffd4ce6078c1d045a3e8711fa2bd2f17/REAL-T-dev/enrolment_speakers/EN2002a_FEO072_816.53_822.42.wav",
+        "sha256": "d971b9f0d97d772f819e7fe7e253bb3226b2a8254ada4138e6bfee915d77be03",
+        "sample_rate": 16000,
+        "samples": 94240,
+        "duration_seconds": 5.89,
+        "channels": 1
+      }
+    }
+  },
+  "cuda_forward_backward_probe_passed": true,
+  "model_load_and_transfer_seconds": 3.636109938000118,
+  "cold_extraction_seconds": 24.56855786999995,
+  "warm_extraction_seconds": [
+    0.21446444299999712,
+    0.2134026360001826,
+    0.2155349310000929
+  ],
+  "warm_median_seconds": 0.21446444299999712,
+  "warm_median_real_time_factor": 0.03330193214285669,
+  "gpu_repeat_max_abs_diff": 0.0,
+  "peak_cuda_allocated_mib": 635.42041015625,
+  "peak_cuda_reserved_mib": 708.0,
+  "cpu_gpu_cached_embedding_agreement": {
+    "max_abs_diff": 4.0046870708465576e-08,
+    "snr_db": 125.1106025097311,
+    "passed": true,
+    "max_abs_diff_tolerance": 0.0001,
+    "min_snr_db": 60,
+    "note": "Raw outputs with one identical CPU-computed embedding; separate from timed upstream-wrapper runs."
+  },
+  "output": "outputs/aws_gpu_baseline/extracted.wav",
+  "output_sha256": "b53406d4aef07df85534d74082ec0d542eee521ed4e5248368484e2ec3502f39",
+  "output_samples": 103040,
+  "output_peak": 0.8999999761581421,
+  "output_rms": 0.10173356533050537,
+  "output_normalization": true,
+  "seed": 42,
+  "vad": false,
+  "tf32": false,
+  "limitations": [
+    "One REAL-T DEV example; no ASR rescoring.",
+    "No training data or upstream trainer/save/resume check.",
+    "Whole-file peak normalization retains offline future dependence.",
+    "PyTorch allocator peaks exclude some driver/library memory."
+  ]
+}
