@@ -197,6 +197,22 @@ past-only gain controller; do not normalize the concatenated stream by its
 whole-recording peak. The older `run_local_example.py` intentionally retains
 whole-file normalization for the original offline reproduction.
 
+## 7. Evaluate the fixed twenty-trial English DEV pilot
+
+After inference/scoring setup and both extraction/English-ASR checkpoints:
+
+```bash
+python scripts/download_dev20.py
+python scripts/evaluate_dev20.py --threads 4 --output-dir outputs/real_t_dev20_pilot
+```
+
+See [DEV20_EVALUATION.md](DEV20_EVALUATION.md) for the prespecified selection,
+word-weighted aggregation, hashes, output-length convention and limitations.
+The completed pilot and official per-trial CSVs are saved in
+[results/2026-11-09-dev20](../results/2026-11-09-dev20/README.md).
+Future training uses the separate [fixed encoder policy](TRAINING_POLICY.md).
+The original checkpoint and this DEV evaluation are not fine-tuned on DEV data.
+
 ## Preserve results and continue
 
 Large models, working audio directories, local environments, and generated

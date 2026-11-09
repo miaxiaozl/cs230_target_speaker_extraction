@@ -1,0 +1,2073 @@
+{
+  "settings": {
+    "selection_sha256": "4db83cc6d33c30906f7950590f444300edffee23a3d1116f095ac341ce1dbcea",
+    "checkpoint": {
+      "config.yaml": "80820eb78de6639160f7124d09cbacbc8397e321d8075721e89edb7cec50a0fa",
+      "avg_model.pt": "42b73219eefefcbba4b5da0dcb89dce292359c9f93b1a951c7b6d196da2155b3"
+    },
+    "asr_model_files": {
+      "encoder-epoch-30-avg-1.onnx": "a43b4e5e83805a9e783d1f56c273a8658ac2ccae469ae39346fb7606f5f2029a",
+      "decoder-epoch-30-avg-1.onnx": "852b65653e65ec5436b61ab8cea819847666c1dd4c5821a94989788f85adbe76",
+      "joiner-epoch-30-avg-1.onnx": "4cfc9594c182ec1bfaf7327585a2991c0c6083010fd3eb91cfd03d82c72b3643",
+      "tokens.txt": "0ef7d736bf4de3ef947292e4b119ef13f6808cd5f3aec225a843a7135ac1c2ce"
+    },
+    "asr": "zipformer-en",
+    "decoding": "greedy_search",
+    "precision": "fp32",
+    "device": "cpu",
+    "threads": 4,
+    "seed_per_trial": 42,
+    "output_normalization": true,
+    "vad": false,
+    "torch": "2.7.1",
+    "sherpa_onnx": "1.12.30",
+    "evaluator_source_sha256": "f60ab3af7c468ca35d6b44c31c60eb2c4f22d90fac8560da08f9403c3cb4992e",
+    "script_sha256": "2906283bc1548f6c547d1d8e99f9432860da524cb42048645fcd49d1968fe7e4"
+  },
+  "signature": "6ad321286eb8d5bd75d41ef76aa7e0d217e3b9bbb41779c7068e2d1b4a2e07d8",
+  "selection": {
+    "dataset": "REAL-TSE/REAL-T",
+    "revision": "39ca3b88ffd4ce6078c1d045a3e8711fa2bd2f17",
+    "split": "DEV",
+    "subset": "AMI",
+    "language": "en",
+    "seed": 20261109,
+    "metadata_source": "REAL-T-dev/DEV/AMI_meta.csv",
+    "metadata_sha256": "2ce8edff0c6c1c9efe69ab94f635a31499a11adf43d671887d6b2a27966bc008",
+    "selection_rule": "Before extraction/ASR: English AMI; mixture/enrollment 5\u201330 s; reference >=5 whitespace words; exclude previously scored mixture; choose one enrollment/target per unique mixture using fixed RNG over sorted candidates; shuffle within recordings and round-robin across shuffled recording IDs until 20.",
+    "eligible_unique_mixtures": 121,
+    "license": "REAL-T CC BY-SA 4.0; underlying AMI CC BY 4.0; attribution in references.bib and dataset card.",
+    "scope": "Balanced short-clip English AMI DEV pilot; not the full REAL-T English benchmark. No training on these trials.",
+    "trials": [
+      {
+        "trial_id": "dev20_01",
+        "row": {
+          "mixture_utterance": "TS3003b_mixture_889.39_906.83",
+          "enrolment_speakers_utterance": "TS3003a_MTD009PM_596.78_607.44",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "4",
+          "speaker": "MTD009PM",
+          "gender": "M",
+          "speaker_ratio": "0.67",
+          "mixture_ratio": "0.33",
+          "enrolment_speakers_duration": "10.66",
+          "mixture_overlap_duration": "5.77",
+          "mixture_duration": "17.44",
+          "ground_truth_transcript": "yeah that is right maybe we can 1st listen to your presentation and then we have a little discussion about the requirements and design"
+        }
+      },
+      {
+        "trial_id": "dev20_02",
+        "row": {
+          "mixture_utterance": "ES2004c_mixture_807.97_819.17",
+          "enrolment_speakers_utterance": "ES2004c_FEE013_1912.67_1920.76",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "3",
+          "speaker": "FEE013",
+          "gender": "F",
+          "speaker_ratio": "0.85",
+          "mixture_ratio": "0.46",
+          "enrolment_speakers_duration": "8.09",
+          "mixture_overlap_duration": "5.17",
+          "mixture_duration": "11.2",
+          "ground_truth_transcript": "can we think about that cause if we are doing the kinetic thing and it is well add it in to think about"
+        }
+      },
+      {
+        "trial_id": "dev20_03",
+        "row": {
+          "mixture_utterance": "ES2004d_mixture_1443.76_1457.22",
+          "enrolment_speakers_utterance": "ES2004d_MEO015_1713.26_1725.81",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "3",
+          "speaker": "MEO015",
+          "gender": "M",
+          "speaker_ratio": "0.65",
+          "mixture_ratio": "0.44",
+          "enrolment_speakers_duration": "12.55",
+          "mixture_overlap_duration": "5.95",
+          "mixture_duration": "13.46",
+          "ground_truth_transcript": "what i feel is customers never said anything about the battery it is internal nobody looks into the battery but shape and colors that is something we should not comprimi"
+        }
+      },
+      {
+        "trial_id": "dev20_04",
+        "row": {
+          "mixture_utterance": "EN2002b_mixture_536.65_560.10",
+          "enrolment_speakers_utterance": "EN2002b_FEO072_1351.84_1362.32",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "4",
+          "speaker": "FEO072",
+          "gender": "F",
+          "speaker_ratio": "0.63",
+          "mixture_ratio": "0.24",
+          "enrolment_speakers_duration": "10.48",
+          "mixture_overlap_duration": "5.52",
+          "mixture_duration": "23.45",
+          "ground_truth_transcript": "we should probably d sorry we should probably do another responsibility of packages as well that is what he hinted that we should also indicate who who is responsible for what from now on well you could put you know yeah i do not know"
+        }
+      },
+      {
+        "trial_id": "dev20_05",
+        "row": {
+          "mixture_utterance": "IS1009c_mixture_1687.20_1699.99",
+          "enrolment_speakers_utterance": "IS1009c_FIO087_498.50_507.12",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "4",
+          "speaker": "FIO087",
+          "gender": "F",
+          "speaker_ratio": "0.68",
+          "mixture_ratio": "0.61",
+          "enrolment_speakers_duration": "8.62",
+          "mixture_overlap_duration": "7.8",
+          "mixture_duration": "12.79",
+          "ground_truth_transcript": "and supplements like different types of features buttons like can have a f mute button or a swapping button recogniser yes"
+        }
+      },
+      {
+        "trial_id": "dev20_06",
+        "row": {
+          "mixture_utterance": "TS3003c_mixture_971.11_997.73",
+          "enrolment_speakers_utterance": "TS3003d_MTD0010ID_1227.04_1232.99",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "2",
+          "speaker": "MTD0010ID",
+          "gender": "M",
+          "speaker_ratio": "0.74",
+          "mixture_ratio": "0.27",
+          "enrolment_speakers_duration": "5.95",
+          "mixture_overlap_duration": "7.24",
+          "mixture_duration": "26.62",
+          "ground_truth_transcript": "yes w there there are 4 options we could use the basic normal battery a hand dynamo but i do not think that is really an option you do not want to swing before you can watch television solar cells but not every room is very light so it is not a very good option or the kinetic energy"
+        }
+      },
+      {
+        "trial_id": "dev20_07",
+        "row": {
+          "mixture_utterance": "IS1009b_mixture_1985.04_2014.63",
+          "enrolment_speakers_utterance": "IS1009c_FIE088_1660.26_1666.48",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "4",
+          "speaker": "FIE088",
+          "gender": "F",
+          "speaker_ratio": "0.75",
+          "mixture_ratio": "0.51",
+          "enrolment_speakers_duration": "6.22",
+          "mixture_overlap_duration": "14.98",
+          "mixture_duration": "29.59",
+          "ground_truth_transcript": "but i think i i think to sum it up the target group is basically everybody if money permits we can address some features for some subgroups within that do we agree do we do we agree on on that in principle like money will tell whether we will be able to do that or not okay so now i understand it is lunch break"
+        }
+      },
+      {
+        "trial_id": "dev20_08",
+        "row": {
+          "mixture_utterance": "EN2002d_mixture_1521.63_1537.63",
+          "enrolment_speakers_utterance": "EN2002a_FEO070_1798.18_1809.91",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "3",
+          "speaker": "FEO070",
+          "gender": "F",
+          "speaker_ratio": "0.79",
+          "mixture_ratio": "0.42",
+          "enrolment_speakers_duration": "11.73",
+          "mixture_overlap_duration": "6.71",
+          "mixture_duration": "16.0",
+          "ground_truth_transcript": "in our timeline we r put in 25th and that is the friday i think yeah i am just that is why i am trying to find his his dates whatever"
+        }
+      },
+      {
+        "trial_id": "dev20_09",
+        "row": {
+          "mixture_utterance": "ES2004b_mixture_2248.69_2268.48",
+          "enrolment_speakers_utterance": "ES2004c_FEE013_1912.67_1920.76",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "4",
+          "speaker": "FEE013",
+          "gender": "F",
+          "speaker_ratio": "0.8",
+          "mixture_ratio": "0.41",
+          "enrolment_speakers_duration": "8.09",
+          "mixture_overlap_duration": "8.18",
+          "mixture_duration": "19.79",
+          "ground_truth_transcript": "we have got the buttons but i think we will work through that with the design of it yes yes and we have talked about there being an alarm or something a beeping for being lost"
+        }
+      },
+      {
+        "trial_id": "dev20_10",
+        "row": {
+          "mixture_utterance": "IS1009a_mixture_663.80_684.01",
+          "enrolment_speakers_utterance": "IS1009d_FIO089_1559.17_1566.91",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "4",
+          "speaker": "FIO089",
+          "gender": "F",
+          "speaker_ratio": "0.71",
+          "mixture_ratio": "0.48",
+          "enrolment_speakers_duration": "7.74",
+          "mixture_overlap_duration": "9.66",
+          "mixture_duration": "20.21",
+          "ground_truth_transcript": "well because you are s because you are silly because people are silly i mean it could be on well i if it were like on top of your bookcase and you usually kept it on the coffee table you know well maybe we have to move along okay"
+        }
+      },
+      {
+        "trial_id": "dev20_11",
+        "row": {
+          "mixture_utterance": "ES2004a_mixture_815.22_834.54",
+          "enrolment_speakers_utterance": "ES2004a_FEE013_95.66_115.95",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "4",
+          "speaker": "FEE013",
+          "gender": "F",
+          "speaker_ratio": "0.58",
+          "mixture_ratio": "0.54",
+          "enrolment_speakers_duration": "20.29",
+          "mixture_overlap_duration": "10.48",
+          "mixture_duration": "19.32",
+          "ground_truth_transcript": "my grandad can answer his mobile phone but he could not even dream of texting or something like that i do not think they tape things i do not think they use"
+        }
+      },
+      {
+        "trial_id": "dev20_12",
+        "row": {
+          "mixture_utterance": "EN2002c_mixture_632.85_654.31",
+          "enrolment_speakers_utterance": "EN2002c_MEE071_1079.14_1090.65",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "3",
+          "speaker": "MEE071",
+          "gender": "M",
+          "speaker_ratio": "0.79",
+          "mixture_ratio": "0.35",
+          "enrolment_speakers_duration": "11.51",
+          "mixture_overlap_duration": "7.57",
+          "mixture_duration": "21.46",
+          "ground_truth_transcript": "what we want yeah i thought the other stuff was more important anyway so i did that 1st no design the gui 1st and cause it it w the problem is if you change the classes it the object is serial numbers change and you can not re load the object so all the processing has to be done over again and i have not quite finished it so"
+        }
+      },
+      {
+        "trial_id": "dev20_13",
+        "row": {
+          "mixture_utterance": "TS3003d_mixture_2016.37_2025.42",
+          "enrolment_speakers_utterance": "TS3003a_MTD009PM_50.08_58.14",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "4",
+          "speaker": "MTD009PM",
+          "gender": "M",
+          "speaker_ratio": "0.81",
+          "mixture_ratio": "0.57",
+          "enrolment_speakers_duration": "8.06",
+          "mixture_overlap_duration": "5.14",
+          "mixture_duration": "9.05",
+          "ground_truth_transcript": "no it is because of the finance sheet yeah the room was yeah"
+        }
+      },
+      {
+        "trial_id": "dev20_14",
+        "row": {
+          "mixture_utterance": "EN2002a_mixture_2106.03_2125.21",
+          "enrolment_speakers_utterance": "EN2002a_FEO070_2069.57_2074.93",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "4",
+          "speaker": "FEO070",
+          "gender": "F",
+          "speaker_ratio": "0.81",
+          "mixture_ratio": "0.61",
+          "enrolment_speakers_duration": "5.36",
+          "mixture_overlap_duration": "11.65",
+          "mixture_duration": "19.18",
+          "ground_truth_transcript": "0 yeah yeah and now we have 7% of the course already done is quite good so if y if you are okay with having 0"
+        }
+      },
+      {
+        "trial_id": "dev20_15",
+        "row": {
+          "mixture_utterance": "IS1009d_mixture_1676.40_1702.96",
+          "enrolment_speakers_utterance": "IS1009b_FIO089_875.55_882.70",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "3",
+          "speaker": "FIO089",
+          "gender": "F",
+          "speaker_ratio": "1.0",
+          "mixture_ratio": "0.24",
+          "enrolment_speakers_duration": "7.15",
+          "mixture_overlap_duration": "6.41",
+          "mixture_duration": "26.56",
+          "ground_truth_transcript": "well then again if we are going to do the speech recognition thing we are gon there going to be some buttons that are going to have to be added for that for the recording of the the speech so that that is where we are going to have to do maybe we can eliminate one of the mute buttons instead of having 2 mute buttons and then maybe we can do something with the"
+        }
+      },
+      {
+        "trial_id": "dev20_16",
+        "row": {
+          "mixture_utterance": "TS3003b_mixture_1561.87_1588.17",
+          "enrolment_speakers_utterance": "TS3003c_MTD012ME_401.92_422.35",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "3",
+          "speaker": "MTD012ME",
+          "gender": "M",
+          "speaker_ratio": "0.61",
+          "mixture_ratio": "0.31",
+          "enrolment_speakers_duration": "20.43",
+          "mixture_overlap_duration": "8.16",
+          "mixture_duration": "26.3",
+          "ground_truth_transcript": "i think if you if you only l nah think if you are going to include teletext you do i think many people like to use that cause if you should if you want to switch from channel one to like 35 you do not want to push the next channel button 35 times"
+        }
+      },
+      {
+        "trial_id": "dev20_17",
+        "row": {
+          "mixture_utterance": "ES2004c_mixture_1549.26_1575.97",
+          "enrolment_speakers_utterance": "ES2004d_MEO015_1713.26_1725.81",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "4",
+          "speaker": "MEO015",
+          "gender": "M",
+          "speaker_ratio": "0.84",
+          "mixture_ratio": "0.26",
+          "enrolment_speakers_duration": "12.55",
+          "mixture_overlap_duration": "6.86",
+          "mixture_duration": "26.71",
+          "ground_truth_transcript": "okay and 2nd as already discussed with william we are going to have m maybe a g g u i interface in the f in the middle of the flip top and g graphic user interface basically which is what we d do in computer have icons or touch pad or whatever which is like you have on a l icons or something y you have is a good example of g u i graphic user interface"
+        }
+      },
+      {
+        "trial_id": "dev20_18",
+        "row": {
+          "mixture_utterance": "ES2004d_mixture_956.00_975.68",
+          "enrolment_speakers_utterance": "ES2004b_MEE014_212.37_218.53",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "3",
+          "speaker": "MEE014",
+          "gender": "M",
+          "speaker_ratio": "0.57",
+          "mixture_ratio": "0.37",
+          "enrolment_speakers_duration": "6.16",
+          "mixture_overlap_duration": "7.26",
+          "mixture_duration": "19.68",
+          "ground_truth_transcript": "i think it would probably be a a stand it would be a stand it would be quite loud so it would be s p yeah yeah yeah one"
+        }
+      },
+      {
+        "trial_id": "dev20_19",
+        "row": {
+          "mixture_utterance": "EN2002b_mixture_481.87_497.90",
+          "enrolment_speakers_utterance": "EN2002b_FEO072_1351.84_1362.32",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "4",
+          "speaker": "FEO072",
+          "gender": "F",
+          "speaker_ratio": "0.84",
+          "mixture_ratio": "0.5",
+          "enrolment_speakers_duration": "10.48",
+          "mixture_overlap_duration": "8.04",
+          "mixture_duration": "16.03",
+          "ground_truth_transcript": "yeah that is right i i really want to do it i mean it is not it is not going to be difficult if at least have all the information pop up that is already in the meta data file that is going to be no work at all so it is definitely going to be something there"
+        }
+      },
+      {
+        "trial_id": "dev20_20",
+        "row": {
+          "mixture_utterance": "TS3003c_mixture_1983.47_2001.10",
+          "enrolment_speakers_utterance": "TS3003b_MTD011UID_708.93_714.91",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "2",
+          "speaker": "MTD011UID",
+          "gender": "M",
+          "speaker_ratio": "1.0",
+          "mixture_ratio": "0.38",
+          "enrolment_speakers_duration": "5.98",
+          "mixture_overlap_duration": "6.67",
+          "mixture_duration": "17.63",
+          "ground_truth_transcript": "yeah we can make it that is the top so this top this down maybe it is possible to make this side like let us see"
+        }
+      }
+    ]
+  },
+  "data_manifest": {
+    "selection_sha256": "4db83cc6d33c30906f7950590f444300edffee23a3d1116f095ac341ce1dbcea",
+    "selection": {
+      "dataset": "REAL-TSE/REAL-T",
+      "revision": "39ca3b88ffd4ce6078c1d045a3e8711fa2bd2f17",
+      "split": "DEV",
+      "subset": "AMI",
+      "language": "en",
+      "seed": 20261109,
+      "metadata_source": "REAL-T-dev/DEV/AMI_meta.csv",
+      "metadata_sha256": "2ce8edff0c6c1c9efe69ab94f635a31499a11adf43d671887d6b2a27966bc008",
+      "selection_rule": "Before extraction/ASR: English AMI; mixture/enrollment 5\u201330 s; reference >=5 whitespace words; exclude previously scored mixture; choose one enrollment/target per unique mixture using fixed RNG over sorted candidates; shuffle within recordings and round-robin across shuffled recording IDs until 20.",
+      "eligible_unique_mixtures": 121,
+      "license": "REAL-T CC BY-SA 4.0; underlying AMI CC BY 4.0; attribution in references.bib and dataset card.",
+      "scope": "Balanced short-clip English AMI DEV pilot; not the full REAL-T English benchmark. No training on these trials.",
+      "trials": [
+        {
+          "trial_id": "dev20_01",
+          "row": {
+            "mixture_utterance": "TS3003b_mixture_889.39_906.83",
+            "enrolment_speakers_utterance": "TS3003a_MTD009PM_596.78_607.44",
+            "source": "AMI",
+            "language": "en",
+            "total_number_of_speaker": "4",
+            "speaker": "MTD009PM",
+            "gender": "M",
+            "speaker_ratio": "0.67",
+            "mixture_ratio": "0.33",
+            "enrolment_speakers_duration": "10.66",
+            "mixture_overlap_duration": "5.77",
+            "mixture_duration": "17.44",
+            "ground_truth_transcript": "yeah that is right maybe we can 1st listen to your presentation and then we have a little discussion about the requirements and design"
+          }
+        },
+        {
+          "trial_id": "dev20_02",
+          "row": {
+            "mixture_utterance": "ES2004c_mixture_807.97_819.17",
+            "enrolment_speakers_utterance": "ES2004c_FEE013_1912.67_1920.76",
+            "source": "AMI",
+            "language": "en",
+            "total_number_of_speaker": "3",
+            "speaker": "FEE013",
+            "gender": "F",
+            "speaker_ratio": "0.85",
+            "mixture_ratio": "0.46",
+            "enrolment_speakers_duration": "8.09",
+            "mixture_overlap_duration": "5.17",
+            "mixture_duration": "11.2",
+            "ground_truth_transcript": "can we think about that cause if we are doing the kinetic thing and it is well add it in to think about"
+          }
+        },
+        {
+          "trial_id": "dev20_03",
+          "row": {
+            "mixture_utterance": "ES2004d_mixture_1443.76_1457.22",
+            "enrolment_speakers_utterance": "ES2004d_MEO015_1713.26_1725.81",
+            "source": "AMI",
+            "language": "en",
+            "total_number_of_speaker": "3",
+            "speaker": "MEO015",
+            "gender": "M",
+            "speaker_ratio": "0.65",
+            "mixture_ratio": "0.44",
+            "enrolment_speakers_duration": "12.55",
+            "mixture_overlap_duration": "5.95",
+            "mixture_duration": "13.46",
+            "ground_truth_transcript": "what i feel is customers never said anything about the battery it is internal nobody looks into the battery but shape and colors that is something we should not comprimi"
+          }
+        },
+        {
+          "trial_id": "dev20_04",
+          "row": {
+            "mixture_utterance": "EN2002b_mixture_536.65_560.10",
+            "enrolment_speakers_utterance": "EN2002b_FEO072_1351.84_1362.32",
+            "source": "AMI",
+            "language": "en",
+            "total_number_of_speaker": "4",
+            "speaker": "FEO072",
+            "gender": "F",
+            "speaker_ratio": "0.63",
+            "mixture_ratio": "0.24",
+            "enrolment_speakers_duration": "10.48",
+            "mixture_overlap_duration": "5.52",
+            "mixture_duration": "23.45",
+            "ground_truth_transcript": "we should probably d sorry we should probably do another responsibility of packages as well that is what he hinted that we should also indicate who who is responsible for what from now on well you could put you know yeah i do not know"
+          }
+        },
+        {
+          "trial_id": "dev20_05",
+          "row": {
+            "mixture_utterance": "IS1009c_mixture_1687.20_1699.99",
+            "enrolment_speakers_utterance": "IS1009c_FIO087_498.50_507.12",
+            "source": "AMI",
+            "language": "en",
+            "total_number_of_speaker": "4",
+            "speaker": "FIO087",
+            "gender": "F",
+            "speaker_ratio": "0.68",
+            "mixture_ratio": "0.61",
+            "enrolment_speakers_duration": "8.62",
+            "mixture_overlap_duration": "7.8",
+            "mixture_duration": "12.79",
+            "ground_truth_transcript": "and supplements like different types of features buttons like can have a f mute button or a swapping button recogniser yes"
+          }
+        },
+        {
+          "trial_id": "dev20_06",
+          "row": {
+            "mixture_utterance": "TS3003c_mixture_971.11_997.73",
+            "enrolment_speakers_utterance": "TS3003d_MTD0010ID_1227.04_1232.99",
+            "source": "AMI",
+            "language": "en",
+            "total_number_of_speaker": "2",
+            "speaker": "MTD0010ID",
+            "gender": "M",
+            "speaker_ratio": "0.74",
+            "mixture_ratio": "0.27",
+            "enrolment_speakers_duration": "5.95",
+            "mixture_overlap_duration": "7.24",
+            "mixture_duration": "26.62",
+            "ground_truth_transcript": "yes w there there are 4 options we could use the basic normal battery a hand dynamo but i do not think that is really an option you do not want to swing before you can watch television solar cells but not every room is very light so it is not a very good option or the kinetic energy"
+          }
+        },
+        {
+          "trial_id": "dev20_07",
+          "row": {
+            "mixture_utterance": "IS1009b_mixture_1985.04_2014.63",
+            "enrolment_speakers_utterance": "IS1009c_FIE088_1660.26_1666.48",
+            "source": "AMI",
+            "language": "en",
+            "total_number_of_speaker": "4",
+            "speaker": "FIE088",
+            "gender": "F",
+            "speaker_ratio": "0.75",
+            "mixture_ratio": "0.51",
+            "enrolment_speakers_duration": "6.22",
+            "mixture_overlap_duration": "14.98",
+            "mixture_duration": "29.59",
+            "ground_truth_transcript": "but i think i i think to sum it up the target group is basically everybody if money permits we can address some features for some subgroups within that do we agree do we do we agree on on that in principle like money will tell whether we will be able to do that or not okay so now i understand it is lunch break"
+          }
+        },
+        {
+          "trial_id": "dev20_08",
+          "row": {
+            "mixture_utterance": "EN2002d_mixture_1521.63_1537.63",
+            "enrolment_speakers_utterance": "EN2002a_FEO070_1798.18_1809.91",
+            "source": "AMI",
+            "language": "en",
+            "total_number_of_speaker": "3",
+            "speaker": "FEO070",
+            "gender": "F",
+            "speaker_ratio": "0.79",
+            "mixture_ratio": "0.42",
+            "enrolment_speakers_duration": "11.73",
+            "mixture_overlap_duration": "6.71",
+            "mixture_duration": "16.0",
+            "ground_truth_transcript": "in our timeline we r put in 25th and that is the friday i think yeah i am just that is why i am trying to find his his dates whatever"
+          }
+        },
+        {
+          "trial_id": "dev20_09",
+          "row": {
+            "mixture_utterance": "ES2004b_mixture_2248.69_2268.48",
+            "enrolment_speakers_utterance": "ES2004c_FEE013_1912.67_1920.76",
+            "source": "AMI",
+            "language": "en",
+            "total_number_of_speaker": "4",
+            "speaker": "FEE013",
+            "gender": "F",
+            "speaker_ratio": "0.8",
+            "mixture_ratio": "0.41",
+            "enrolment_speakers_duration": "8.09",
+            "mixture_overlap_duration": "8.18",
+            "mixture_duration": "19.79",
+            "ground_truth_transcript": "we have got the buttons but i think we will work through that with the design of it yes yes and we have talked about there being an alarm or something a beeping for being lost"
+          }
+        },
+        {
+          "trial_id": "dev20_10",
+          "row": {
+            "mixture_utterance": "IS1009a_mixture_663.80_684.01",
+            "enrolment_speakers_utterance": "IS1009d_FIO089_1559.17_1566.91",
+            "source": "AMI",
+            "language": "en",
+            "total_number_of_speaker": "4",
+            "speaker": "FIO089",
+            "gender": "F",
+            "speaker_ratio": "0.71",
+            "mixture_ratio": "0.48",
+            "enrolment_speakers_duration": "7.74",
+            "mixture_overlap_duration": "9.66",
+            "mixture_duration": "20.21",
+            "ground_truth_transcript": "well because you are s because you are silly because people are silly i mean it could be on well i if it were like on top of your bookcase and you usually kept it on the coffee table you know well maybe we have to move along okay"
+          }
+        },
+        {
+          "trial_id": "dev20_11",
+          "row": {
+            "mixture_utterance": "ES2004a_mixture_815.22_834.54",
+            "enrolment_speakers_utterance": "ES2004a_FEE013_95.66_115.95",
+            "source": "AMI",
+            "language": "en",
+            "total_number_of_speaker": "4",
+            "speaker": "FEE013",
+            "gender": "F",
+            "speaker_ratio": "0.58",
+            "mixture_ratio": "0.54",
+            "enrolment_speakers_duration": "20.29",
+            "mixture_overlap_duration": "10.48",
+            "mixture_duration": "19.32",
+            "ground_truth_transcript": "my grandad can answer his mobile phone but he could not even dream of texting or something like that i do not think they tape things i do not think they use"
+          }
+        },
+        {
+          "trial_id": "dev20_12",
+          "row": {
+            "mixture_utterance": "EN2002c_mixture_632.85_654.31",
+            "enrolment_speakers_utterance": "EN2002c_MEE071_1079.14_1090.65",
+            "source": "AMI",
+            "language": "en",
+            "total_number_of_speaker": "3",
+            "speaker": "MEE071",
+            "gender": "M",
+            "speaker_ratio": "0.79",
+            "mixture_ratio": "0.35",
+            "enrolment_speakers_duration": "11.51",
+            "mixture_overlap_duration": "7.57",
+            "mixture_duration": "21.46",
+            "ground_truth_transcript": "what we want yeah i thought the other stuff was more important anyway so i did that 1st no design the gui 1st and cause it it w the problem is if you change the classes it the object is serial numbers change and you can not re load the object so all the processing has to be done over again and i have not quite finished it so"
+          }
+        },
+        {
+          "trial_id": "dev20_13",
+          "row": {
+            "mixture_utterance": "TS3003d_mixture_2016.37_2025.42",
+            "enrolment_speakers_utterance": "TS3003a_MTD009PM_50.08_58.14",
+            "source": "AMI",
+            "language": "en",
+            "total_number_of_speaker": "4",
+            "speaker": "MTD009PM",
+            "gender": "M",
+            "speaker_ratio": "0.81",
+            "mixture_ratio": "0.57",
+            "enrolment_speakers_duration": "8.06",
+            "mixture_overlap_duration": "5.14",
+            "mixture_duration": "9.05",
+            "ground_truth_transcript": "no it is because of the finance sheet yeah the room was yeah"
+          }
+        },
+        {
+          "trial_id": "dev20_14",
+          "row": {
+            "mixture_utterance": "EN2002a_mixture_2106.03_2125.21",
+            "enrolment_speakers_utterance": "EN2002a_FEO070_2069.57_2074.93",
+            "source": "AMI",
+            "language": "en",
+            "total_number_of_speaker": "4",
+            "speaker": "FEO070",
+            "gender": "F",
+            "speaker_ratio": "0.81",
+            "mixture_ratio": "0.61",
+            "enrolment_speakers_duration": "5.36",
+            "mixture_overlap_duration": "11.65",
+            "mixture_duration": "19.18",
+            "ground_truth_transcript": "0 yeah yeah and now we have 7% of the course already done is quite good so if y if you are okay with having 0"
+          }
+        },
+        {
+          "trial_id": "dev20_15",
+          "row": {
+            "mixture_utterance": "IS1009d_mixture_1676.40_1702.96",
+            "enrolment_speakers_utterance": "IS1009b_FIO089_875.55_882.70",
+            "source": "AMI",
+            "language": "en",
+            "total_number_of_speaker": "3",
+            "speaker": "FIO089",
+            "gender": "F",
+            "speaker_ratio": "1.0",
+            "mixture_ratio": "0.24",
+            "enrolment_speakers_duration": "7.15",
+            "mixture_overlap_duration": "6.41",
+            "mixture_duration": "26.56",
+            "ground_truth_transcript": "well then again if we are going to do the speech recognition thing we are gon there going to be some buttons that are going to have to be added for that for the recording of the the speech so that that is where we are going to have to do maybe we can eliminate one of the mute buttons instead of having 2 mute buttons and then maybe we can do something with the"
+          }
+        },
+        {
+          "trial_id": "dev20_16",
+          "row": {
+            "mixture_utterance": "TS3003b_mixture_1561.87_1588.17",
+            "enrolment_speakers_utterance": "TS3003c_MTD012ME_401.92_422.35",
+            "source": "AMI",
+            "language": "en",
+            "total_number_of_speaker": "3",
+            "speaker": "MTD012ME",
+            "gender": "M",
+            "speaker_ratio": "0.61",
+            "mixture_ratio": "0.31",
+            "enrolment_speakers_duration": "20.43",
+            "mixture_overlap_duration": "8.16",
+            "mixture_duration": "26.3",
+            "ground_truth_transcript": "i think if you if you only l nah think if you are going to include teletext you do i think many people like to use that cause if you should if you want to switch from channel one to like 35 you do not want to push the next channel button 35 times"
+          }
+        },
+        {
+          "trial_id": "dev20_17",
+          "row": {
+            "mixture_utterance": "ES2004c_mixture_1549.26_1575.97",
+            "enrolment_speakers_utterance": "ES2004d_MEO015_1713.26_1725.81",
+            "source": "AMI",
+            "language": "en",
+            "total_number_of_speaker": "4",
+            "speaker": "MEO015",
+            "gender": "M",
+            "speaker_ratio": "0.84",
+            "mixture_ratio": "0.26",
+            "enrolment_speakers_duration": "12.55",
+            "mixture_overlap_duration": "6.86",
+            "mixture_duration": "26.71",
+            "ground_truth_transcript": "okay and 2nd as already discussed with william we are going to have m maybe a g g u i interface in the f in the middle of the flip top and g graphic user interface basically which is what we d do in computer have icons or touch pad or whatever which is like you have on a l icons or something y you have is a good example of g u i graphic user interface"
+          }
+        },
+        {
+          "trial_id": "dev20_18",
+          "row": {
+            "mixture_utterance": "ES2004d_mixture_956.00_975.68",
+            "enrolment_speakers_utterance": "ES2004b_MEE014_212.37_218.53",
+            "source": "AMI",
+            "language": "en",
+            "total_number_of_speaker": "3",
+            "speaker": "MEE014",
+            "gender": "M",
+            "speaker_ratio": "0.57",
+            "mixture_ratio": "0.37",
+            "enrolment_speakers_duration": "6.16",
+            "mixture_overlap_duration": "7.26",
+            "mixture_duration": "19.68",
+            "ground_truth_transcript": "i think it would probably be a a stand it would be a stand it would be quite loud so it would be s p yeah yeah yeah one"
+          }
+        },
+        {
+          "trial_id": "dev20_19",
+          "row": {
+            "mixture_utterance": "EN2002b_mixture_481.87_497.90",
+            "enrolment_speakers_utterance": "EN2002b_FEO072_1351.84_1362.32",
+            "source": "AMI",
+            "language": "en",
+            "total_number_of_speaker": "4",
+            "speaker": "FEO072",
+            "gender": "F",
+            "speaker_ratio": "0.84",
+            "mixture_ratio": "0.5",
+            "enrolment_speakers_duration": "10.48",
+            "mixture_overlap_duration": "8.04",
+            "mixture_duration": "16.03",
+            "ground_truth_transcript": "yeah that is right i i really want to do it i mean it is not it is not going to be difficult if at least have all the information pop up that is already in the meta data file that is going to be no work at all so it is definitely going to be something there"
+          }
+        },
+        {
+          "trial_id": "dev20_20",
+          "row": {
+            "mixture_utterance": "TS3003c_mixture_1983.47_2001.10",
+            "enrolment_speakers_utterance": "TS3003b_MTD011UID_708.93_714.91",
+            "source": "AMI",
+            "language": "en",
+            "total_number_of_speaker": "2",
+            "speaker": "MTD011UID",
+            "gender": "M",
+            "speaker_ratio": "1.0",
+            "mixture_ratio": "0.38",
+            "enrolment_speakers_duration": "5.98",
+            "mixture_overlap_duration": "6.67",
+            "mixture_duration": "17.63",
+            "ground_truth_transcript": "yeah we can make it that is the top so this top this down maybe it is possible to make this side like let us see"
+          }
+        }
+      ]
+    },
+    "files": [
+      {
+        "source_path": "REAL-T-dev/enrolment_speakers/EN2002a_FEO070_1798.18_1809.91.wav",
+        "path": "data/real_t_dev20/enrolment_speakers/EN2002a_FEO070_1798.18_1809.91.wav",
+        "sha256": "17f11dd7fdcbb30e434ea5d7683b2909d927cb55f1b7a2a87eec97bb0a7afa40",
+        "samples": 187680,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/enrolment_speakers/EN2002a_FEO070_2069.57_2074.93.wav",
+        "path": "data/real_t_dev20/enrolment_speakers/EN2002a_FEO070_2069.57_2074.93.wav",
+        "sha256": "2f986a2b6751cc8691174cecc4ebf6459fdea7a9e5e64b7f3c1c442936516946",
+        "samples": 85744,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/enrolment_speakers/EN2002b_FEO072_1351.84_1362.32.wav",
+        "path": "data/real_t_dev20/enrolment_speakers/EN2002b_FEO072_1351.84_1362.32.wav",
+        "sha256": "ecbf67f9e6938f68197a96762a0dc9acc98fb9bf447715ec26bc14c84038ec10",
+        "samples": 167680,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/enrolment_speakers/EN2002c_MEE071_1079.14_1090.65.wav",
+        "path": "data/real_t_dev20/enrolment_speakers/EN2002c_MEE071_1079.14_1090.65.wav",
+        "sha256": "c485d4d99e2cb2c0ba6c06eceadaf23a0074d52f6cf66699de56898d958f3f30",
+        "samples": 184160,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/enrolment_speakers/ES2004a_FEE013_95.66_115.95.wav",
+        "path": "data/real_t_dev20/enrolment_speakers/ES2004a_FEE013_95.66_115.95.wav",
+        "sha256": "ab000a3d3b969b038181830ea3ea917815928cfc1cd87886defd51008c5f94b5",
+        "samples": 324640,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/enrolment_speakers/ES2004b_MEE014_212.37_218.53.wav",
+        "path": "data/real_t_dev20/enrolment_speakers/ES2004b_MEE014_212.37_218.53.wav",
+        "sha256": "834750c5827834d7c43d1768f71e28bf86b3609a6a93610a9b298581e6dc4475",
+        "samples": 98560,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/enrolment_speakers/ES2004c_FEE013_1912.67_1920.76.wav",
+        "path": "data/real_t_dev20/enrolment_speakers/ES2004c_FEE013_1912.67_1920.76.wav",
+        "sha256": "077ff0144e7c83a9c308624711428aacdc89371a0ab74409458a48c7765516a2",
+        "samples": 129440,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/enrolment_speakers/ES2004d_MEO015_1713.26_1725.81.wav",
+        "path": "data/real_t_dev20/enrolment_speakers/ES2004d_MEO015_1713.26_1725.81.wav",
+        "sha256": "2b87f87eb8630739afae0bbe496f2d1df338fe1ee2271c9ba725fb9ec27b0cc4",
+        "samples": 200800,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/enrolment_speakers/IS1009b_FIO089_875.55_882.70.wav",
+        "path": "data/real_t_dev20/enrolment_speakers/IS1009b_FIO089_875.55_882.70.wav",
+        "sha256": "885b4c6d9695302c104b3d5c39561cb9dcfe827b2c651d1c59d5152d7937f59a",
+        "samples": 114400,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/enrolment_speakers/IS1009c_FIE088_1660.26_1666.48.wav",
+        "path": "data/real_t_dev20/enrolment_speakers/IS1009c_FIE088_1660.26_1666.48.wav",
+        "sha256": "e8a50e7603fa99c4583506e39c5ce3242ef8de730eeb04d2344c6e2fdfbf7df2",
+        "samples": 99520,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/enrolment_speakers/IS1009c_FIO087_498.50_507.12.wav",
+        "path": "data/real_t_dev20/enrolment_speakers/IS1009c_FIO087_498.50_507.12.wav",
+        "sha256": "0c6a35aba110e54d69b3e476dbbf02a0598ebf6c7ace6f2b074613ac41592149",
+        "samples": 137920,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/enrolment_speakers/IS1009d_FIO089_1559.17_1566.91.wav",
+        "path": "data/real_t_dev20/enrolment_speakers/IS1009d_FIO089_1559.17_1566.91.wav",
+        "sha256": "2c1532c254f541aa8c0d80f616fdc2d96bd850e2f1de42567fd2b2d2fcb794ae",
+        "samples": 123840,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/enrolment_speakers/TS3003a_MTD009PM_50.08_58.14.wav",
+        "path": "data/real_t_dev20/enrolment_speakers/TS3003a_MTD009PM_50.08_58.14.wav",
+        "sha256": "b9b670e03e4a9f8cefc2db65ed08eb5ae4f975adad3031337c7459c3edd59be6",
+        "samples": 128960,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/enrolment_speakers/TS3003a_MTD009PM_596.78_607.44.wav",
+        "path": "data/real_t_dev20/enrolment_speakers/TS3003a_MTD009PM_596.78_607.44.wav",
+        "sha256": "834bf1a6e19039eb9dba0d8c541a1c9a925eaaddc1a6f383428eb238087bf6ac",
+        "samples": 170560,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/enrolment_speakers/TS3003b_MTD011UID_708.93_714.91.wav",
+        "path": "data/real_t_dev20/enrolment_speakers/TS3003b_MTD011UID_708.93_714.91.wav",
+        "sha256": "fdd0f36c7b8c44f636b7f14eca1b34b33eb59005c38ecbb397b9981bef6c37a2",
+        "samples": 95680,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/enrolment_speakers/TS3003c_MTD012ME_401.92_422.35.wav",
+        "path": "data/real_t_dev20/enrolment_speakers/TS3003c_MTD012ME_401.92_422.35.wav",
+        "sha256": "bb54e6285a5a7cd6f4e32525223685a26e62b9714959137d11685e1fc7f27f75",
+        "samples": 326880,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/enrolment_speakers/TS3003d_MTD0010ID_1227.04_1232.99.wav",
+        "path": "data/real_t_dev20/enrolment_speakers/TS3003d_MTD0010ID_1227.04_1232.99.wav",
+        "sha256": "8ac27f65dae16333cf95dba27126b3b04353d5eb7c0244871b7d89bbf9122740",
+        "samples": 95200,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/mixtures/EN2002a_mixture_2106.03_2125.21.wav",
+        "path": "data/real_t_dev20/mixtures/EN2002a_mixture_2106.03_2125.21.wav",
+        "sha256": "ebcb8bc1dde10d32ff8d6919fee564764a7dd326f3cbc36b3f9dba1c68117dbd",
+        "samples": 306880,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/mixtures/EN2002b_mixture_481.87_497.90.wav",
+        "path": "data/real_t_dev20/mixtures/EN2002b_mixture_481.87_497.90.wav",
+        "sha256": "6ecf2578f0688d06f2c4aa3ef7e930c148aa7bf1a1374b5573aa7e53e9833411",
+        "samples": 256480,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/mixtures/EN2002b_mixture_536.65_560.10.wav",
+        "path": "data/real_t_dev20/mixtures/EN2002b_mixture_536.65_560.10.wav",
+        "sha256": "4877eb109fc7dc15d69af1cfaaf51871054e323584bcfde5924c1685a967a75c",
+        "samples": 375200,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/mixtures/EN2002c_mixture_632.85_654.31.wav",
+        "path": "data/real_t_dev20/mixtures/EN2002c_mixture_632.85_654.31.wav",
+        "sha256": "f0595e906fbf408b64ccf05a2821e4bbf0942defd1fe798647b28542e7294c20",
+        "samples": 343360,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/mixtures/EN2002d_mixture_1521.63_1537.63.wav",
+        "path": "data/real_t_dev20/mixtures/EN2002d_mixture_1521.63_1537.63.wav",
+        "sha256": "a6087e3ee7977079349c5db05f359bf5e021f0f2f375b3acc9a1e15b7c747a96",
+        "samples": 256000,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/mixtures/ES2004a_mixture_815.22_834.54.wav",
+        "path": "data/real_t_dev20/mixtures/ES2004a_mixture_815.22_834.54.wav",
+        "sha256": "2642f51d226e06ec5897d062d202ef30b8eb2be4ed7007c677521b7d6d91248f",
+        "samples": 309120,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/mixtures/ES2004b_mixture_2248.69_2268.48.wav",
+        "path": "data/real_t_dev20/mixtures/ES2004b_mixture_2248.69_2268.48.wav",
+        "sha256": "0b668d6ad5816e43453a192798d5aaa5b2998790c4fe6d7a92de4627c9d33ad2",
+        "samples": 316640,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/mixtures/ES2004c_mixture_1549.26_1575.97.wav",
+        "path": "data/real_t_dev20/mixtures/ES2004c_mixture_1549.26_1575.97.wav",
+        "sha256": "bee8c471fc39b262cf12acef3529e6fa9adac239271db7d4d819304d616c43ac",
+        "samples": 427360,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/mixtures/ES2004c_mixture_807.97_819.17.wav",
+        "path": "data/real_t_dev20/mixtures/ES2004c_mixture_807.97_819.17.wav",
+        "sha256": "6c662154828fb7c975438f533b6b5d21763227541f6ceeb61d34b33d47adb53b",
+        "samples": 179200,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/mixtures/ES2004d_mixture_1443.76_1457.22.wav",
+        "path": "data/real_t_dev20/mixtures/ES2004d_mixture_1443.76_1457.22.wav",
+        "sha256": "10138fca0c94b3e809ba21f2d26c521fdfbe222097b448aff607c2db82161e61",
+        "samples": 215360,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/mixtures/ES2004d_mixture_956.00_975.68.wav",
+        "path": "data/real_t_dev20/mixtures/ES2004d_mixture_956.00_975.68.wav",
+        "sha256": "23c8b78fde5984f59f545211796bbe2c7eaa5e4641fd2e54a3aadfe7b4988218",
+        "samples": 314880,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/mixtures/IS1009a_mixture_663.80_684.01.wav",
+        "path": "data/real_t_dev20/mixtures/IS1009a_mixture_663.80_684.01.wav",
+        "sha256": "f047aab6b39c9042072989196d9c7c9af06404f48bbb8baf7b1d7bae9fd2d14d",
+        "samples": 323360,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/mixtures/IS1009b_mixture_1985.04_2014.63.wav",
+        "path": "data/real_t_dev20/mixtures/IS1009b_mixture_1985.04_2014.63.wav",
+        "sha256": "24cf8eda821df7542d3445125b688f08f29c25c71fff35c1db17621199ef7732",
+        "samples": 473440,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/mixtures/IS1009c_mixture_1687.20_1699.99.wav",
+        "path": "data/real_t_dev20/mixtures/IS1009c_mixture_1687.20_1699.99.wav",
+        "sha256": "9133608eda787cde0c7aa63d613541ca6573ae180e46a869ac46a598fc53f307",
+        "samples": 204640,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/mixtures/IS1009d_mixture_1676.40_1702.96.wav",
+        "path": "data/real_t_dev20/mixtures/IS1009d_mixture_1676.40_1702.96.wav",
+        "sha256": "4b13f1a65d0bb80255e3d6a0aee83d07f0794e4d2178977fcc23258d8cbd7021",
+        "samples": 424960,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/mixtures/TS3003b_mixture_1561.87_1588.17.wav",
+        "path": "data/real_t_dev20/mixtures/TS3003b_mixture_1561.87_1588.17.wav",
+        "sha256": "2959121d59d2ee082877abba7ce09467f913f5101f11008b2a7079b03723180f",
+        "samples": 420800,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/mixtures/TS3003b_mixture_889.39_906.83.wav",
+        "path": "data/real_t_dev20/mixtures/TS3003b_mixture_889.39_906.83.wav",
+        "sha256": "c42642e21e032f2b2a56f17dd4f7884cba975c36fd4f9e95228e93e077310e87",
+        "samples": 279040,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/mixtures/TS3003c_mixture_1983.47_2001.10.wav",
+        "path": "data/real_t_dev20/mixtures/TS3003c_mixture_1983.47_2001.10.wav",
+        "sha256": "812bda57319cd2bb9c4545e322ae18cc24355e83eb6a218930f705f452976daf",
+        "samples": 282080,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/mixtures/TS3003c_mixture_971.11_997.73.wav",
+        "path": "data/real_t_dev20/mixtures/TS3003c_mixture_971.11_997.73.wav",
+        "sha256": "d402ddc0991baaeab704feee512ce1d4e6889d036fd389f5390be8558e3c96e2",
+        "samples": 425920,
+        "sample_rate": 16000
+      },
+      {
+        "source_path": "REAL-T-dev/mixtures/TS3003d_mixture_2016.37_2025.42.wav",
+        "path": "data/real_t_dev20/mixtures/TS3003d_mixture_2016.37_2025.42.wav",
+        "sha256": "2e3f7fa41e4fad4113f0aecb114b167338174feb1a494df5acd250bb159f8cc0",
+        "samples": 144800,
+        "sample_rate": 16000
+      }
+    ]
+  },
+  "checkpoint": {
+    "source_repository": "https://github.com/REAL-TSE/wesep-real-tse",
+    "download_url": "https://drive.google.com/uc?export=download&id=1M4UqK2A2EeHmQ0pCevYqBgaYn3RvklgC",
+    "archive": "real-tse-ckpt.zip",
+    "archive_size_bytes": 1048798335,
+    "model": "spk_emb_causal_100",
+    "download_method": "HTTP ranges; extracted only the causal speaker-embedding model",
+    "zip_crc_verified": true,
+    "sha256": {
+      "config.yaml": "80820eb78de6639160f7124d09cbacbc8397e321d8075721e89edb7cec50a0fa",
+      "avg_model.pt": "42b73219eefefcbba4b5da0dcb89dce292359c9f93b1a951c7b6d196da2155b3"
+    }
+  },
+  "evaluation_source": {
+    "repository": "https://github.com/REAL-TSE/REAL-TSE-Challenge",
+    "commit": "8bde4f147d452de43834b5c0a4efdb85811fd5dd",
+    "path": "vendor/real-tse-evaluation",
+    "source_files_modified": false,
+    "scope": "English Zipformer ASR and official TER/WER scoring on one DEV sample",
+    "uninitialized_upstream_submodules": [
+      {
+        "path": "FireRedASR2S",
+        "commit": "466c9bb718240132f42ec1b9df14cc6aecae587d"
+      },
+      {
+        "path": "wesep_real_tse",
+        "commit": "b812a4997ccce546a86f81bbe3fe999d4adfca27"
+      }
+    ]
+  },
+  "source_commit": "f1f8329fdb90a0d7a82f39fc6ebd01a3633715ea",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "python": "3.10.22",
+  "trials": [
+    {
+      "trial_id": "dev20_01",
+      "signature": "6ad321286eb8d5bd75d41ef76aa7e0d217e3b9bbb41779c7068e2d1b4a2e07d8",
+      "row": {
+        "mixture_utterance": "TS3003b_mixture_889.39_906.83",
+        "enrolment_speakers_utterance": "TS3003a_MTD009PM_596.78_607.44",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MTD009PM",
+        "gender": "M",
+        "speaker_ratio": "0.67",
+        "mixture_ratio": "0.33",
+        "enrolment_speakers_duration": "10.66",
+        "mixture_overlap_duration": "5.77",
+        "mixture_duration": "17.44",
+        "ground_truth_transcript": "yeah that is right maybe we can 1st listen to your presentation and then we have a little discussion about the requirements and design"
+      },
+      "output_sha256": "b6a4b62b3d878992b94da31fb7381580560d07e3b94e360f3f976280800714c5",
+      "extraction_seconds": 9.501880375202745,
+      "output_samples": 279040,
+      "trailing_input_samples_without_output": 0,
+      "normalized_reference": "yeah that is right maybe we can 1st listen to your presentation and then we have a little discussion about the requirements and design",
+      "conditions": {
+        "mixture": {
+          "raw_transcript": "SO IT WOULDN'T BE VERY ROBUST IT'S VERY FRAGILE AND YOU CAN GET SCRATCHES ON IT THAT IS TRUE TOO I'M LOOKING TO MAYBE FIRST LISTEN TO YOUR PRESENTATION YES AND THEN WE HAVE A LITTLE DISCUSSION ABOUT THE REQUIREMENTS YEAH",
+          "normalized_hypothesis": "so it would not be very robust it is very fragile and you can get scratches on it that is true too i am looking to maybe 1st listen to your presentation yes and then we have a little discussion about the requirements yeah",
+          "wer": 1.1666666666666667,
+          "errors": 28,
+          "reference_words": 24,
+          "substitutions": 6,
+          "deletions": 1,
+          "insertions": 21,
+          "asr_seconds": 0.3941395420115441
+        },
+        "extracted": {
+          "raw_transcript": "AND SO IT WOULDN'T BE VERY ROBUST IT'S VERY FRAGILE AND YOU CAN GET SCRATCHES ON THAT IS TOOKING TO MAYBE GO THROUGH THE PRESENTATION THEN WE HAVE A LITTLE DISCUSSION WHERE THE GRINDINGS",
+          "normalized_hypothesis": "and so it would not be very robust it is very fragile and you can get scratches on that is tooking to maybe go through the presentation then we have a little discussion where the grindings",
+          "wer": 1.1666666666666667,
+          "errors": 28,
+          "reference_words": 24,
+          "substitutions": 12,
+          "deletions": 2,
+          "insertions": 14,
+          "asr_seconds": 0.44169358303770423
+        }
+      }
+    },
+    {
+      "trial_id": "dev20_02",
+      "signature": "6ad321286eb8d5bd75d41ef76aa7e0d217e3b9bbb41779c7068e2d1b4a2e07d8",
+      "row": {
+        "mixture_utterance": "ES2004c_mixture_807.97_819.17",
+        "enrolment_speakers_utterance": "ES2004c_FEE013_1912.67_1920.76",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "FEE013",
+        "gender": "F",
+        "speaker_ratio": "0.85",
+        "mixture_ratio": "0.46",
+        "enrolment_speakers_duration": "8.09",
+        "mixture_overlap_duration": "5.17",
+        "mixture_duration": "11.2",
+        "ground_truth_transcript": "can we think about that cause if we are doing the kinetic thing and it is well add it in to think about"
+      },
+      "output_sha256": "52e194a29b2accca51ea83848c3c70537ebc109db2d9eeddbe1acfeed3deaf91",
+      "extraction_seconds": 6.140229458920658,
+      "output_samples": 179200,
+      "trailing_input_samples_without_output": 0,
+      "normalized_reference": "can we think about that because if we are doing the kinetic thing and it is well add it in to think about",
+      "conditions": {
+        "mixture": {
+          "raw_transcript": "AND WE THINK ABOUT THAT BECAUSE IF WE'RE DOING THE KINETIC THING YEAH SHOULDN'T WE DO SOME EXTRA RESEARCH ON THAT FIRST BEFORE WE ADD IT IN BECAUSE I WILL ADD IN TO THINK ABOUT TONIGHT OKAY",
+          "normalized_hypothesis": "and we think about that because if we are doing the kinetic thing yeah should not we do some extra research on that 1st before we add it in because i will add in to think about tonight okay",
+          "wer": 0.9130434782608695,
+          "errors": 21,
+          "reference_words": 23,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 16,
+          "asr_seconds": 0.6386454999446869
+        },
+        "extracted": {
+          "raw_transcript": "AND WE THINK ABOUT THAT BECAUSE IF WE'RE DOING THE KINETIC THING YEAH SHOULD WE DO SOME APROFIT RESEARCH ON THAT FIRST BEFORE WE ADD IT IN BECAUSE I WILL ADD IN TO THINK ABOUT TONIGHT OKAY",
+          "normalized_hypothesis": "and we think about that because if we are doing the kinetic thing yeah should we do some aprofit research on that 1st before we add it in because i will add in to think about tonight okay",
+          "wer": 0.8695652173913043,
+          "errors": 20,
+          "reference_words": 23,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 15,
+          "asr_seconds": 0.28409445798024535
+        }
+      }
+    },
+    {
+      "trial_id": "dev20_03",
+      "signature": "6ad321286eb8d5bd75d41ef76aa7e0d217e3b9bbb41779c7068e2d1b4a2e07d8",
+      "row": {
+        "mixture_utterance": "ES2004d_mixture_1443.76_1457.22",
+        "enrolment_speakers_utterance": "ES2004d_MEO015_1713.26_1725.81",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MEO015",
+        "gender": "M",
+        "speaker_ratio": "0.65",
+        "mixture_ratio": "0.44",
+        "enrolment_speakers_duration": "12.55",
+        "mixture_overlap_duration": "5.95",
+        "mixture_duration": "13.46",
+        "ground_truth_transcript": "what i feel is customers never said anything about the battery it is internal nobody looks into the battery but shape and colors that is something we should not comprimi"
+      },
+      "output_sha256": "b8d9780f1d6d92f344cdbbd9af14f20ff0f8ab8e123ed250b72f11cb2ea3c8e4",
+      "extraction_seconds": 7.695946332998574,
+      "output_samples": 215296,
+      "trailing_input_samples_without_output": 64,
+      "normalized_reference": "what i feel is customers never said anything about the battery it is internal nobody looks into the battery but shape and colors that is something we should not comprimi",
+      "conditions": {
+        "mixture": {
+          "raw_transcript": "WHATEVER THESE CUSTOMERS NEVER SAID ANYTHING ABOUT THE BACKGROOM IT'S INTERNAL NOBODY LOOKS INTO THE BACKGROUND YEAH BUT SHAPE AND PEOPLE JUST TAKE YOU TAKE AWAY THE VOICE GETTING I DON'T KNOW IT SAYS YOU TAKE AWAY THE VOICE RECOMMATION THEN YOU'VE GOT",
+          "normalized_hypothesis": "whatever these customers never said anything about the backgroom it is internal nobody looks into the background yeah but shape and people just take you take away the voice getting i do not know it says you take away the voice recommation then you have got",
+          "wer": 1.0333333333333334,
+          "errors": 31,
+          "reference_words": 30,
+          "substitutions": 11,
+          "deletions": 2,
+          "insertions": 18,
+          "asr_seconds": 0.5102625000290573
+        },
+        "extracted": {
+          "raw_transcript": "WHATEVER'S CUSTOMERS NEVER SAID ANYTHING ABOUT THE MON IT'S INTERNAL NOBODY LOOKS INTO THE BACKGROUND YEAH SHAPE AND VOICE RIGHT WITH VOICE",
+          "normalized_hypothesis": "whatever is customers never said anything about the mon it is internal nobody looks into the background yeah shape and voice right with voice",
+          "wer": 0.4666666666666667,
+          "errors": 14,
+          "reference_words": 30,
+          "substitutions": 8,
+          "deletions": 6,
+          "insertions": 0,
+          "asr_seconds": 0.34621495800092816
+        }
+      }
+    },
+    {
+      "trial_id": "dev20_04",
+      "signature": "6ad321286eb8d5bd75d41ef76aa7e0d217e3b9bbb41779c7068e2d1b4a2e07d8",
+      "row": {
+        "mixture_utterance": "EN2002b_mixture_536.65_560.10",
+        "enrolment_speakers_utterance": "EN2002b_FEO072_1351.84_1362.32",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEO072",
+        "gender": "F",
+        "speaker_ratio": "0.63",
+        "mixture_ratio": "0.24",
+        "enrolment_speakers_duration": "10.48",
+        "mixture_overlap_duration": "5.52",
+        "mixture_duration": "23.45",
+        "ground_truth_transcript": "we should probably d sorry we should probably do another responsibility of packages as well that is what he hinted that we should also indicate who who is responsible for what from now on well you could put you know yeah i do not know"
+      },
+      "output_sha256": "6326464cb8b05e6791c57b5f48a70c7d830cd748384967532427f0ca94f334d5",
+      "extraction_seconds": 14.71200658287853,
+      "output_samples": 375168,
+      "trailing_input_samples_without_output": 32,
+      "normalized_reference": "we should probably d sorry we should probably do another responsibility of packages as well that is what he hinted that we should also indicate who who is responsible for what from now on well you could put you know yeah i do not know",
+      "conditions": {
+        "mixture": {
+          "raw_transcript": "SHOULD WE SHOULD PROBABLY END SORRY WE SHOULD PROBABLY DO ANOTHER RESPONSIBILITY OF PACKAGES AS WELL THAT'S WHAT HE HINTED THAT WE SHOULD ALSO INDICATE WHO WHO'S RESPONSIBLE FOR WHAT FROM NOW ON LIKE PROBABLY JUST COPY THAT'S TRIGGER AVAILABLE AS WELL PRETTY MUCH THAT'S ESSENTIALLY THE SAME AS IT WAS MORE DETAIL SPECIFICALLY OR YOU COULD PUT YOU KNOW",
+          "normalized_hypothesis": "should we should probably end sorry we should probably do another responsibility of packages as well that is what he hinted that we should also indicate who who is responsible for what from now on like probably just copy that is trigger available as well pretty much that is essentially the same as it was more detail specifically or you could put you know",
+          "wer": 0.6444444444444445,
+          "errors": 29,
+          "reference_words": 45,
+          "substitutions": 10,
+          "deletions": 0,
+          "insertions": 19,
+          "asr_seconds": 0.5407664161175489
+        },
+        "extracted": {
+          "raw_transcript": "SHOULD WE CHANGE RESPONSIBLE FOR NOW ON YOU COULD PUT YOU KNOW",
+          "normalized_hypothesis": "should we change responsible for now on you could put you know",
+          "wer": 0.7555555555555555,
+          "errors": 34,
+          "reference_words": 45,
+          "substitutions": 1,
+          "deletions": 33,
+          "insertions": 0,
+          "asr_seconds": 0.4206489589996636
+        }
+      }
+    },
+    {
+      "trial_id": "dev20_05",
+      "signature": "6ad321286eb8d5bd75d41ef76aa7e0d217e3b9bbb41779c7068e2d1b4a2e07d8",
+      "row": {
+        "mixture_utterance": "IS1009c_mixture_1687.20_1699.99",
+        "enrolment_speakers_utterance": "IS1009c_FIO087_498.50_507.12",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FIO087",
+        "gender": "F",
+        "speaker_ratio": "0.68",
+        "mixture_ratio": "0.61",
+        "enrolment_speakers_duration": "8.62",
+        "mixture_overlap_duration": "7.8",
+        "mixture_duration": "12.79",
+        "ground_truth_transcript": "and supplements like different types of features buttons like can have a f mute button or a swapping button recogniser yes"
+      },
+      "output_sha256": "417b3e9c218f091895d74a928d6bf446165a6b10e721a675dce1565cb0c7d361",
+      "extraction_seconds": 7.134424667106941,
+      "output_samples": 204544,
+      "trailing_input_samples_without_output": 96,
+      "normalized_reference": "and supplements like different types of features buttons like can have a f mute button or a swapping button recogniser yes",
+      "conditions": {
+        "mixture": {
+          "raw_transcript": "NOT SURE WHAT THEY MEAN BY SUPPLEMENTS SO LIKE DIFFERENT TYPES OF FEATURES BUTTONS YEAH LIKE BUTTON OR LIKE CHRIS BEACH RECOGNITION WOULD ALSO BE A SUPPLEMENT BEACH RECOGNITION RIGHT SUPPLEMENT YES",
+          "normalized_hypothesis": "not sure what they mean by supplements so like different types of features buttons yeah like button or like chris beach recognition would also be a supplement beach recognition right supplement yes",
+          "wer": 1.0476190476190477,
+          "errors": 22,
+          "reference_words": 21,
+          "substitutions": 11,
+          "deletions": 0,
+          "insertions": 11,
+          "asr_seconds": 0.49883750011213124
+        },
+        "extracted": {
+          "raw_transcript": "AND SUPPLEMENTS LIKE DIFFERENT TYPES OF FEATURES BUTTONS I CAN HAVE A MUTE BUTTON OR YEAH SWAPPING BUTTON I WANT RIGHT RECOGNIZE A YES",
+          "normalized_hypothesis": "and supplements like different types of features buttons i can have a mute button or yeah swapping button i want right recognize a yes",
+          "wer": 0.38095238095238093,
+          "errors": 8,
+          "reference_words": 21,
+          "substitutions": 3,
+          "deletions": 1,
+          "insertions": 4,
+          "asr_seconds": 0.27246491704136133
+        }
+      }
+    },
+    {
+      "trial_id": "dev20_06",
+      "signature": "6ad321286eb8d5bd75d41ef76aa7e0d217e3b9bbb41779c7068e2d1b4a2e07d8",
+      "row": {
+        "mixture_utterance": "TS3003c_mixture_971.11_997.73",
+        "enrolment_speakers_utterance": "TS3003d_MTD0010ID_1227.04_1232.99",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "2",
+        "speaker": "MTD0010ID",
+        "gender": "M",
+        "speaker_ratio": "0.74",
+        "mixture_ratio": "0.27",
+        "enrolment_speakers_duration": "5.95",
+        "mixture_overlap_duration": "7.24",
+        "mixture_duration": "26.62",
+        "ground_truth_transcript": "yes w there there are 4 options we could use the basic normal battery a hand dynamo but i do not think that is really an option you do not want to swing before you can watch television solar cells but not every room is very light so it is not a very good option or the kinetic energy"
+      },
+      "output_sha256": "bf2be5086329de4afcefb9a59ea1006efe988d4e0a152fd1d86556086849ba71",
+      "extraction_seconds": 17.12947520799935,
+      "output_samples": 425856,
+      "trailing_input_samples_without_output": 64,
+      "normalized_reference": "yes w there there are 4 options we could use the basic normal battery a hand dynamo but i do not think that is really an option you do not want to swing before you can watch television solar cells but not every room is very light so it is not a very good option or the kinetic energy",
+      "conditions": {
+        "mixture": {
+          "raw_transcript": "I THINK FIRST OF ALL WE HAVE TO SEE IT IS POSSIBLE TO INTRODUCE KINETIC ENERGY YES RICHARD THERE ARE FOUR OPTIONS WE COULD USE THE BASIC NEURAL BATTERY A HAND DYNAMO BUT I DON'T THINK THAT'S REALLY AN OPTION WE DON'T WANT TO SWING BEFORE YOU CAN WATCH TELEVISION SOLAR SHELLS BUT NOT EVERY ROOM IS VERY LIGHT SO IT'S NOT A VERY GOOD OPTION OR THE KIND OF GAN",
+          "normalized_hypothesis": "i think 1st of all we have to see it is possible to introduce kinetic energy yes richard there are 4 options we could use the basic neural battery a hand dynamo but i do not think that is really an option we do not want to swing before you can watch television solar shells but not every room is very light so it is not a very good option or the kind of gan",
+          "wer": 0.4067796610169492,
+          "errors": 24,
+          "reference_words": 59,
+          "substitutions": 6,
+          "deletions": 1,
+          "insertions": 17,
+          "asr_seconds": 0.6791922920383513
+        },
+        "extracted": {
+          "raw_transcript": "I THINK FIRST OF ALL WE HAVE TO SEE IT IS POSSIBLE TO USE KINETIC ENERGY YEAH THERE THERE ARE FOUR OPTIONS WE COULD USE THE BASIC NORMAL BATTERY A HAND DYNAMO BUT I DON'T THINK THAT'S REALLY AN OPTION WE DON'T WANT TO SWING BEFORE YOU CAN WATCH TELEVISION A SOLAR SHELVES BUT NOT EVERY ROOM IS VERY LIGHT SO IT'S NOT A VERY GOOD OPTION OR THE KIND OF AN",
+          "normalized_hypothesis": "i think 1st of all we have to see it is possible to use kinetic energy yeah there there are 4 options we could use the basic normal battery a hand dynamo but i do not think that is really an option we do not want to swing before you can watch television a solar shelves but not every room is very light so it is not a very good option or the kind of an",
+          "wer": 0.3898305084745763,
+          "errors": 23,
+          "reference_words": 59,
+          "substitutions": 6,
+          "deletions": 0,
+          "insertions": 17,
+          "asr_seconds": 0.5480175828561187
+        }
+      }
+    },
+    {
+      "trial_id": "dev20_07",
+      "signature": "6ad321286eb8d5bd75d41ef76aa7e0d217e3b9bbb41779c7068e2d1b4a2e07d8",
+      "row": {
+        "mixture_utterance": "IS1009b_mixture_1985.04_2014.63",
+        "enrolment_speakers_utterance": "IS1009c_FIE088_1660.26_1666.48",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FIE088",
+        "gender": "F",
+        "speaker_ratio": "0.75",
+        "mixture_ratio": "0.51",
+        "enrolment_speakers_duration": "6.22",
+        "mixture_overlap_duration": "14.98",
+        "mixture_duration": "29.59",
+        "ground_truth_transcript": "but i think i i think to sum it up the target group is basically everybody if money permits we can address some features for some subgroups within that do we agree do we do we agree on on that in principle like money will tell whether we will be able to do that or not okay so now i understand it is lunch break"
+      },
+      "output_sha256": "a8e6e997bdb9e35571a644d26f01b3906e12d0ce24de8765986e7fd8810e6e4b",
+      "extraction_seconds": 14.333250416908413,
+      "output_samples": 473344,
+      "trailing_input_samples_without_output": 96,
+      "normalized_reference": "but i think i i think to sum it up the target group is basically everybody if money permits we can address some features for some subgroups within that do we agree do we do we agree on on that in principle like money will tell whether we will be able to do that or not okay so now i understand it is lunch break",
+      "conditions": {
+        "mixture": {
+          "raw_transcript": "WE MAY HAVE TO COME BACK TOWARDS AT OUR NEXT MEETING BUT I THINK WE DO SOME MOVING SESSION I THINK TO SUM IT UP THE TARGET GROUP IS BASICALLY EVERYBODY IF MONEY PERMITS WE CAN ADDRESS SOME FEATURES FOR SOME SUBGROUPS WITHIN THAT WE WASN'T AS A UNIQUE DO WE AGREE ON ON THAT IN PRINCIPLE LIKE MONEY WILL TELL WHETHER WE WILL BE ABLE TO DO THAT OR NOT OKAY SO NOW I UNDERSTAND IT'S LUNCH BREAK",
+          "normalized_hypothesis": "we may have to come back towards at our next meeting but i think we do some moving session i think to sum it up the target group is basically everybody if money permits we can address some features for some subgroups within that we was not as a unique do we agree on on that in principle like money will tell whether we will be able to do that or not okay so now i understand it is lunch break",
+          "wer": 0.3384615384615385,
+          "errors": 22,
+          "reference_words": 65,
+          "substitutions": 4,
+          "deletions": 1,
+          "insertions": 17,
+          "asr_seconds": 0.748245415976271
+        },
+        "extracted": {
+          "raw_transcript": "HAVE TO COME BACK TO WORK MAYBE TILL THE NEXT READING BUT I THINK WE DO SOME MORE RECESSION PERMITS WE CAN ADDRESS SOME FEATURES FOR SOME SUBSTANCE WITHIN THAT'S A UNIQUE ON THAT IN PRINCIPLE LIKE MONEY WILL TELL WHETHER WE WILL BE ABLE TO DO THAT ON HOT OKAY SO NOW I UNDERSTAND IT'S LUNCH BREAK",
+          "normalized_hypothesis": "have to come back to work maybe till the next reading but i think we do some more recession permits we can address some features for some substance within that is a unique on that in principle like money will tell whether we will be able to do that on hot okay so now i understand it is lunch break",
+          "wer": 0.47692307692307695,
+          "errors": 31,
+          "reference_words": 65,
+          "substitutions": 20,
+          "deletions": 8,
+          "insertions": 3,
+          "asr_seconds": 0.6372549999505281
+        }
+      }
+    },
+    {
+      "trial_id": "dev20_08",
+      "signature": "6ad321286eb8d5bd75d41ef76aa7e0d217e3b9bbb41779c7068e2d1b4a2e07d8",
+      "row": {
+        "mixture_utterance": "EN2002d_mixture_1521.63_1537.63",
+        "enrolment_speakers_utterance": "EN2002a_FEO070_1798.18_1809.91",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "FEO070",
+        "gender": "F",
+        "speaker_ratio": "0.79",
+        "mixture_ratio": "0.42",
+        "enrolment_speakers_duration": "11.73",
+        "mixture_overlap_duration": "6.71",
+        "mixture_duration": "16.0",
+        "ground_truth_transcript": "in our timeline we r put in 25th and that is the friday i think yeah i am just that is why i am trying to find his his dates whatever"
+      },
+      "output_sha256": "972255a8dfb1878387bec9b4384dedcd7e7fad43a9f63d5b4f6a789a9517139c",
+      "extraction_seconds": 10.757692415965721,
+      "output_samples": 256000,
+      "trailing_input_samples_without_output": 0,
+      "normalized_reference": "in our timeline we r put in 25th and that is the friday i think yeah i am just that is why i am trying to find his his dates whatever",
+      "conditions": {
+        "mixture": {
+          "raw_transcript": "SO OUR TIMELINE WE'VE BEEN IN TWENTY FIFTH AND THAT'S FRIDAY THAT WAS US THAT YEAH THAT'S WHY I'M YEAH THURSDAY TWENTY FOURTH",
+          "normalized_hypothesis": "so our timeline we have been in 25th and that is friday that was us that yeah that is why i am yeah thursday 24th",
+          "wer": 0.5483870967741935,
+          "errors": 17,
+          "reference_words": 31,
+          "substitutions": 11,
+          "deletions": 6,
+          "insertions": 0,
+          "asr_seconds": 0.4687670839484781
+        },
+        "extracted": {
+          "raw_transcript": "SO IN OUR TIMELINE TWENTY FIFTH AND THAT'S FRIDAY YEAH THAT'S WHY I'M TRYING TO FIND THIS THIS",
+          "normalized_hypothesis": "so in our timeline 25th and that is friday yeah that is why i am trying to find this this",
+          "wer": 0.4838709677419355,
+          "errors": 15,
+          "reference_words": 31,
+          "substitutions": 2,
+          "deletions": 12,
+          "insertions": 1,
+          "asr_seconds": 0.3447587920818478
+        }
+      }
+    },
+    {
+      "trial_id": "dev20_09",
+      "signature": "6ad321286eb8d5bd75d41ef76aa7e0d217e3b9bbb41779c7068e2d1b4a2e07d8",
+      "row": {
+        "mixture_utterance": "ES2004b_mixture_2248.69_2268.48",
+        "enrolment_speakers_utterance": "ES2004c_FEE013_1912.67_1920.76",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEE013",
+        "gender": "F",
+        "speaker_ratio": "0.8",
+        "mixture_ratio": "0.41",
+        "enrolment_speakers_duration": "8.09",
+        "mixture_overlap_duration": "8.18",
+        "mixture_duration": "19.79",
+        "ground_truth_transcript": "we have got the buttons but i think we will work through that with the design of it yes yes and we have talked about there being an alarm or something a beeping for being lost"
+      },
+      "output_sha256": "17864074451d96f6b1b5ac026607d999b127f523b664c4b0fe71e144edeb8347",
+      "extraction_seconds": 10.6487961250823,
+      "output_samples": 316544,
+      "trailing_input_samples_without_output": 96,
+      "normalized_reference": "we have got the buttons but i think we will work through that with the design of it yes yes and we have talked about there being an alarm or something a beeping for being lost",
+      "conditions": {
+        "mixture": {
+          "raw_transcript": "YEAH WE'VE GOT THE BUTTONS BUT I THINK WE'LL WORK THROUGH THAT WITH THE DESIGN OF IT THAT'S NOT AT THE MOMENT A REQUIREMENT IT'S SOMETHING WE'RE LOOKING AT YEAH PREFERENCE THAT WE COME AROUND TO MARKET RESEARCH AT SOME POINT AND WE'VE TALKED ABOUT THERE BEING AN ALARM OR SOMETHING AND BE PAID FOR BEING LOST AND",
+          "normalized_hypothesis": "yeah we have got the buttons but i think we will work through that with the design of it that is not at the moment a requirement it is something we are looking at yeah preference that we come around to market research at some and we have talked about there being an alarm or something and be paid for being lost and",
+          "wer": 0.8611111111111112,
+          "errors": 31,
+          "reference_words": 36,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 27,
+          "asr_seconds": 0.43067149980925024
+        },
+        "extracted": {
+          "raw_transcript": "WE'VE GOT THE BUTTONS BUT I THINK WE'LL WORK THROUGH THAT WITH DESIGN EVENT THAT'S NOT AT THE MOMENT A REQUIREMENT IT'S SOMETHING WE'RE LOOKING AT YEAH PREFERENCE THAT WE COME AROUND TO MARKET RESEARCH AT SOME POINT AND WE'VE TALKED ABOUT THERE BEING AN ALARM OR SOMETHING AND BE PAID FROM BEING LOST AND",
+          "normalized_hypothesis": "we have got the buttons but i think we will work through that with design event that is not at the moment a requirement it is something we are looking at yeah preference that we come around to market research at some and we have talked about there being an alarm or something and be paid from being lost and",
+          "wer": 0.8611111111111112,
+          "errors": 31,
+          "reference_words": 36,
+          "substitutions": 7,
+          "deletions": 0,
+          "insertions": 24,
+          "asr_seconds": 0.42618912481702864
+        }
+      }
+    },
+    {
+      "trial_id": "dev20_10",
+      "signature": "6ad321286eb8d5bd75d41ef76aa7e0d217e3b9bbb41779c7068e2d1b4a2e07d8",
+      "row": {
+        "mixture_utterance": "IS1009a_mixture_663.80_684.01",
+        "enrolment_speakers_utterance": "IS1009d_FIO089_1559.17_1566.91",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FIO089",
+        "gender": "F",
+        "speaker_ratio": "0.71",
+        "mixture_ratio": "0.48",
+        "enrolment_speakers_duration": "7.74",
+        "mixture_overlap_duration": "9.66",
+        "mixture_duration": "20.21",
+        "ground_truth_transcript": "well because you are s because you are silly because people are silly i mean it could be on well i if it were like on top of your bookcase and you usually kept it on the coffee table you know well maybe we have to move along okay"
+      },
+      "output_sha256": "3714725c886d048644c903bbe9638c325bd287d17ce3c14b1a1f49a5ab75fa63",
+      "extraction_seconds": 12.265815791906789,
+      "output_samples": 323328,
+      "trailing_input_samples_without_output": 32,
+      "normalized_reference": "well because you are s because you are silly because people are silly i mean it could be on well i if it were like on top of your bookcase and you usually kept it on the coffee table you know well maybe we have to move along okay",
+      "conditions": {
+        "mixture": {
+          "raw_transcript": "WHAT BECAUSE YOU'RE SO BECAUSE YOU'RE SILLY BECAUSE PEOPLE ARE OH YEAH WELL BUT THEN THOSE CAN BE I CAN'T HELP EVERYBODY WELL LIKE ON TOP OF YOUR BOOKCASE AND YOU USUALLY KEPT IT ON THE COFFEE TABLE UM YOU KNOW MAYBE WE HAVE TO MOVE ALONG YEAH TO MOVE ALONG BUT I THINK WE HAVE SOME GOOD GOOD POINTS TO START WITH HERE",
+          "normalized_hypothesis": "what because you are so because you are silly because people are 0 yeah well but then those can be i can not help everybody well like on top of your bookcase and you usually kept it on the coffee table you know maybe we have to move along yeah to move along but i think we have some good good points to start with here",
+          "wer": 0.673469387755102,
+          "errors": 33,
+          "reference_words": 49,
+          "substitutions": 14,
+          "deletions": 1,
+          "insertions": 18,
+          "asr_seconds": 0.5068337079137564
+        },
+        "extracted": {
+          "raw_transcript": "WHAT WITH BECAUSE YOU'RE SO BECAUSE YOU'RE SILLY BECAUSE PEOPLE ARE SO YEAH WELL BUT THEN THOSE COULD BE ON CAN HELP EVERYBODY LIKE ON TOP OF YOUR BOOKCASE AND YOU USUALLY KEPT IT ON THE COFFEE TABLE UM YOU KNOW MAYBE HAVE TO MOVE ALONG TO MOVE ALONG BUT I THINK WE HAVE SOME GOOD TO START WITH HERE",
+          "normalized_hypothesis": "what with because you are so because you are silly because people are so yeah well but then those could be on can help everybody like on top of your bookcase and you usually kept it on the coffee table you know maybe have to move along to move along but i think we have some good to start with here",
+          "wer": 0.6122448979591837,
+          "errors": 30,
+          "reference_words": 49,
+          "substitutions": 10,
+          "deletions": 4,
+          "insertions": 16,
+          "asr_seconds": 0.4249524590559304
+        }
+      }
+    },
+    {
+      "trial_id": "dev20_11",
+      "signature": "6ad321286eb8d5bd75d41ef76aa7e0d217e3b9bbb41779c7068e2d1b4a2e07d8",
+      "row": {
+        "mixture_utterance": "ES2004a_mixture_815.22_834.54",
+        "enrolment_speakers_utterance": "ES2004a_FEE013_95.66_115.95",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEE013",
+        "gender": "F",
+        "speaker_ratio": "0.58",
+        "mixture_ratio": "0.54",
+        "enrolment_speakers_duration": "20.29",
+        "mixture_overlap_duration": "10.48",
+        "mixture_duration": "19.32",
+        "ground_truth_transcript": "my grandad can answer his mobile phone but he could not even dream of texting or something like that i do not think they tape things i do not think they use"
+      },
+      "output_sha256": "a49c009a5af5b8e71ce852d6a2d198e5aa7a032d827df5d57ed9ed5830a37569",
+      "extraction_seconds": 12.918989416910335,
+      "output_samples": 309120,
+      "trailing_input_samples_without_output": 0,
+      "normalized_reference": "my grandad can answer his mobile phone but he could not even dream of texting or something like that i do not think they tape things i do not think they use",
+      "conditions": {
+        "mixture": {
+          "raw_transcript": "I UNDERSTAND MY GRANDDAD CAN ANSWER HIS MOBILE PHONE BUT HE COULDN'T EVEN DREAM OF TEXTING OR SOMETHING LIKE THAT CAN HE PROGRAM HIS REMOTE CONTROL OR IS HE BASIC WITH THAT TOO I DON'T THINK THEY TAKE THINGS MY GRANDDAD THAT'S BETTER THAN ME USING TELETEXT",
+          "normalized_hypothesis": "i understand my granddad can answer his mobile phone but he could not even dream of texting or something like that can he program his remote control or is he basic with that too i do not think they take things my granddad that is better than me using teletext",
+          "wer": 0.8125,
+          "errors": 26,
+          "reference_words": 32,
+          "substitutions": 8,
+          "deletions": 0,
+          "insertions": 18,
+          "asr_seconds": 0.49211600003764033
+        },
+        "extracted": {
+          "raw_transcript": "I MY GRANDDAD CAN ANSWER HIS MOBILE PHONE CAN EVEN DREAM OF TEXTING OR SOMETHING LIKE THAT CAN HE PROGRAM HIS REMOTE CONTROL OR IS HE BASIC WITH THAT TOO I DON'T THINK THEY TAKE MY GRANDAD",
+          "normalized_hypothesis": "i my granddad can answer his mobile phone can even dream of texting or something like that can he program his remote control or is he basic with that too i do not think they take my grandad",
+          "wer": 0.6875,
+          "errors": 22,
+          "reference_words": 32,
+          "substitutions": 10,
+          "deletions": 3,
+          "insertions": 9,
+          "asr_seconds": 0.4168112501502037
+        }
+      }
+    },
+    {
+      "trial_id": "dev20_12",
+      "signature": "6ad321286eb8d5bd75d41ef76aa7e0d217e3b9bbb41779c7068e2d1b4a2e07d8",
+      "row": {
+        "mixture_utterance": "EN2002c_mixture_632.85_654.31",
+        "enrolment_speakers_utterance": "EN2002c_MEE071_1079.14_1090.65",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MEE071",
+        "gender": "M",
+        "speaker_ratio": "0.79",
+        "mixture_ratio": "0.35",
+        "enrolment_speakers_duration": "11.51",
+        "mixture_overlap_duration": "7.57",
+        "mixture_duration": "21.46",
+        "ground_truth_transcript": "what we want yeah i thought the other stuff was more important anyway so i did that 1st no design the gui 1st and cause it it w the problem is if you change the classes it the object is serial numbers change and you can not re load the object so all the processing has to be done over again and i have not quite finished it so"
+      },
+      "output_sha256": "a1da3aee8e2b75c0d790431952dbb2e90295266f4ce7e09c447851e84a680f7c",
+      "extraction_seconds": 11.224451665999368,
+      "output_samples": 343296,
+      "trailing_input_samples_without_output": 64,
+      "normalized_reference": "what we want yeah i thought the other stuff was more important anyway so i did that 1st no design the gui 1st and because it it w the problem is if you change the classes it the object is serial numbers change and you can not re load the object so all the processing has to be done over again and i have not quite finished it so",
+      "conditions": {
+        "mixture": {
+          "raw_transcript": "I THOUGHT THE OTHER STUFF WAS MORE IMPORTANT THAN I DID THAT FIRST SO IT'S ALL ALL USABLE NOW CAN I DO IT TONIGHT NO DESIGN THE GOO FIRST AND THE PROBLEM IS IF YOU CHANGE THE CLASSES THE OBJECT SERIAL NUMBERS CHANGE AND YOU CAN'T RELOAD THE OBJECT SO ALL THE PROCESSING HAS TO BE DONE EVERY DAY AND I HAVEN'T QUITE FINISHED A BIT",
+          "normalized_hypothesis": "i thought the other stuff was more important than i did that 1st so it is all all usable now can i do it tonight no design the goo 1st and the problem is if you change the classes the object serial numbers change and you can not reload the object so all the processing has to be done every day and i have not quite finished a bit",
+          "wer": 0.4492753623188406,
+          "errors": 31,
+          "reference_words": 69,
+          "substitutions": 15,
+          "deletions": 8,
+          "insertions": 8,
+          "asr_seconds": 0.6819009578321129
+        },
+        "extracted": {
+          "raw_transcript": "BUT WE WANT HERE I THOUGHT BUT THE OTHER STUFF WAS ONE FOR THAT FIRST NO DESIGN THE GO FIRST AND THE PROBLEM IS IF YOU CHANGE THE CLOTHES TO MEET IT",
+          "normalized_hypothesis": "but we want here i thought but the other stuff was one for that 1st no design the go 1st and the problem is if you change the clothes to meet it",
+          "wer": 0.6666666666666666,
+          "errors": 46,
+          "reference_words": 69,
+          "substitutions": 7,
+          "deletions": 38,
+          "insertions": 1,
+          "asr_seconds": 0.4951952078845352
+        }
+      }
+    },
+    {
+      "trial_id": "dev20_13",
+      "signature": "6ad321286eb8d5bd75d41ef76aa7e0d217e3b9bbb41779c7068e2d1b4a2e07d8",
+      "row": {
+        "mixture_utterance": "TS3003d_mixture_2016.37_2025.42",
+        "enrolment_speakers_utterance": "TS3003a_MTD009PM_50.08_58.14",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MTD009PM",
+        "gender": "M",
+        "speaker_ratio": "0.81",
+        "mixture_ratio": "0.57",
+        "enrolment_speakers_duration": "8.06",
+        "mixture_overlap_duration": "5.14",
+        "mixture_duration": "9.05",
+        "ground_truth_transcript": "no it is because of the finance sheet yeah the room was yeah"
+      },
+      "output_sha256": "6809bc6423dd0177647e35d48d6ed0a921bbe26909922f6a1108d93f29e17efa",
+      "extraction_seconds": 5.651268874993548,
+      "output_samples": 144768,
+      "trailing_input_samples_without_output": 32,
+      "normalized_reference": "no it is because of the finance sheet yeah the room was yeah",
+      "conditions": {
+        "mixture": {
+          "raw_transcript": "NOT TOO MUCH BECAUSE OF THE FINANCE YEAH THERE WASN'T TRUE FINANCE AND THE RUMORS",
+          "normalized_hypothesis": "not too much because of the finance yeah there was not true finance and the rumors",
+          "wer": 0.9230769230769231,
+          "errors": 12,
+          "reference_words": 13,
+          "substitutions": 5,
+          "deletions": 2,
+          "insertions": 5,
+          "asr_seconds": 0.19029916706494987
+        },
+        "extracted": {
+          "raw_transcript": "BECAUSE OF THE FINANCE YEAH IT WASN'T FINANCE AND THE ROOM WAS",
+          "normalized_hypothesis": "because of the finance yeah it was not finance and the room was",
+          "wer": 0.7692307692307693,
+          "errors": 10,
+          "reference_words": 13,
+          "substitutions": 0,
+          "deletions": 5,
+          "insertions": 5,
+          "asr_seconds": 0.18830762500874698
+        }
+      }
+    },
+    {
+      "trial_id": "dev20_14",
+      "signature": "6ad321286eb8d5bd75d41ef76aa7e0d217e3b9bbb41779c7068e2d1b4a2e07d8",
+      "row": {
+        "mixture_utterance": "EN2002a_mixture_2106.03_2125.21",
+        "enrolment_speakers_utterance": "EN2002a_FEO070_2069.57_2074.93",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEO070",
+        "gender": "F",
+        "speaker_ratio": "0.81",
+        "mixture_ratio": "0.61",
+        "enrolment_speakers_duration": "5.36",
+        "mixture_overlap_duration": "11.65",
+        "mixture_duration": "19.18",
+        "ground_truth_transcript": "0 yeah yeah and now we have 7% of the course already done is quite good so if y if you are okay with having 0"
+      },
+      "output_sha256": "c2aaf05ffbb81f8a6c9cecf5775db40538f0bceba6bfa9b228224c0c42367035",
+      "extraction_seconds": 10.68088045809418,
+      "output_samples": 306816,
+      "trailing_input_samples_without_output": 64,
+      "normalized_reference": "0 yeah yeah and now we have 7% of the course already done is quite good so if y if you are okay with having 0",
+      "conditions": {
+        "mixture": {
+          "raw_transcript": "POINT NOW WE HAVE SEVEN PERCENTLY YOU NEED TO BE ON KBOT RIGHT IF YOU'RE OKAY WITH HAVING",
+          "normalized_hypothesis": "point now we have 7 percently you need to be on kbot right if you are okay with having",
+          "wer": 0.6538461538461539,
+          "errors": 17,
+          "reference_words": 26,
+          "substitutions": 10,
+          "deletions": 7,
+          "insertions": 0,
+          "asr_seconds": 0.4133223749231547
+        },
+        "extracted": {
+          "raw_transcript": "UM WE HAVE SEVEN PERSON YEAH SO YOU'RE OKAY WITH HAVING",
+          "normalized_hypothesis": "we have 7 person yeah so you are okay with having",
+          "wer": 0.6923076923076923,
+          "errors": 18,
+          "reference_words": 26,
+          "substitutions": 3,
+          "deletions": 15,
+          "insertions": 0,
+          "asr_seconds": 0.3718857921194285
+        }
+      }
+    },
+    {
+      "trial_id": "dev20_15",
+      "signature": "6ad321286eb8d5bd75d41ef76aa7e0d217e3b9bbb41779c7068e2d1b4a2e07d8",
+      "row": {
+        "mixture_utterance": "IS1009d_mixture_1676.40_1702.96",
+        "enrolment_speakers_utterance": "IS1009b_FIO089_875.55_882.70",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "FIO089",
+        "gender": "F",
+        "speaker_ratio": "1.0",
+        "mixture_ratio": "0.24",
+        "enrolment_speakers_duration": "7.15",
+        "mixture_overlap_duration": "6.41",
+        "mixture_duration": "26.56",
+        "ground_truth_transcript": "well then again if we are going to do the speech recognition thing we are gon there going to be some buttons that are going to have to be added for that for the recording of the the speech so that that is where we are going to have to do maybe we can eliminate one of the mute buttons instead of having 2 mute buttons and then maybe we can do something with the"
+      },
+      "output_sha256": "c16823134254f2a5dbe93f60a12d07505b91c86888c6998db192f0f6fe204967",
+      "extraction_seconds": 13.517997041810304,
+      "output_samples": 424960,
+      "trailing_input_samples_without_output": 0,
+      "normalized_reference": "well then again if we are going to do the speech recognition thing we are gon there going to be some buttons that are going to have to be added for that for the recording of the the speech so that that is where we are going to have to do maybe we can eliminate one of the mute buttons instead of having 2 mute buttons and then maybe we can do something with the",
+      "conditions": {
+        "mixture": {
+          "raw_transcript": "AGAIN IF WE'RE GONNA UM DO THE SPEECH RECOGNITION THING WE'RE GONNA BE SOME BUTTONS THAT ARE GONNA HAVE TO BE ADDED TO THAT FOR THE RECORDING OF THE THE SPEECH SO THAT'S WHERE WE'RE GONNA HAVE TO DO MAYBE WE CAN ELIMINATE ONE OF THE MUTE BUTTONS INSTEAD OF HAVING TWO MUTE BUTTONS AND THEN MAYBE WE CAN DO SOMETHING WITH THE",
+          "normalized_hypothesis": "again if we are going to do the speech recognition thing we are going to be some buttons that are going to have to be added to that for the recording of the the speech so that is where we are going to have to do maybe we can eliminate one of the mute buttons instead of having 2 mute buttons and then maybe we can do something with the",
+          "wer": 0.08,
+          "errors": 6,
+          "reference_words": 75,
+          "substitutions": 1,
+          "deletions": 5,
+          "insertions": 0,
+          "asr_seconds": 0.6269648338202387
+        },
+        "extracted": {
+          "raw_transcript": "AGAIN I FORGET UM DO THE SPEECH RECOGNITION THING WE'RE GONNA BE SOME BUTTONS THAT ARE GOING TO HAVE TO BE ADDED TO THAT FOR THE RECORDING OR THE SPEECH SO THAT'S WHERE WE'RE GONNA HAVE TO DO MAYBE TO ELIMINATE ONE OF THE MUTE BUTTONS INSTEAD OF HAVING TWO MUTE BUTTONS AND THEN MAYBE WE CAN DO SOMETHING WITH THE",
+          "normalized_hypothesis": "again i forget do the speech recognition thing we are going to be some buttons that are going to have to be added to that for the recording or the speech so that is where we are going to have to do maybe to eliminate one of the mute buttons instead of having 2 mute buttons and then maybe we can do something with the",
+          "wer": 0.2,
+          "errors": 15,
+          "reference_words": 75,
+          "substitutions": 5,
+          "deletions": 10,
+          "insertions": 0,
+          "asr_seconds": 0.5936990000773221
+        }
+      }
+    },
+    {
+      "trial_id": "dev20_16",
+      "signature": "6ad321286eb8d5bd75d41ef76aa7e0d217e3b9bbb41779c7068e2d1b4a2e07d8",
+      "row": {
+        "mixture_utterance": "TS3003b_mixture_1561.87_1588.17",
+        "enrolment_speakers_utterance": "TS3003c_MTD012ME_401.92_422.35",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MTD012ME",
+        "gender": "M",
+        "speaker_ratio": "0.61",
+        "mixture_ratio": "0.31",
+        "enrolment_speakers_duration": "20.43",
+        "mixture_overlap_duration": "8.16",
+        "mixture_duration": "26.3",
+        "ground_truth_transcript": "i think if you if you only l nah think if you are going to include teletext you do i think many people like to use that cause if you should if you want to switch from channel one to like 35 you do not want to push the next channel button 35 times"
+      },
+      "output_sha256": "04790ce2b524c5d79765ceb7103e1f3e9b74455ace207c5123505b27f6e88752",
+      "extraction_seconds": 14.15113658295013,
+      "output_samples": 420736,
+      "trailing_input_samples_without_output": 64,
+      "normalized_reference": "i think if you if you only l nah think if you are going to include teletext you do i think many people like to use that because if you should if you want to switch from channel one to like 35 you do not want to push the next channel button 35 times",
+      "conditions": {
+        "mixture": {
+          "raw_transcript": "BUT WE CAN SCAT THIS PLAY SO WE DON'T NEED IT DO YOU NEED THE BUTTONS FOR ONE TO ZERO MAYBE GOING TO INCLUDE TELETEXT YOU I THINK MANY PEOPLE LIKE TO USE A NATIVE IF YOU WANT TO SWITCH FROM CHANNEL ONE TO LIKE THIRTY FIVE YOU DON'T WANT TO PUSH THE NEXT CHANNEL BUTTON THIRTY FIVE TIMES MAYBE YOU CAN IMPLEMENT THE SCROLL BUTTON",
+          "normalized_hypothesis": "but we can scat this play so we do not need it do you need the buttons for one to 0 maybe going to include teletext you i think many people like to use a native if you want to switch from channel one to like 35 you do not want to push the next channel button 35 times maybe you can implement the scroll button",
+          "wer": 0.6296296296296297,
+          "errors": 34,
+          "reference_words": 54,
+          "substitutions": 14,
+          "deletions": 4,
+          "insertions": 16,
+          "asr_seconds": 0.6237261658534408
+        },
+        "extracted": {
+          "raw_transcript": "BUT YOU NEED A WAY AND WE CAN SCALE DO YOU NEED THE BUTTONS FOR ONE TO ZERO MAYBE INCLUDE TELETECH YOU I THINK MANY PEOPLE LIKE TO USE A NEGATIVE IF YOU WANT TO SWITCH FROM CHANNEL ONE TO LIKE THIRTY FIVE YOU DON'T WANT TO PUSH THE NEXT CHANNEL BUTTON TWENTY FIVE TIMES MAYBE YOU CAN IMPLEMENT THE SCROLL BUTTON",
+          "normalized_hypothesis": "but you need a way and we can scale do you need the buttons for one to 0 maybe include teletech you i think many people like to use a negative if you want to switch from channel one to like 35 you do not want to push the next channel button 25 times maybe you can implement the scroll button",
+          "wer": 0.6111111111111112,
+          "errors": 33,
+          "reference_words": 54,
+          "substitutions": 14,
+          "deletions": 6,
+          "insertions": 13,
+          "asr_seconds": 0.6039841249585152
+        }
+      }
+    },
+    {
+      "trial_id": "dev20_17",
+      "signature": "6ad321286eb8d5bd75d41ef76aa7e0d217e3b9bbb41779c7068e2d1b4a2e07d8",
+      "row": {
+        "mixture_utterance": "ES2004c_mixture_1549.26_1575.97",
+        "enrolment_speakers_utterance": "ES2004d_MEO015_1713.26_1725.81",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MEO015",
+        "gender": "M",
+        "speaker_ratio": "0.84",
+        "mixture_ratio": "0.26",
+        "enrolment_speakers_duration": "12.55",
+        "mixture_overlap_duration": "6.86",
+        "mixture_duration": "26.71",
+        "ground_truth_transcript": "okay and 2nd as already discussed with william we are going to have m maybe a g g u i interface in the f in the middle of the flip top and g graphic user interface basically which is what we d do in computer have icons or touch pad or whatever which is like you have on a l icons or something y you have is a good example of g u i graphic user interface"
+      },
+      "output_sha256": "666bbefba27c65006a9b5025b54562956b79314134234c58b1cfe1db142def9b",
+      "extraction_seconds": 17.421960457926616,
+      "output_samples": 427264,
+      "trailing_input_samples_without_output": 96,
+      "normalized_reference": "okay and 2nd as already discussed with william we are going to have m maybe a g g u i interface in the f in the middle of the flip top and g graphic user interface basically which is what we d do in computer have icons or touch pad or whatever which is like you have on a l icons or something y you have is a good example of g u i graphic user interface",
+      "conditions": {
+        "mixture": {
+          "raw_transcript": "AH AND SECOND AS ALREADY DISCUSSED WITH WILLIAM WE ARE GOING TO HAVE MAYBE A GIWA INTERFACE IN THE YEAH IN THE MIDDLE OF THE FLIP TOP AND GRAPHIC USER INTERFACE BASICALLY WHICH IS WHAT WE DO DO IN COMPUTER HAVE ICONS OR TOUCHPADO BUT YEAH ACTUALLY HAVE LIKE BOXES APPEAR ON THE SCREEN IN THIS LCD SCREEN LIKE YOU HAVE ON ICONS OR SOMETHING YOU HAVE IS A GOOD EXAMPLE OF GEO A GRAPHIC USER INTERFA",
+          "normalized_hypothesis": "ah and 2nd as already discussed with william we are going to have maybe a giwa interface in the yeah in the middle of the flip top and graphic user interface basically which is what we do do in computer have icons or touchpado but yeah actually have like boxes appear on the screen in this lcd screen like you have on icons or something you have is a good example of geo a graphic user interfa",
+          "wer": 0.4025974025974026,
+          "errors": 31,
+          "reference_words": 77,
+          "substitutions": 13,
+          "deletions": 9,
+          "insertions": 9,
+          "asr_seconds": 0.7028616250026971
+        },
+        "extracted": {
+          "raw_transcript": "OKAY SLICKING AS ALREADY DESCRIBED HAVE MAYBE A GRID INTERFACE IN THE YEAH THE MIDDLE OF THE TRIP TOP AND GRAPHIC INTERFACE BASICALLY WHICH IS WHAT WE DO WHEN COMPUTER ICONS OR TOUCHPADO BUT LIKE YOU HAVE AN ON ICONS OR SOMETHING YOU HAVE IS A GOOD EXAMPLE OF G LIKE YOU SO YOU CAN",
+          "normalized_hypothesis": "okay slicking as already described have maybe a grid interface in the yeah the middle of the trip top and graphic interface basically which is what we do when computer icons or touchpado but like you have an on icons or something you have is a good example of g like you so you can",
+          "wer": 0.4805194805194805,
+          "errors": 37,
+          "reference_words": 77,
+          "substitutions": 13,
+          "deletions": 23,
+          "insertions": 1,
+          "asr_seconds": 0.6613805419765413
+        }
+      }
+    },
+    {
+      "trial_id": "dev20_18",
+      "signature": "6ad321286eb8d5bd75d41ef76aa7e0d217e3b9bbb41779c7068e2d1b4a2e07d8",
+      "row": {
+        "mixture_utterance": "ES2004d_mixture_956.00_975.68",
+        "enrolment_speakers_utterance": "ES2004b_MEE014_212.37_218.53",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MEE014",
+        "gender": "M",
+        "speaker_ratio": "0.57",
+        "mixture_ratio": "0.37",
+        "enrolment_speakers_duration": "6.16",
+        "mixture_overlap_duration": "7.26",
+        "mixture_duration": "19.68",
+        "ground_truth_transcript": "i think it would probably be a a stand it would be a stand it would be quite loud so it would be s p yeah yeah yeah one"
+      },
+      "output_sha256": "b4549200f06328e9e507a2a9ee9d47f6b9bc6110a5ebf15d9a5c3de45fb4c517",
+      "extraction_seconds": 13.150574125116691,
+      "output_samples": 314880,
+      "trailing_input_samples_without_output": 0,
+      "normalized_reference": "i think it would probably be a a stand it would be a stand it would be quite loud so it would be s p yeah yeah yeah one",
+      "conditions": {
+        "mixture": {
+          "raw_transcript": "THINK IT WOULD PROBABLY BE STANDARD A STANDARD IT WOULD BE A STANDARD IT WOULD BE QUITE LOUD IT WOULD BE SO IT WOULD BE AND IF YOU DIDN'T HEAR IT IN THE ROOM YOU WERE STANDING IN AND YOU REALIZED IT WASN'T IN THAT ROOM YOU GO INTO THAT ROOM THAT'S THE ONE FOR ME YEAH",
+          "normalized_hypothesis": "think it would probably be standard a standard it would be a standard it would be quite loud it would be so it would be and if you did not hear it in the room you were standing in and you realized it was not in that room you go into that room that is the one for me yeah",
+          "wer": 1.4137931034482758,
+          "errors": 41,
+          "reference_words": 29,
+          "substitutions": 8,
+          "deletions": 1,
+          "insertions": 32,
+          "asr_seconds": 0.6380573329515755
+        },
+        "extracted": {
+          "raw_transcript": "THINK OF STANDARD IT WOULD BE DISSEMBLE IT WOULD BE QUITE LAMB IT WOULD BE AND IF YOU DIDN'T HEAR IT IN THE ROOM YOU WERE STANDING IN AND YOU REALIZED IT WASN'T IN THAT ROOM YOU GO INTO YEAH",
+          "normalized_hypothesis": "think of standard it would be dissemble it would be quite lamb it would be and if you did not hear it in the room you were standing in and you realized it was not in that room you go into yeah",
+          "wer": 1.206896551724138,
+          "errors": 35,
+          "reference_words": 29,
+          "substitutions": 14,
+          "deletions": 4,
+          "insertions": 17,
+          "asr_seconds": 0.5918002920225263
+        }
+      }
+    },
+    {
+      "trial_id": "dev20_19",
+      "signature": "6ad321286eb8d5bd75d41ef76aa7e0d217e3b9bbb41779c7068e2d1b4a2e07d8",
+      "row": {
+        "mixture_utterance": "EN2002b_mixture_481.87_497.90",
+        "enrolment_speakers_utterance": "EN2002b_FEO072_1351.84_1362.32",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEO072",
+        "gender": "F",
+        "speaker_ratio": "0.84",
+        "mixture_ratio": "0.5",
+        "enrolment_speakers_duration": "10.48",
+        "mixture_overlap_duration": "8.04",
+        "mixture_duration": "16.03",
+        "ground_truth_transcript": "yeah that is right i i really want to do it i mean it is not it is not going to be difficult if at least have all the information pop up that is already in the meta data file that is going to be no work at all so it is definitely going to be something there"
+      },
+      "output_sha256": "8be0df485e65e3cf0faf27d432c1fa3461cabf50f220a6a981208a4e2bc24ad4",
+      "extraction_seconds": 10.925165625056252,
+      "output_samples": 256384,
+      "trailing_input_samples_without_output": 96,
+      "normalized_reference": "yeah that is right i i really want to do it i mean it is not it is not going to be difficult if at least have all the information pop up that is already in the meta data file that is going to be no work at all so it is definitely going to be something there",
+      "conditions": {
+        "mixture": {
+          "raw_transcript": "YEAH THAT'S RIGHT I REALLY WANT TO DO IT THIS IS NOT YEAH IT'S NOT GOING TO BE DIFFICULT IF AT LEAST HAVE ALL THE INFORMATION POP UP THAT IS ALREADY IN THE METADATA FILE THAT'S GOING TO BE NO WORK ET TRUE SO IT'S DEFINITELY GOING TO BE SOMETHING DISAPPEAR BUT WE MIGHT THIN IT DOWN A BIT",
+          "normalized_hypothesis": "yeah that is right i really want to do it this is not yeah it is not going to be difficult if at least have all the information pop up that is already in the metadata file that is going to be no work et true so it is definitely going to be something disappear but we might thin it down a bit",
+          "wer": 0.3103448275862069,
+          "errors": 18,
+          "reference_words": 58,
+          "substitutions": 5,
+          "deletions": 4,
+          "insertions": 9,
+          "asr_seconds": 0.6124839170370251
+        },
+        "extracted": {
+          "raw_transcript": "YEAH THAT'S RIGHT I REALLY WANT TO DO IT I MEAN IT'S IT'S NOT IT'S NOT GOING TO BE DIFFICULT IF AT LEAST HAVE ALL THE INFORMATION POP UP THAT IS ALREADY IN THE METADATA FILE THAT'S GOING TO BE WORK SO IT'S DEFINITELY GOING TO BE SOMETHING",
+          "normalized_hypothesis": "yeah that is right i really want to do it i mean it is it is not it is not going to be difficult if at least have all the information pop up that is already in the metadata file that is going to be work so it is definitely going to be something",
+          "wer": 0.15517241379310345,
+          "errors": 9,
+          "reference_words": 58,
+          "substitutions": 1,
+          "deletions": 6,
+          "insertions": 2,
+          "asr_seconds": 0.48129983292892575
+        }
+      }
+    },
+    {
+      "trial_id": "dev20_20",
+      "signature": "6ad321286eb8d5bd75d41ef76aa7e0d217e3b9bbb41779c7068e2d1b4a2e07d8",
+      "row": {
+        "mixture_utterance": "TS3003c_mixture_1983.47_2001.10",
+        "enrolment_speakers_utterance": "TS3003b_MTD011UID_708.93_714.91",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "2",
+        "speaker": "MTD011UID",
+        "gender": "M",
+        "speaker_ratio": "1.0",
+        "mixture_ratio": "0.38",
+        "enrolment_speakers_duration": "5.98",
+        "mixture_overlap_duration": "6.67",
+        "mixture_duration": "17.63",
+        "ground_truth_transcript": "yeah we can make it that is the top so this top this down maybe it is possible to make this side like let us see"
+      },
+      "output_sha256": "bfc7242610d80304981cff9b490804fecdb3e571b9fa1de34d20df137d2e86d3",
+      "extraction_seconds": 12.300296916859224,
+      "output_samples": 281984,
+      "trailing_input_samples_without_output": 96,
+      "normalized_reference": "yeah we can make it that is the top so this top this down maybe it is possible to make this side like let us see",
+      "conditions": {
+        "mixture": {
+          "raw_transcript": "NO IT CAN MAKE OF IT UPSIDE DOWN OR IS A MAYBE IT'S POSSIBLE TO MAKE THIS SITE LIKE",
+          "normalized_hypothesis": "no it can make of it upside down or is a maybe it is possible to make this site like",
+          "wer": 0.6153846153846154,
+          "errors": 16,
+          "reference_words": 26,
+          "substitutions": 8,
+          "deletions": 7,
+          "insertions": 1,
+          "asr_seconds": 0.6632023339625448
+        },
+        "extracted": {
+          "raw_transcript": "NO IT CAN MAKE THE UM MAYBE IT'S POSSIBLE TO MAKE THIS SITE LIKE",
+          "normalized_hypothesis": "no it can make the maybe it is possible to make this site like",
+          "wer": 0.5769230769230769,
+          "errors": 15,
+          "reference_words": 26,
+          "substitutions": 3,
+          "deletions": 12,
+          "insertions": 0,
+          "asr_seconds": 0.531984084052965
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "mixture": {
+      "errors": 490,
+      "reference_words": 842,
+      "substitutions": 169,
+      "deletions": 59,
+      "insertions": 262,
+      "corpus_wer": 0.5819477434679335,
+      "mean_trial_wer": 0.6961881891665652,
+      "median_trial_wer": 0.6491452991452992
+    },
+    "extracted": {
+      "errors": 474,
+      "reference_words": 842,
+      "substitutions": 144,
+      "deletions": 188,
+      "insertions": 142,
+      "corpus_wer": 0.5629453681710214,
+      "mean_trial_wer": 0.6254857405859248,
+      "median_trial_wer": 0.6116780045351474
+    }
+  },
+  "improved_trials": 12,
+  "tied_trials": 2,
+  "worse_trials": 6,
+  "absolute_wer_reduction_percentage_points": 1.9002375296912177,
+  "total_audio_seconds": 392.47,
+  "total_script_seconds": 255.14899916597642,
+  "scope": "Prespecified English DEV/AMI short-clip pilot, untouched pretrained checkpoint; offline inference. No DEV training, no speaker-similarity/F1/DNSMOS scoring.",
+  "code_sha256": {
+    "evaluate_dev20.py": "2906283bc1548f6c547d1d8e99f9432860da524cb42048645fcd49d1968fe7e4",
+    "download_dev20.py": "d7959127f0e2a118d15ba1387766d20c97aeb719e5f265068fa22c6811305170"
+  },
+  "output_dir": "outputs/real_t_dev20_v2"
+}

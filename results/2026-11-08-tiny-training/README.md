@@ -1,5 +1,12 @@
 # Tiny training/save/resume evidence — November 8, 2026 (Pacific)
 
+Historical-policy note: this result used parameter-only encoder freezing.
+New project runs also freeze BatchNorm statistics; see
+[the policy and CPU check](../../docs/TRAINING_POLICY.md). The exact scripts
+whose hashes are recorded here are available at commit
+`cd895ef8a7af28ddb9c78178b377533893d6f94d`; current default training code has
+changed. The original raw logs, configs and results are preserved unchanged.
+
 **Passed:** 64 updates, split across two fresh trainer processes, with exact
 restoration of model, Adam, scheduler and disabled-scaler state. All 12 final
 checks passed; gradients/losses stayed finite and trained weights changed.

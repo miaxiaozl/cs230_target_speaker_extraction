@@ -1,0 +1,640 @@
+{
+  "selection_sha256": "4db83cc6d33c30906f7950590f444300edffee23a3d1116f095ac341ce1dbcea",
+  "selection": {
+    "dataset": "REAL-TSE/REAL-T",
+    "revision": "39ca3b88ffd4ce6078c1d045a3e8711fa2bd2f17",
+    "split": "DEV",
+    "subset": "AMI",
+    "language": "en",
+    "seed": 20261109,
+    "metadata_source": "REAL-T-dev/DEV/AMI_meta.csv",
+    "metadata_sha256": "2ce8edff0c6c1c9efe69ab94f635a31499a11adf43d671887d6b2a27966bc008",
+    "selection_rule": "Before extraction/ASR: English AMI; mixture/enrollment 5\u201330 s; reference >=5 whitespace words; exclude previously scored mixture; choose one enrollment/target per unique mixture using fixed RNG over sorted candidates; shuffle within recordings and round-robin across shuffled recording IDs until 20.",
+    "eligible_unique_mixtures": 121,
+    "license": "REAL-T CC BY-SA 4.0; underlying AMI CC BY 4.0; attribution in references.bib and dataset card.",
+    "scope": "Balanced short-clip English AMI DEV pilot; not the full REAL-T English benchmark. No training on these trials.",
+    "trials": [
+      {
+        "trial_id": "dev20_01",
+        "row": {
+          "mixture_utterance": "TS3003b_mixture_889.39_906.83",
+          "enrolment_speakers_utterance": "TS3003a_MTD009PM_596.78_607.44",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "4",
+          "speaker": "MTD009PM",
+          "gender": "M",
+          "speaker_ratio": "0.67",
+          "mixture_ratio": "0.33",
+          "enrolment_speakers_duration": "10.66",
+          "mixture_overlap_duration": "5.77",
+          "mixture_duration": "17.44",
+          "ground_truth_transcript": "yeah that is right maybe we can 1st listen to your presentation and then we have a little discussion about the requirements and design"
+        }
+      },
+      {
+        "trial_id": "dev20_02",
+        "row": {
+          "mixture_utterance": "ES2004c_mixture_807.97_819.17",
+          "enrolment_speakers_utterance": "ES2004c_FEE013_1912.67_1920.76",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "3",
+          "speaker": "FEE013",
+          "gender": "F",
+          "speaker_ratio": "0.85",
+          "mixture_ratio": "0.46",
+          "enrolment_speakers_duration": "8.09",
+          "mixture_overlap_duration": "5.17",
+          "mixture_duration": "11.2",
+          "ground_truth_transcript": "can we think about that cause if we are doing the kinetic thing and it is well add it in to think about"
+        }
+      },
+      {
+        "trial_id": "dev20_03",
+        "row": {
+          "mixture_utterance": "ES2004d_mixture_1443.76_1457.22",
+          "enrolment_speakers_utterance": "ES2004d_MEO015_1713.26_1725.81",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "3",
+          "speaker": "MEO015",
+          "gender": "M",
+          "speaker_ratio": "0.65",
+          "mixture_ratio": "0.44",
+          "enrolment_speakers_duration": "12.55",
+          "mixture_overlap_duration": "5.95",
+          "mixture_duration": "13.46",
+          "ground_truth_transcript": "what i feel is customers never said anything about the battery it is internal nobody looks into the battery but shape and colors that is something we should not comprimi"
+        }
+      },
+      {
+        "trial_id": "dev20_04",
+        "row": {
+          "mixture_utterance": "EN2002b_mixture_536.65_560.10",
+          "enrolment_speakers_utterance": "EN2002b_FEO072_1351.84_1362.32",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "4",
+          "speaker": "FEO072",
+          "gender": "F",
+          "speaker_ratio": "0.63",
+          "mixture_ratio": "0.24",
+          "enrolment_speakers_duration": "10.48",
+          "mixture_overlap_duration": "5.52",
+          "mixture_duration": "23.45",
+          "ground_truth_transcript": "we should probably d sorry we should probably do another responsibility of packages as well that is what he hinted that we should also indicate who who is responsible for what from now on well you could put you know yeah i do not know"
+        }
+      },
+      {
+        "trial_id": "dev20_05",
+        "row": {
+          "mixture_utterance": "IS1009c_mixture_1687.20_1699.99",
+          "enrolment_speakers_utterance": "IS1009c_FIO087_498.50_507.12",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "4",
+          "speaker": "FIO087",
+          "gender": "F",
+          "speaker_ratio": "0.68",
+          "mixture_ratio": "0.61",
+          "enrolment_speakers_duration": "8.62",
+          "mixture_overlap_duration": "7.8",
+          "mixture_duration": "12.79",
+          "ground_truth_transcript": "and supplements like different types of features buttons like can have a f mute button or a swapping button recogniser yes"
+        }
+      },
+      {
+        "trial_id": "dev20_06",
+        "row": {
+          "mixture_utterance": "TS3003c_mixture_971.11_997.73",
+          "enrolment_speakers_utterance": "TS3003d_MTD0010ID_1227.04_1232.99",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "2",
+          "speaker": "MTD0010ID",
+          "gender": "M",
+          "speaker_ratio": "0.74",
+          "mixture_ratio": "0.27",
+          "enrolment_speakers_duration": "5.95",
+          "mixture_overlap_duration": "7.24",
+          "mixture_duration": "26.62",
+          "ground_truth_transcript": "yes w there there are 4 options we could use the basic normal battery a hand dynamo but i do not think that is really an option you do not want to swing before you can watch television solar cells but not every room is very light so it is not a very good option or the kinetic energy"
+        }
+      },
+      {
+        "trial_id": "dev20_07",
+        "row": {
+          "mixture_utterance": "IS1009b_mixture_1985.04_2014.63",
+          "enrolment_speakers_utterance": "IS1009c_FIE088_1660.26_1666.48",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "4",
+          "speaker": "FIE088",
+          "gender": "F",
+          "speaker_ratio": "0.75",
+          "mixture_ratio": "0.51",
+          "enrolment_speakers_duration": "6.22",
+          "mixture_overlap_duration": "14.98",
+          "mixture_duration": "29.59",
+          "ground_truth_transcript": "but i think i i think to sum it up the target group is basically everybody if money permits we can address some features for some subgroups within that do we agree do we do we agree on on that in principle like money will tell whether we will be able to do that or not okay so now i understand it is lunch break"
+        }
+      },
+      {
+        "trial_id": "dev20_08",
+        "row": {
+          "mixture_utterance": "EN2002d_mixture_1521.63_1537.63",
+          "enrolment_speakers_utterance": "EN2002a_FEO070_1798.18_1809.91",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "3",
+          "speaker": "FEO070",
+          "gender": "F",
+          "speaker_ratio": "0.79",
+          "mixture_ratio": "0.42",
+          "enrolment_speakers_duration": "11.73",
+          "mixture_overlap_duration": "6.71",
+          "mixture_duration": "16.0",
+          "ground_truth_transcript": "in our timeline we r put in 25th and that is the friday i think yeah i am just that is why i am trying to find his his dates whatever"
+        }
+      },
+      {
+        "trial_id": "dev20_09",
+        "row": {
+          "mixture_utterance": "ES2004b_mixture_2248.69_2268.48",
+          "enrolment_speakers_utterance": "ES2004c_FEE013_1912.67_1920.76",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "4",
+          "speaker": "FEE013",
+          "gender": "F",
+          "speaker_ratio": "0.8",
+          "mixture_ratio": "0.41",
+          "enrolment_speakers_duration": "8.09",
+          "mixture_overlap_duration": "8.18",
+          "mixture_duration": "19.79",
+          "ground_truth_transcript": "we have got the buttons but i think we will work through that with the design of it yes yes and we have talked about there being an alarm or something a beeping for being lost"
+        }
+      },
+      {
+        "trial_id": "dev20_10",
+        "row": {
+          "mixture_utterance": "IS1009a_mixture_663.80_684.01",
+          "enrolment_speakers_utterance": "IS1009d_FIO089_1559.17_1566.91",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "4",
+          "speaker": "FIO089",
+          "gender": "F",
+          "speaker_ratio": "0.71",
+          "mixture_ratio": "0.48",
+          "enrolment_speakers_duration": "7.74",
+          "mixture_overlap_duration": "9.66",
+          "mixture_duration": "20.21",
+          "ground_truth_transcript": "well because you are s because you are silly because people are silly i mean it could be on well i if it were like on top of your bookcase and you usually kept it on the coffee table you know well maybe we have to move along okay"
+        }
+      },
+      {
+        "trial_id": "dev20_11",
+        "row": {
+          "mixture_utterance": "ES2004a_mixture_815.22_834.54",
+          "enrolment_speakers_utterance": "ES2004a_FEE013_95.66_115.95",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "4",
+          "speaker": "FEE013",
+          "gender": "F",
+          "speaker_ratio": "0.58",
+          "mixture_ratio": "0.54",
+          "enrolment_speakers_duration": "20.29",
+          "mixture_overlap_duration": "10.48",
+          "mixture_duration": "19.32",
+          "ground_truth_transcript": "my grandad can answer his mobile phone but he could not even dream of texting or something like that i do not think they tape things i do not think they use"
+        }
+      },
+      {
+        "trial_id": "dev20_12",
+        "row": {
+          "mixture_utterance": "EN2002c_mixture_632.85_654.31",
+          "enrolment_speakers_utterance": "EN2002c_MEE071_1079.14_1090.65",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "3",
+          "speaker": "MEE071",
+          "gender": "M",
+          "speaker_ratio": "0.79",
+          "mixture_ratio": "0.35",
+          "enrolment_speakers_duration": "11.51",
+          "mixture_overlap_duration": "7.57",
+          "mixture_duration": "21.46",
+          "ground_truth_transcript": "what we want yeah i thought the other stuff was more important anyway so i did that 1st no design the gui 1st and cause it it w the problem is if you change the classes it the object is serial numbers change and you can not re load the object so all the processing has to be done over again and i have not quite finished it so"
+        }
+      },
+      {
+        "trial_id": "dev20_13",
+        "row": {
+          "mixture_utterance": "TS3003d_mixture_2016.37_2025.42",
+          "enrolment_speakers_utterance": "TS3003a_MTD009PM_50.08_58.14",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "4",
+          "speaker": "MTD009PM",
+          "gender": "M",
+          "speaker_ratio": "0.81",
+          "mixture_ratio": "0.57",
+          "enrolment_speakers_duration": "8.06",
+          "mixture_overlap_duration": "5.14",
+          "mixture_duration": "9.05",
+          "ground_truth_transcript": "no it is because of the finance sheet yeah the room was yeah"
+        }
+      },
+      {
+        "trial_id": "dev20_14",
+        "row": {
+          "mixture_utterance": "EN2002a_mixture_2106.03_2125.21",
+          "enrolment_speakers_utterance": "EN2002a_FEO070_2069.57_2074.93",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "4",
+          "speaker": "FEO070",
+          "gender": "F",
+          "speaker_ratio": "0.81",
+          "mixture_ratio": "0.61",
+          "enrolment_speakers_duration": "5.36",
+          "mixture_overlap_duration": "11.65",
+          "mixture_duration": "19.18",
+          "ground_truth_transcript": "0 yeah yeah and now we have 7% of the course already done is quite good so if y if you are okay with having 0"
+        }
+      },
+      {
+        "trial_id": "dev20_15",
+        "row": {
+          "mixture_utterance": "IS1009d_mixture_1676.40_1702.96",
+          "enrolment_speakers_utterance": "IS1009b_FIO089_875.55_882.70",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "3",
+          "speaker": "FIO089",
+          "gender": "F",
+          "speaker_ratio": "1.0",
+          "mixture_ratio": "0.24",
+          "enrolment_speakers_duration": "7.15",
+          "mixture_overlap_duration": "6.41",
+          "mixture_duration": "26.56",
+          "ground_truth_transcript": "well then again if we are going to do the speech recognition thing we are gon there going to be some buttons that are going to have to be added for that for the recording of the the speech so that that is where we are going to have to do maybe we can eliminate one of the mute buttons instead of having 2 mute buttons and then maybe we can do something with the"
+        }
+      },
+      {
+        "trial_id": "dev20_16",
+        "row": {
+          "mixture_utterance": "TS3003b_mixture_1561.87_1588.17",
+          "enrolment_speakers_utterance": "TS3003c_MTD012ME_401.92_422.35",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "3",
+          "speaker": "MTD012ME",
+          "gender": "M",
+          "speaker_ratio": "0.61",
+          "mixture_ratio": "0.31",
+          "enrolment_speakers_duration": "20.43",
+          "mixture_overlap_duration": "8.16",
+          "mixture_duration": "26.3",
+          "ground_truth_transcript": "i think if you if you only l nah think if you are going to include teletext you do i think many people like to use that cause if you should if you want to switch from channel one to like 35 you do not want to push the next channel button 35 times"
+        }
+      },
+      {
+        "trial_id": "dev20_17",
+        "row": {
+          "mixture_utterance": "ES2004c_mixture_1549.26_1575.97",
+          "enrolment_speakers_utterance": "ES2004d_MEO015_1713.26_1725.81",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "4",
+          "speaker": "MEO015",
+          "gender": "M",
+          "speaker_ratio": "0.84",
+          "mixture_ratio": "0.26",
+          "enrolment_speakers_duration": "12.55",
+          "mixture_overlap_duration": "6.86",
+          "mixture_duration": "26.71",
+          "ground_truth_transcript": "okay and 2nd as already discussed with william we are going to have m maybe a g g u i interface in the f in the middle of the flip top and g graphic user interface basically which is what we d do in computer have icons or touch pad or whatever which is like you have on a l icons or something y you have is a good example of g u i graphic user interface"
+        }
+      },
+      {
+        "trial_id": "dev20_18",
+        "row": {
+          "mixture_utterance": "ES2004d_mixture_956.00_975.68",
+          "enrolment_speakers_utterance": "ES2004b_MEE014_212.37_218.53",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "3",
+          "speaker": "MEE014",
+          "gender": "M",
+          "speaker_ratio": "0.57",
+          "mixture_ratio": "0.37",
+          "enrolment_speakers_duration": "6.16",
+          "mixture_overlap_duration": "7.26",
+          "mixture_duration": "19.68",
+          "ground_truth_transcript": "i think it would probably be a a stand it would be a stand it would be quite loud so it would be s p yeah yeah yeah one"
+        }
+      },
+      {
+        "trial_id": "dev20_19",
+        "row": {
+          "mixture_utterance": "EN2002b_mixture_481.87_497.90",
+          "enrolment_speakers_utterance": "EN2002b_FEO072_1351.84_1362.32",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "4",
+          "speaker": "FEO072",
+          "gender": "F",
+          "speaker_ratio": "0.84",
+          "mixture_ratio": "0.5",
+          "enrolment_speakers_duration": "10.48",
+          "mixture_overlap_duration": "8.04",
+          "mixture_duration": "16.03",
+          "ground_truth_transcript": "yeah that is right i i really want to do it i mean it is not it is not going to be difficult if at least have all the information pop up that is already in the meta data file that is going to be no work at all so it is definitely going to be something there"
+        }
+      },
+      {
+        "trial_id": "dev20_20",
+        "row": {
+          "mixture_utterance": "TS3003c_mixture_1983.47_2001.10",
+          "enrolment_speakers_utterance": "TS3003b_MTD011UID_708.93_714.91",
+          "source": "AMI",
+          "language": "en",
+          "total_number_of_speaker": "2",
+          "speaker": "MTD011UID",
+          "gender": "M",
+          "speaker_ratio": "1.0",
+          "mixture_ratio": "0.38",
+          "enrolment_speakers_duration": "5.98",
+          "mixture_overlap_duration": "6.67",
+          "mixture_duration": "17.63",
+          "ground_truth_transcript": "yeah we can make it that is the top so this top this down maybe it is possible to make this side like let us see"
+        }
+      }
+    ]
+  },
+  "files": [
+    {
+      "source_path": "REAL-T-dev/enrolment_speakers/EN2002a_FEO070_1798.18_1809.91.wav",
+      "path": "data/real_t_dev20/enrolment_speakers/EN2002a_FEO070_1798.18_1809.91.wav",
+      "sha256": "17f11dd7fdcbb30e434ea5d7683b2909d927cb55f1b7a2a87eec97bb0a7afa40",
+      "samples": 187680,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/enrolment_speakers/EN2002a_FEO070_2069.57_2074.93.wav",
+      "path": "data/real_t_dev20/enrolment_speakers/EN2002a_FEO070_2069.57_2074.93.wav",
+      "sha256": "2f986a2b6751cc8691174cecc4ebf6459fdea7a9e5e64b7f3c1c442936516946",
+      "samples": 85744,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/enrolment_speakers/EN2002b_FEO072_1351.84_1362.32.wav",
+      "path": "data/real_t_dev20/enrolment_speakers/EN2002b_FEO072_1351.84_1362.32.wav",
+      "sha256": "ecbf67f9e6938f68197a96762a0dc9acc98fb9bf447715ec26bc14c84038ec10",
+      "samples": 167680,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/enrolment_speakers/EN2002c_MEE071_1079.14_1090.65.wav",
+      "path": "data/real_t_dev20/enrolment_speakers/EN2002c_MEE071_1079.14_1090.65.wav",
+      "sha256": "c485d4d99e2cb2c0ba6c06eceadaf23a0074d52f6cf66699de56898d958f3f30",
+      "samples": 184160,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/enrolment_speakers/ES2004a_FEE013_95.66_115.95.wav",
+      "path": "data/real_t_dev20/enrolment_speakers/ES2004a_FEE013_95.66_115.95.wav",
+      "sha256": "ab000a3d3b969b038181830ea3ea917815928cfc1cd87886defd51008c5f94b5",
+      "samples": 324640,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/enrolment_speakers/ES2004b_MEE014_212.37_218.53.wav",
+      "path": "data/real_t_dev20/enrolment_speakers/ES2004b_MEE014_212.37_218.53.wav",
+      "sha256": "834750c5827834d7c43d1768f71e28bf86b3609a6a93610a9b298581e6dc4475",
+      "samples": 98560,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/enrolment_speakers/ES2004c_FEE013_1912.67_1920.76.wav",
+      "path": "data/real_t_dev20/enrolment_speakers/ES2004c_FEE013_1912.67_1920.76.wav",
+      "sha256": "077ff0144e7c83a9c308624711428aacdc89371a0ab74409458a48c7765516a2",
+      "samples": 129440,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/enrolment_speakers/ES2004d_MEO015_1713.26_1725.81.wav",
+      "path": "data/real_t_dev20/enrolment_speakers/ES2004d_MEO015_1713.26_1725.81.wav",
+      "sha256": "2b87f87eb8630739afae0bbe496f2d1df338fe1ee2271c9ba725fb9ec27b0cc4",
+      "samples": 200800,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/enrolment_speakers/IS1009b_FIO089_875.55_882.70.wav",
+      "path": "data/real_t_dev20/enrolment_speakers/IS1009b_FIO089_875.55_882.70.wav",
+      "sha256": "885b4c6d9695302c104b3d5c39561cb9dcfe827b2c651d1c59d5152d7937f59a",
+      "samples": 114400,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/enrolment_speakers/IS1009c_FIE088_1660.26_1666.48.wav",
+      "path": "data/real_t_dev20/enrolment_speakers/IS1009c_FIE088_1660.26_1666.48.wav",
+      "sha256": "e8a50e7603fa99c4583506e39c5ce3242ef8de730eeb04d2344c6e2fdfbf7df2",
+      "samples": 99520,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/enrolment_speakers/IS1009c_FIO087_498.50_507.12.wav",
+      "path": "data/real_t_dev20/enrolment_speakers/IS1009c_FIO087_498.50_507.12.wav",
+      "sha256": "0c6a35aba110e54d69b3e476dbbf02a0598ebf6c7ace6f2b074613ac41592149",
+      "samples": 137920,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/enrolment_speakers/IS1009d_FIO089_1559.17_1566.91.wav",
+      "path": "data/real_t_dev20/enrolment_speakers/IS1009d_FIO089_1559.17_1566.91.wav",
+      "sha256": "2c1532c254f541aa8c0d80f616fdc2d96bd850e2f1de42567fd2b2d2fcb794ae",
+      "samples": 123840,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/enrolment_speakers/TS3003a_MTD009PM_50.08_58.14.wav",
+      "path": "data/real_t_dev20/enrolment_speakers/TS3003a_MTD009PM_50.08_58.14.wav",
+      "sha256": "b9b670e03e4a9f8cefc2db65ed08eb5ae4f975adad3031337c7459c3edd59be6",
+      "samples": 128960,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/enrolment_speakers/TS3003a_MTD009PM_596.78_607.44.wav",
+      "path": "data/real_t_dev20/enrolment_speakers/TS3003a_MTD009PM_596.78_607.44.wav",
+      "sha256": "834bf1a6e19039eb9dba0d8c541a1c9a925eaaddc1a6f383428eb238087bf6ac",
+      "samples": 170560,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/enrolment_speakers/TS3003b_MTD011UID_708.93_714.91.wav",
+      "path": "data/real_t_dev20/enrolment_speakers/TS3003b_MTD011UID_708.93_714.91.wav",
+      "sha256": "fdd0f36c7b8c44f636b7f14eca1b34b33eb59005c38ecbb397b9981bef6c37a2",
+      "samples": 95680,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/enrolment_speakers/TS3003c_MTD012ME_401.92_422.35.wav",
+      "path": "data/real_t_dev20/enrolment_speakers/TS3003c_MTD012ME_401.92_422.35.wav",
+      "sha256": "bb54e6285a5a7cd6f4e32525223685a26e62b9714959137d11685e1fc7f27f75",
+      "samples": 326880,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/enrolment_speakers/TS3003d_MTD0010ID_1227.04_1232.99.wav",
+      "path": "data/real_t_dev20/enrolment_speakers/TS3003d_MTD0010ID_1227.04_1232.99.wav",
+      "sha256": "8ac27f65dae16333cf95dba27126b3b04353d5eb7c0244871b7d89bbf9122740",
+      "samples": 95200,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/mixtures/EN2002a_mixture_2106.03_2125.21.wav",
+      "path": "data/real_t_dev20/mixtures/EN2002a_mixture_2106.03_2125.21.wav",
+      "sha256": "ebcb8bc1dde10d32ff8d6919fee564764a7dd326f3cbc36b3f9dba1c68117dbd",
+      "samples": 306880,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/mixtures/EN2002b_mixture_481.87_497.90.wav",
+      "path": "data/real_t_dev20/mixtures/EN2002b_mixture_481.87_497.90.wav",
+      "sha256": "6ecf2578f0688d06f2c4aa3ef7e930c148aa7bf1a1374b5573aa7e53e9833411",
+      "samples": 256480,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/mixtures/EN2002b_mixture_536.65_560.10.wav",
+      "path": "data/real_t_dev20/mixtures/EN2002b_mixture_536.65_560.10.wav",
+      "sha256": "4877eb109fc7dc15d69af1cfaaf51871054e323584bcfde5924c1685a967a75c",
+      "samples": 375200,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/mixtures/EN2002c_mixture_632.85_654.31.wav",
+      "path": "data/real_t_dev20/mixtures/EN2002c_mixture_632.85_654.31.wav",
+      "sha256": "f0595e906fbf408b64ccf05a2821e4bbf0942defd1fe798647b28542e7294c20",
+      "samples": 343360,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/mixtures/EN2002d_mixture_1521.63_1537.63.wav",
+      "path": "data/real_t_dev20/mixtures/EN2002d_mixture_1521.63_1537.63.wav",
+      "sha256": "a6087e3ee7977079349c5db05f359bf5e021f0f2f375b3acc9a1e15b7c747a96",
+      "samples": 256000,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/mixtures/ES2004a_mixture_815.22_834.54.wav",
+      "path": "data/real_t_dev20/mixtures/ES2004a_mixture_815.22_834.54.wav",
+      "sha256": "2642f51d226e06ec5897d062d202ef30b8eb2be4ed7007c677521b7d6d91248f",
+      "samples": 309120,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/mixtures/ES2004b_mixture_2248.69_2268.48.wav",
+      "path": "data/real_t_dev20/mixtures/ES2004b_mixture_2248.69_2268.48.wav",
+      "sha256": "0b668d6ad5816e43453a192798d5aaa5b2998790c4fe6d7a92de4627c9d33ad2",
+      "samples": 316640,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/mixtures/ES2004c_mixture_1549.26_1575.97.wav",
+      "path": "data/real_t_dev20/mixtures/ES2004c_mixture_1549.26_1575.97.wav",
+      "sha256": "bee8c471fc39b262cf12acef3529e6fa9adac239271db7d4d819304d616c43ac",
+      "samples": 427360,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/mixtures/ES2004c_mixture_807.97_819.17.wav",
+      "path": "data/real_t_dev20/mixtures/ES2004c_mixture_807.97_819.17.wav",
+      "sha256": "6c662154828fb7c975438f533b6b5d21763227541f6ceeb61d34b33d47adb53b",
+      "samples": 179200,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/mixtures/ES2004d_mixture_1443.76_1457.22.wav",
+      "path": "data/real_t_dev20/mixtures/ES2004d_mixture_1443.76_1457.22.wav",
+      "sha256": "10138fca0c94b3e809ba21f2d26c521fdfbe222097b448aff607c2db82161e61",
+      "samples": 215360,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/mixtures/ES2004d_mixture_956.00_975.68.wav",
+      "path": "data/real_t_dev20/mixtures/ES2004d_mixture_956.00_975.68.wav",
+      "sha256": "23c8b78fde5984f59f545211796bbe2c7eaa5e4641fd2e54a3aadfe7b4988218",
+      "samples": 314880,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/mixtures/IS1009a_mixture_663.80_684.01.wav",
+      "path": "data/real_t_dev20/mixtures/IS1009a_mixture_663.80_684.01.wav",
+      "sha256": "f047aab6b39c9042072989196d9c7c9af06404f48bbb8baf7b1d7bae9fd2d14d",
+      "samples": 323360,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/mixtures/IS1009b_mixture_1985.04_2014.63.wav",
+      "path": "data/real_t_dev20/mixtures/IS1009b_mixture_1985.04_2014.63.wav",
+      "sha256": "24cf8eda821df7542d3445125b688f08f29c25c71fff35c1db17621199ef7732",
+      "samples": 473440,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/mixtures/IS1009c_mixture_1687.20_1699.99.wav",
+      "path": "data/real_t_dev20/mixtures/IS1009c_mixture_1687.20_1699.99.wav",
+      "sha256": "9133608eda787cde0c7aa63d613541ca6573ae180e46a869ac46a598fc53f307",
+      "samples": 204640,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/mixtures/IS1009d_mixture_1676.40_1702.96.wav",
+      "path": "data/real_t_dev20/mixtures/IS1009d_mixture_1676.40_1702.96.wav",
+      "sha256": "4b13f1a65d0bb80255e3d6a0aee83d07f0794e4d2178977fcc23258d8cbd7021",
+      "samples": 424960,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/mixtures/TS3003b_mixture_1561.87_1588.17.wav",
+      "path": "data/real_t_dev20/mixtures/TS3003b_mixture_1561.87_1588.17.wav",
+      "sha256": "2959121d59d2ee082877abba7ce09467f913f5101f11008b2a7079b03723180f",
+      "samples": 420800,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/mixtures/TS3003b_mixture_889.39_906.83.wav",
+      "path": "data/real_t_dev20/mixtures/TS3003b_mixture_889.39_906.83.wav",
+      "sha256": "c42642e21e032f2b2a56f17dd4f7884cba975c36fd4f9e95228e93e077310e87",
+      "samples": 279040,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/mixtures/TS3003c_mixture_1983.47_2001.10.wav",
+      "path": "data/real_t_dev20/mixtures/TS3003c_mixture_1983.47_2001.10.wav",
+      "sha256": "812bda57319cd2bb9c4545e322ae18cc24355e83eb6a218930f705f452976daf",
+      "samples": 282080,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/mixtures/TS3003c_mixture_971.11_997.73.wav",
+      "path": "data/real_t_dev20/mixtures/TS3003c_mixture_971.11_997.73.wav",
+      "sha256": "d402ddc0991baaeab704feee512ce1d4e6889d036fd389f5390be8558e3c96e2",
+      "samples": 425920,
+      "sample_rate": 16000
+    },
+    {
+      "source_path": "REAL-T-dev/mixtures/TS3003d_mixture_2016.37_2025.42.wav",
+      "path": "data/real_t_dev20/mixtures/TS3003d_mixture_2016.37_2025.42.wav",
+      "sha256": "2e3f7fa41e4fad4113f0aecb114b167338174feb1a494df5acd250bb159f8cc0",
+      "samples": 144800,
+      "sample_rate": 16000
+    }
+  ]
+}

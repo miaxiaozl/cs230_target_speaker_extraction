@@ -16,6 +16,11 @@ implemented on this branch, with numerical, future-audio and state/boundary
 validation. GPU inference and a 64-update training/save/resume smoke check are
 complete. Shorter-delay frontends, distillation and benchmark training are pending.
 
+November 9: [20 prespecified English DEV/AMI trials](docs/DEV20_EVALUATION.md)
+gave corpus WER **58.19% → 56.29%**, with 12 improved, 2 tied and 6 worse trials.
+The [fixed speaker-encoder training policy](docs/TRAINING_POLICY.md) now freezes
+BatchNorm statistics as well as parameters; CPU integration checks passed.
+
 Update (Mia Lapiere, November 7, 2026): original-window stateful streaming is
 now implemented and reproduces whole-file inference; see the
 [streaming results](results/2026-11-07-streaming/README.md).

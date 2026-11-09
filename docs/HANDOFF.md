@@ -1,4 +1,4 @@
-# Project handoff — updated November 8, 2026
+# Project handoff — updated November 9, 2026
 
 ## Current outcome
 
@@ -11,6 +11,13 @@ training/save/resume smoke check also passed. This verifies implementation and
 basic training infrastructure. It is preliminary
 engineering progress, not a new research result or reproduction of the full
 published benchmark.
+
+A prespecified 20-trial English DEV/AMI evaluation is now complete: corpus WER
+58.19% mixture → 56.29% extracted (490 → 474 errors / 842 reference words).
+Twelve trials improved, two tied and six worsened. This broader pilot shows a
+much more modest gain than the original single successful example; no trials
+were replaced after scoring. [Protocol](DEV20_EVALUATION.md) and
+[full results](../results/2026-11-09-dev20/README.md) are versioned.
 
 The original model code, checkpoint weights and supplied checkpoint
 configuration are unchanged. Our additions are environment specifications,
@@ -29,6 +36,8 @@ records and documentation.
 | Repeatability | Enrollment dither changes repeated predictions; fixed RNG gives identical repeats | Cache one enrollment embedding / control randomness in comparisons |
 | GPU inference | 6.44-second example in 0.2145 seconds warm; first call 24.57 seconds | Whole-file throughput, not streaming latency |
 | Training/save/resume smoke | 32 updates, checkpoint, fresh-process restoration, 32 more updates; all 12 assertions passed | Model/Adam/scheduler/disabled-scaler restoration verified |
+| Twenty-trial English DEV/AMI pilot | Corpus WER 58.19% → 56.29%; 12 improve / 2 tie / 6 worsen | Untouched official checkpoint; limited AMI slice, not the whole benchmark |
+| New fixed-encoder policy | All 221 encoder state entries unchanged while separator updates on CPU | Future training policy; does not change baseline eval-mode inference |
 
 See the [checked-in evidence](../results/2026-11-07/README.md) for exact inputs,
 source versions, hypotheses, error counts, hashes, thresholds and control checks.
@@ -108,14 +117,15 @@ repeated twice per epoch, and four validation mixtures using two other speakers.
 It is not official LibriMix and uses no REAL-T training audio. The complete
 checkpoint may already have seen all these speakers in pretraining.
 Frozen encoder parameters still permit upstream train-mode BatchNorm buffer
-updates; decide that policy before controlled longer runs. Epoch-boundary
+updates in that historical run. New project training now enforces a fixed
+encoder in eval mode; [policy and CPU verification](TRAINING_POLICY.md) are
+documented separately. Epoch-boundary
 state restoration is verified, but exact RNG/data-loader replay is not.
 
 ## Not completed
 
 - Reliable real-time execution on the tested laptop, physical audio-device
   latency measurement, and optional past-only gain control.
-- A fixed multi-example English development evaluation set.
 - An 8 ms frontend or a trained low-delay student.
 - Full Libri2Mix training-data preparation and a benchmark training run.
 - Distillation, asymmetric-window ablations, or a latency–quality curve.
@@ -126,12 +136,14 @@ state restoration is verified, but exact RNG/data-loader replay is not.
    Keep sample availability, processing time, and device buffering separate;
    check deadlines on the intended deployment hardware. The implementation
    and initial state/boundary/future-audio checks are complete.
-2. Select a fixed English DEV subset and score every model on the same trials.
-   Keep final evaluation splits for later evaluation and keep DEV out of training.
+2. Reuse the fixed 20-trial English DEV/AMI pilot for controlled comparisons;
+   broaden coverage as appropriate. Keep DEV out of training and reserve final
+   test splits. Measure the raw/causal-gain streaming path before assuming its
+   ASR score matches the offline-normalized baseline.
 3. Prepare valid short-delay frontend candidates. Check reconstruction and
    future dependence before committing GPU time.
-4. Expand training data/storage beyond the verified smoke fixture. Decide the
-   frozen-encoder BatchNorm policy before a longer controlled training run.
+4. Expand training data/storage beyond the verified smoke fixture. Apply the
+   fixed-encoder policy consistently in longer controlled training runs.
 5. Train the low-delay control first; then compare distillation, asymmetric
    windows, and both with matched data/training budgets.
 
@@ -145,6 +157,10 @@ training run are now verified. The instructors recommend one
 On-Demand `g4dn.xlarge` (T4 16 GB) in `us-west-2`; four G/VT vCPUs are required.
 The current upstream trainer explicitly uses CUDA/NCCL and has not been adapted
 for CPU or Apple MPS training.
+
+The user reported stopping EC2 on November 9. The current policy and DEV20
+checks ran locally; the instance was not restarted. Its saved checkout must
+be synced after restart to use the latest project training policy.
 
 The causal, one-GPU, batch-size-1, two-worker, prefetch-2 configuration is now
 implemented for the two-epoch smoke check, retaining original window/hop/loss.

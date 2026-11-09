@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checks": {
+    "encoder_parameters_and_buffers_unchanged": true,
+    "encoder_has_no_gradients": true,
+    "separator_parameter_updated": true,
+    "train_mode_keeps_encoder_eval": true,
+    "strict_pretrained_state_load": true
+  },
+  "device": "cpu",
+  "torch": "2.7.1",
+  "optimizer_steps": 2,
+  "seed": 20261109,
+  "encoder_state_entries": 221,
+  "representative_separator_parameter": "sep_model.subband_norm.BN.0.0.weight",
+  "scope": "Synthetic-input configuration test, not a training-quality or CUDA-resume result.",
+  "code_sha256": {
+    "training_policy.py": "f8ccc74decbc1066577591b29bb51e3fbe1e0eeb34a087830848f8bb752ac92b",
+    "check_training_policy.py": "92fd21cf5e43cdfc228d237095753e4b2352d6de7a45248afc19f295f91a321f"
+  }
+}

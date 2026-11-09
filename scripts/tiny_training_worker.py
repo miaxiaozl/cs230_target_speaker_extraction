@@ -12,6 +12,7 @@ sys.path.insert(0, str(ROOT / 'vendor/wesep-real-tse'))
 import torch
 import torch.distributed as dist
 import yaml
+from training_policy import install_training_policy
 
 
 def same(a, b):
@@ -42,6 +43,8 @@ def main():
               'gradient_checks': 0, 'max_parameter_gradient_norm': 0,
               'backend': 'single-GPU NCCL/DDP, FP32, cuDNN benchmark off'}
     train = importlib.import_module('wesep.bin.train')
+    install_training_policy(train)
+    report['speaker_encoder_policy'] = 'frozen_parameters_and_eval_statistics'
     executor = importlib.import_module('wesep.utils.executor')
     original_seed = train.set_seed
     original_parse = train.parse_loss
@@ -95,12 +98,17 @@ def main():
             batch = next(iter(dataloader))
             report['collated_mix_shape'] = list(batch['wav_mix'].shape)
             report['collated_target_shape'] = list(batch['wav_target'].shape)
+            current['encoder_before'] = {k:v.detach().cpu().clone()
+                for k,v in module.spk_ft.encoder.state_dict().items()}
         torch.cuda.reset_peak_memory_stats()
         torch.cuda.synchronize()
         began = time.perf_counter()
         result = original_train(self, dataloader, models, epoch_iter, *pos, **kw)
         torch.cuda.synchronize()
         elapsed = time.perf_counter() - began
+        if not same(module.spk_ft.encoder.state_dict(), current['encoder_before']):
+            raise RuntimeError('Frozen encoder parameters or buffers changed')
+        report['encoder_state_unchanged'] = True
         report['epochs'].append(dict(epoch=kw['epoch'], train_loss=result[0],
             updates=epoch_iter, seconds=elapsed, seconds_per_update=elapsed/epoch_iter,
             peak_allocated_mib=torch.cuda.max_memory_allocated()/1024**2,

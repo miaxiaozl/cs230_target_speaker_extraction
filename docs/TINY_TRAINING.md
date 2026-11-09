@@ -1,5 +1,12 @@
 # Tiny CUDA training/save/resume check — November 8, 2026
 
+**Policy update, November 9:** new project runs now freeze encoder BatchNorm
+statistics as well as parameters; see [TRAINING_POLICY.md](TRAINING_POLICY.md).
+The results below used the earlier policy and are preserved as historical
+evidence. The updated policy has passed CPU integration checks; it has not
+been rerun through CUDA training/resume. For exact historical reproduction,
+check out `cd895ef8a7af28ddb9c78178b377533893d6f94d`.
+
 The shared T4 completed 64 optimizer updates across two separate processes.
 All 12 restoration/progress checks passed. This is a warm-started infrastructure
 check with the original frontend, not a baseline training reproduction or a
@@ -109,9 +116,9 @@ BatchNorm buffers in train mode. A checkpoint comparison found 174 changed
 encoder state entries, all BatchNorm running statistics/counters; no other
 encoder state entries changed. Shared-module state dictionaries can expose
 aliases, so this is an entry count, not a count of distinct layers. This does
-not establish the cause of the validation change. Decide whether the frozen
-encoder should stay in eval mode before a longer controlled fine-tuning run;
-do not silently change that policy across experimental conditions.
+not establish the cause of the validation change. The project policy for
+new controlled runs now keeps the encoder in eval mode, consistently across
+conditions; the upstream snapshot and historical run remain unchanged.
 
 The first setup attempt encountered an HTTP 502 (resolved by retries), and the
 first trainer attempt stopped before updates because the generated config

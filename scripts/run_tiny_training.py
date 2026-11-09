@@ -44,6 +44,7 @@ def main():
                   val_samples='data/tiny_training/val/samples.jsonl',
                   val_cues='data/tiny_training/val/cues.yaml')
     config['model_init']['tse_model'] = 'pretrained/spk_emb_causal_100/avg_model.pt'
+    config['speaker_encoder_policy'] = 'frozen_parameters_and_eval_statistics'
     config['scheduler_args']['tse_model'].update(initial_lr=1e-4, final_lr=2.5e-5)
     first_config = run / 'first.yaml'
     first_config.write_text(yaml.safe_dump(config))
@@ -72,6 +73,8 @@ def main():
         restored_optimizer_step=resumed['restored_optimizer_steps']['max']==32,
         checkpoint2_optimizer_step=resumed['checkpoints'][0]['optimizer_steps']['max']==64,
         resumed_epoch=resumed['epochs'][0]['epoch']==2,
+        encoder_frozen_first=first['encoder_state_unchanged'],
+        encoder_frozen_resume=resumed['encoder_state_unchanged'],
         **resumed['resume_checks'])
     train_losses = first['losses']['train'] + resumed['losses']['train']
     report = dict(passed=all(checks.values()), checks=checks,
