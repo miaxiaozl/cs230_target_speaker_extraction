@@ -37,6 +37,12 @@ Full numbers are in [results.json](results.json).
 
 Interpretation:
 
+These timings describe this original run. The November 8 local rerun reproduced
+the audio agreement and availability but ran more slowly: median 17.7 ms for
+8 ms pushes and 38.3 ms for 32 ms pushes. Real-time performance and the profiling /
+thread observations below are not guarantees for another run or machine. See
+the [follow-up validation](../2026-11-08-streaming-validation/README.md).
+
 - Streaming reproduces whole-file inference to float32 rounding, including the
   start and end of the signal, so it can replace whole-file inference in later
   comparisons. The differences come from operation order, not missing context.

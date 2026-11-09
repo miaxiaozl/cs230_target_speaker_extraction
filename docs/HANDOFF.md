@@ -1,17 +1,19 @@
-# Project handoff — November 7, 2026
+# Project handoff — updated November 8, 2026
 
 ## Current outcome
 
 The official pretrained causal baseline runs locally on an M2 MacBook Air
 (16 GB RAM). One English REAL-T DEV/AMI trial has been extracted, scored with
 the official English ASR/WER functions, and used in a future-dependency audit.
-This verifies the implementation and evaluation pipeline. It is preliminary
+Original-window stateful streaming and its validation are now implemented on
+this branch. This verifies the implementation and evaluation pipeline. It is preliminary
 engineering progress, not a new research result or reproduction of the full
 published benchmark.
 
 The original model code, checkpoint weights and supplied checkpoint
 configuration are unchanged. Our additions are environment specifications,
-download/run/scoring/audit scripts, provenance records and documentation.
+download/run/scoring/audit scripts, a stateful streaming wrapper, provenance
+records and documentation.
 
 ## Measured results
 
@@ -54,9 +56,6 @@ The [reproduction guide](REPRODUCE.md) contains complete setup/run commands.
 
 ## Streaming update — November 7, 2026 (added by Mia Lapiere)
 
-This section is an addition; the rest of this handoff is unchanged. It covers
-the first part of "Next work" item 1 below.
-
 Original-window stateful streaming is implemented in `scripts/streaming_tse.py`
 and checked by `scripts/validate_streaming.py`. It reuses the unchanged vendored
 modules and weights, carries the time-direction LSTM state, emits raw output
@@ -66,17 +65,28 @@ modules and weights, carries the time-direction LSTM state, emits raw output
   (SNR ≥ 123 dB, including start and end of signal).
 - Output samples are released 24.0–31.9 ms after arriving: 24 ms window
   lookahead plus up to 8 ms block buffering, confirming the nominal convention.
-- Compute on an M2 Air CPU: median 8.9 ms per 8 ms block (1.11× real time);
-  512-sample (32 ms) pushes run at 0.66× real time. Most time is the across-band
-  `band_comm` LSTM and the 32 mask heads; threads do not help.
-- Still open from item 1: past-only gain control (output is raw). Optional:
-  speed up the per-frame path if real-time 8 ms blocks on a laptop matter.
+- The original run reported median 8.9 ms per 8 ms block (1.11× real time)
+  and 0.66× real time for 32 ms pushes. A November 8 local rerun was slower:
+  17.7 ms per 8 ms block and 1.38× real time for 32 ms pushes. These are
+  observations under each run's conditions, not a real-time guarantee.
+- Validation now fails on wrong lengths, non-finite output, numerical error
+  above 3e-6, non-repeatable enrollment, or a changed already-released prefix.
+  It includes future-audio perturbations, irregular chunks, reset, and flush.
+- Output remains raw; past-only gain is optional if volume adjustment is needed.
+  The class currently uses CPU tensors. It does not provide microphone playback
+  or measure physical audio-device latency.
+- The old `run_local_example.py` still performs offline whole-file peak
+  normalization. Latency experiments must use `StreamingTSE` and must not
+  reintroduce whole-file normalization downstream. The original 32 ms window
+  still requires finite lookahead; the 4/8/16 ms delay candidates are not built.
 
-Details: [streaming results](../results/2026-11-07-streaming/README.md).
+Details: [original streaming results](../results/2026-11-07-streaming/README.md)
+and [local review and hardened validation](../results/2026-11-08-streaming-validation/README.md).
 
 ## Not completed
 
-- Stateful streaming inference and measurement of per-block deadlines.
+- Reliable real-time execution on the tested laptop, physical audio-device
+  latency measurement, and optional past-only gain control.
 - A fixed multi-example English development evaluation set.
 - An 8 ms frontend or a trained low-delay student.
 - Libri2Mix training-data preparation or a verified GPU training run.
@@ -84,10 +94,10 @@ Details: [streaming results](../results/2026-11-07-streaming/README.md).
 
 ## Next work, in order
 
-1. Implement original-window streaming: preserve RNN state and analysis /
-   synthesis buffers, compute enrollment features once, and use raw output or
-   past-only gain. Validate steady-state agreement with whole-file inference,
-   documenting startup/end boundaries and actual output availability.
+1. Use the validated original-window streaming path for latency comparisons.
+   Keep sample availability, processing time, and device buffering separate;
+   check deadlines on the intended deployment hardware. The implementation
+   and initial state/boundary/future-audio checks are complete.
 2. Select a fixed English DEV subset and score every model on the same trials.
    Keep final evaluation splits for later evaluation and keep DEV out of training.
 3. Prepare valid short-delay frontend candidates. Check reconstruction and
@@ -99,7 +109,8 @@ Details: [streaming results](../results/2026-11-07-streaming/README.md).
 ## Compute and deadline
 
 The milestone is Tuesday night, November 10, 2026. AWS credits were redeemed;
-the Oregon EC2 G/VT quota request was last reported as case opened / pending.
+the user reported the Oregon EC2 G/VT quota increase approved on November 8.
+Verify the applied quota has at least four available vCPUs in `us-west-2`.
 No AWS instance was launched through this work. The instructors recommend one
 On-Demand `g4dn.xlarge` (T4 16 GB) in `us-west-2`; four G/VT vCPUs are required.
 The current upstream trainer explicitly uses CUDA/NCCL and has not been adapted
@@ -112,9 +123,16 @@ tiny debug run (two epochs, save every epoch, one checkpoint to average).
 The example training recipe defaults to noncausal and requires a separate
 pretrained speaker encoder when initializing training; do not launch it unchanged.
 
-Do local streaming/evaluation work while waiting. If GPU access is delayed,
-ask course staff about available course compute; a full trained sweep by the
-milestone cannot be assumed. The milestone rubric has not been reviewed here.
+The next course-guide step is EC2 launch: Amazon-published Deep Learning Base
+OSS Nvidia Driver GPU AMI (Ubuntu 24.04), x86_64, one On-Demand `g4dn.xlarge`,
+an RSA `.pem` key, public subnet/public IP, SSH from My IP only, and the AMI's
+default root EBS size or larger (`gp3` where offered). Keep port 8888 closed.
+After SSH as `ubuntu`, check `nvidia-smi` and disk space. The course guide's
+Python 3.12/TensorFlow neural-style example is not our project's environment;
+prepare a separately verified Python/PyTorch CUDA environment, then test GPU
+inference and a tiny training/save/resume job before a full run. The existing
+macOS lockfiles are not AWS GPU lockfiles. Stop EC2 when idle; EBS storage
+continues to incur charges. The milestone rubric has not been reviewed here.
 
 ## Repository layout
 

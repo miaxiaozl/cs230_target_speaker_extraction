@@ -136,23 +136,65 @@ Added by Mia Lapiere, November 7, 2026.
 python scripts/validate_streaming.py --threads 1
 ```
 
-Requires steps 2 and 3. Takes about a minute. It runs the stateful streamer in
+Requires steps 2 and 3. Allow several minutes; duration varies with local load.
+It runs the stateful streamer in
 `scripts/streaming_tse.py` with several push sizes and compares each result
 with whole-file inference that uses the same cached enrollment embedding. Neither
 path applies peak normalization. It also records when each output sample is
 released and the compute time per push. Outputs go to `outputs/streaming/`:
 `results.json`, `streaming_extracted.wav` and `whole_file_raw.wav` (raw float
-audio, so quieter than the normalized `extracted.wav`). The checked-in run is in
-[results/2026-11-07-streaming](../results/2026-11-07-streaming/README.md).
+audio, so quieter than the normalized `extracted.wav`). The original run is in
+[results/2026-11-07-streaming](../results/2026-11-07-streaming/README.md); the
+[November 8 validation](../results/2026-11-08-streaming-validation/README.md)
+records the hardening and a local rerun.
+
+The command saves a `validation` summary and named `checks` to `results.json`
+and exits nonzero if a correctness check fails. Comparisons require identical
+shapes, nonempty finite output, and maximum absolute error at most **3e-6**
+(CPU float32; the synthetic checks reach about 1.6e-6). The cached reference
+and seeded enrollment checks must match exactly. Eight loud suffix perturbations
+must leave already-released audio exactly unchanged; reset, irregular/empty
+pushes and end-of-stream checks are also included. Failure diagnostics are saved
+before the final failure exit. Unexpected execution/setup errors also exit
+nonzero and may occur before a report can be saved.
+
+Processing-budget misses are reported separately and do not fail numerical
+validation. Real-time performance depends on hardware and run conditions; the
+November 8 rerun missed even the 32 ms processing budget. Sample availability
+excludes compute, scheduling backlog and audio-device buffering. The original
+window still has nominal 24 ms algorithmic delay plus 8 ms block buffering.
+
+Run the fast failure-reporting regression tests without loading a checkpoint:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+The streamer currently uses CPU buffers. It rejects streams no longer than
+256 samples because the original reflect padding needs more input. At end of
+stream it matches upstream output length, rounded down to a multiple of 128
+samples (up to 127 trailing input samples have no output). The final 384 output
+samples in the REAL-T example are released only by `flush()`.
 
 To stream other audio from Python:
 
 ```python
 from streaming_tse import StreamingTSE   # with scripts/ on sys.path
-emb = extractor.model.spk_ft.spkemb.compute(enrollment)  # (1, T) at 16 kHz
-streamer = StreamingTSE(extractor.model.eval(), emb)
+import torch
+
+model = extractor.model.cpu().eval()
+with torch.no_grad():
+    torch.manual_seed(0)  # reproducible one-time enrollment dither
+    emb = model.spk_ft.spkemb.compute(enrollment.cpu())  # (1, T) at 16 kHz
+streamer = StreamingTSE(model, emb)
 out = [streamer.push(block) for block in blocks] + [streamer.flush()]
 ```
+
+Use the returned pieces as they become available in an online application.
+The example collects them only for convenience. Emit raw audio or apply a
+past-only gain controller; do not normalize the concatenated stream by its
+whole-recording peak. The older `run_local_example.py` intentionally retains
+whole-file normalization for the original offline reproduction.
 
 ## Preserve results and continue
 
@@ -170,4 +212,5 @@ pipeline would need its own setup and validation.
 
 See [HANDOFF.md](HANDOFF.md) for the current blockers, proposed training
 configuration and prioritized next tasks. No student training, asymmetric
-frontend, distillation or stateful streaming implementation is included yet.
+frontend or distillation is included yet. Original-window stateful streaming
+is implemented and validated as described in section 6.

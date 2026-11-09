@@ -21,6 +21,7 @@ Online-path differences from upstream whole-file inference:
 
 Only the configuration used by the released ``spk_emb_causal_100`` checkpoint is
 supported (causal separator, speaker-embedding cue with multiply fusion).
+Buffers currently use CPU float32 tensors; move the model and embedding to CPU.
 """
 import torch
 

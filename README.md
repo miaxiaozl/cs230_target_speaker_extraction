@@ -11,12 +11,18 @@ analysis/synthesis windows as proposed interventions.
 - [Saved results](results/2026-11-07/README.md): checked-in scores, transcripts and audit evidence.
 
 Current status: one pretrained CPU example and its English WER scoring are
-working; the future-dependency audit is complete. Streaming, shorter-delay
-frontends, distillation and training have not been implemented or run yet.
+working; the future-dependency audit is complete. Original-window streaming is
+implemented on this branch, with numerical, future-audio and state/boundary
+validation. Shorter-delay frontends, distillation and training are not yet run.
 
 Update (Mia Lapiere, November 7, 2026): original-window stateful streaming is
 now implemented and reproduces whole-file inference; see the
 [streaming results](results/2026-11-07-streaming/README.md).
+
+November 8 follow-up: validation now fails on incorrect output and checks that
+future input cannot change already-released samples. See the
+[validation results](results/2026-11-08-streaming-validation/README.md).
+The EC2 GPU quota increase is reported approved; GPU setup is the next step.
 
 ## Baseline copy
 
@@ -292,11 +298,11 @@ reported as exact latency bounds. The nominal reference remains 24 ms
 algorithmic delay plus an 8 ms hop/buffering interval under the
 [challenge convention](https://real-tse.github.io/challenge/).
 
-Next engineering work: reuse a deterministic enrollment embedding, remove
-whole-file peak normalization from the online path (or use a past-only gain
-controller), and implement frame/chunk processing with preserved recurrent
-state and analysis/synthesis buffers. These changes must be validated against
-whole-file output before studying shorter-delay frontends. This audit alone
+The original-window streaming implementation now caches one enrollment
+embedding, emits raw output without whole-file peak normalization, and preserves
+recurrent state and analysis/synthesis buffers. Its validation checks whole-file
+agreement and future-audio independence. The old offline runner intentionally
+retains peak normalization; use the streaming class for latency work. This audit alone
 does not establish frame processing time, deadline compliance, hardware latency
 or a latency–quality curve.
 
@@ -353,9 +359,9 @@ PyTorch environment.
    restrictions in Billing. Credits were redeemed; check balance/expiry as usage
    proceeds. Credits apply to eligible usage automatically.
 2. Select an allowed region and check its Running On-Demand G and VT instances
-   quota; a g4dn.xlarge needs 4 vCPUs in that quota bucket. The request was last
-   reported as case opened / pending AWS review; account status is not queried
-   by this repository.
+   quota; a g4dn.xlarge needs 4 vCPUs in that quota bucket. The user reported
+   approval on November 8; verify the applied quota in Oregon before launch.
+   Account status is not queried by this repository.
 3. Configure a usage/cost alert that can show consumption before credits.
    Budget notifications are delayed and are not a hard spending cap.
 4. Launch an AWS Deep Learning AMI compatible with the chosen GPU. Use separate
@@ -369,6 +375,6 @@ PyTorch environment.
    costs while compute is stopped; do not rely on temporary instance storage
    for the only copy of results.
 
-No AWS resources have been created. Local pretrained CPU inference and English
+No AWS resources have been created through this work. Local pretrained CPU inference and English
 ASR/WER scoring have been verified on one REAL-T DEV example. Training and
 evaluation across a benchmark set have not yet been run.
