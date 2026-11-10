@@ -32,6 +32,12 @@ def main():
     parser.add_argument('--asr-threads',type=int,default=2)
     parser.add_argument('--output-dir',default='outputs/full_dev_official')
     parser.add_argument('--limit-per-corpus',type=int,help='Debug only; report remains incomplete')
+    # Trained project checkpoints (Mia Lapiere, November 2026). Defaults keep the
+    # released-model run, and its settings signature, exactly as before.
+    parser.add_argument('--checkpoint-dir',default='pretrained/spk_emb_causal_100')
+    parser.add_argument('--checkpoint-sha256',help='Required pinned avg_model.pt hash for a trained checkpoint')
+    parser.add_argument('--expected-window',type=int,choices=[256,384,512],default=512)
+    parser.add_argument('--label',default='released32')
     args=parser.parse_args()
     if args.asr_threads<1 or (args.limit_per_corpus is not None and args.limit_per_corpus<1):parser.error('Limits/threads must be positive')
     import numpy as np
@@ -60,10 +66,28 @@ def main():
     for path,expected in protocol['audio_sha256'].items():
         entry=files[path]
         if entry['sha256']!=expected or sha(ROOT/entry['path'])!=expected:raise RuntimeError('Published audio hash mismatch: '+path)
-    checkpoint=ROOT/'pretrained/spk_emb_causal_100'
+    released=ROOT/'pretrained/spk_emb_causal_100'
     provenance=json.loads((ROOT/'configs/spk_emb_causal_100.json').read_text())
     for name,digest in provenance['sha256'].items():
-        if sha(checkpoint/name)!=digest:raise RuntimeError('Checkpoint changed')
+        if sha(released/name)!=digest:raise RuntimeError('Checkpoint changed')
+    checkpoint=ROOT/args.checkpoint_dir
+    is_released=checkpoint.resolve()==released.resolve()
+    if is_released and (args.checkpoint_sha256 or args.expected_window!=512 or args.label!='released32'):
+        parser.error('Released checkpoint uses the default hash, window and label')
+    if not is_released:
+        if not args.checkpoint_sha256:parser.error('--checkpoint-sha256 is required for trained weights')
+        if sha(checkpoint/'avg_model.pt')!=args.checkpoint_sha256:raise RuntimeError('Trained checkpoint differs from its pinned hash')
+        from frontend_policy import load_project_extractor,frontend_settings
+        probe=load_project_extractor(checkpoint)
+        frontend=frontend_settings(probe.model)
+        if frontend['analysis_window']!=args.expected_window or frontend['synthesis_window']!=args.expected_window:
+            raise RuntimeError('Restored active window does not match --expected-window')
+        initial=torch.load(released/'avg_model.pt',map_location='cpu',weights_only=True)['models'][0]
+        for key,value in probe.model.spk_ft.encoder.state_dict().items():
+            if not torch.equal(value.cpu(),initial['spk_ft.encoder.'+key]):raise RuntimeError('Speaker encoder changed: '+key)
+        del probe,initial
+    def load_extractor():
+        return wesep.load_model_local(str(checkpoint)) if is_released else load_project_extractor(checkpoint)
     names={'en':'sherpa-onnx-zipformer-gigaspeech-2023-12-12','zh':'sherpa-onnx-zipformer-multi-zh-hans-2023-9-2'}
     model_hashes={lang:{Path(p).name:sha(p) for p in _discover_files(ROOT/'pretrained/asr'/name).values()} for lang,name in names.items()}
     prior=json.loads((ROOT/'results/2026-11-07/scoring/results.json').read_text())
@@ -75,6 +99,10 @@ def main():
         asr_precision='fp32',asr_decoding='greedy_search',asr_device='cpu',output_normalization=True,vad=False,
         seed='42 on fresh model initialization per corpus; continuous Torch RNG in CSV row order, preserved across resume',
         cudnn_benchmark=False,deterministic_algorithms=True,tf32=False)
+    if not is_released:
+        settings.update(label=args.label,trained_checkpoint_dir=args.checkpoint_dir,
+            trained_checkpoint={name:sha(checkpoint/name) for name in ['config.yaml','avg_model.pt']},
+            frontend=frontend,frontend_policy_sha256=sha(ROOT/'scripts/frontend_policy.py'))
     signature=hashlib.sha256(json.dumps(settings,sort_keys=True).encode()).hexdigest()
     out=ROOT/args.output_dir
     for folder in ['trials','audio','ground_truth','temporary_wav']:(out/folder).mkdir(parents=True,exist_ok=True)
@@ -101,7 +129,7 @@ def main():
     for corpus in protocol['corpus_counts']:
         selected=[t for t in protocol['trials'] if t['row']['source']==corpus]
         if args.limit_per_corpus:selected=selected[:args.limit_per_corpus]
-        model=wesep.load_model_local(str(checkpoint));model.set_device(args.device)
+        model=load_extractor();model.set_device(args.device)
         # The upstream constructor reenables benchmarking; restore the official
         # inference module's intended flags to avoid per-length autotuning.
         torch.backends.cudnn.benchmark=False
@@ -180,7 +208,8 @@ def main():
         published_target=0.705,difference_from_published=overall['macro_ter']-.705,
         matches_published_rounded3=complete and f"{overall['macro_ter']:.3f}"=='0.705',
         trials=trials,seconds=time.perf_counter()-started,source_commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
-        scope='Unchanged model, all official DEV pairs; TER only, no training. Corpus-wise official initialization/order with continuous saved RNG. Original PCM16 output retained losslessly as FLAC. Benchmarking off after constructor. Public release/tool versions may differ from original experiment.')
+        label=args.label,
+        scope=('Unchanged model' if is_released else 'Trained project checkpoint '+args.label+' (window '+str(args.expected_window)+', fixed speaker encoder)')+', all official DEV pairs; TER only, no training. Corpus-wise official initialization/order with continuous saved RNG. Original PCM16 output retained losslessly as FLAC. Benchmarking off after constructor. Public release/tool versions may differ from original experiment.')
     (out/'results.json').write_text(json.dumps(result,indent=2,allow_nan=False)+'\n')
     print(json.dumps({k:result[k] for k in ['complete','completed_trials','overall','per_corpus','per_language','published_target','difference_from_published','matches_published_rounded3','seconds']},indent=2),flush=True)
 
