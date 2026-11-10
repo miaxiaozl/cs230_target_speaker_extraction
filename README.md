@@ -8,13 +8,48 @@ analysis/synthesis windows as proposed interventions.
 
 - [Teammate handoff](docs/HANDOFF.md): completed work, findings, limitations and next tasks.
 - [Reproduction guide](docs/REPRODUCE.md): fresh-machine setup and commands for each experiment.
-- [Saved results](results/2026-11-07/README.md): checked-in scores, transcripts and audit evidence.
+- [Experiment index](results/README.md): main findings, comparisons, report links and next experiments.
 
-Current status: one pretrained CPU example and its English WER scoring are
-working; the future-dependency audit is complete. Original-window streaming is
-implemented on this branch, with numerical, future-audio and state/boundary
-validation. GPU inference and a 64-update training/save/resume smoke check are
-complete. Shorter-delay frontends, distillation and benchmark training are pending.
+Latest result: [all four checkpoints on the same 100 English REAL-T/AMI mixtures](results/2026-11-09-real-t-checkpoints/README.md)
+score **61.58% WER released32, 63.64% adapted32, 57.23% adapted16, and 60.75%
+lower-LR adapted32**. Lower is better. The shorter window has the lowest
+aggregate WER despite lower synthetic SI-SDR, but its gain is concentrated in
+one meeting family; the other three get worse. All 400 output audio hashes,
+edit counts and matched enrollment embeddings pass independent audits. The
+released control reproduces the earlier evaluation exactly.
+[Protocol and reproduction](docs/REAL_T_CHECKPOINT_COMPARISON.md).
+
+Training follow-up: a [10× lower-LR original-window pilot](docs/LOWER_LR_PILOT.md)
+scores **8.70 dB SI-SDR** after the same 512 updates, versus **8.07 dB** with the
+previous schedule and **8.65 dB** for the unchanged checkpoint. All actual data
+and conditioning traces match. The lower rate largely avoids the earlier
+regression; its gain over the unchanged model is small.
+[Comparison, curves and evidence](results/2026-11-09-lower-lr/README.md).
+This follow-up changes no window/latency setting and does not retrain the short-window arm.
+
+Full-DEV update: the unchanged causal checkpoint scores **TER 0.69984** on all
+**1,991 official pairs**, compared with the published **0.705**. This is a close
+approximate reproduction, not an exact match or a model improvement.
+[Protocol](docs/FULL_DEV_REPRODUCTION.md) and
+[complete results, checks and limitations](results/2026-11-09-full-dev/README.md)
+are included here; raw audio and checkpoints are archived locally and on EC2.
+
+Matched-window training update: [512-update AWS pilots](docs/MATCHED_WINDOW_PILOTS.md)
+are complete for 32 ms and 16 ms active windows, retaining FFT512 and all
+pretrained tensor shapes. On 500 validation mixtures, SI-SDR changes
+**8.65→8.07 dB** for the original and **-1.99→4.99 dB** for the short window.
+The short model recovers substantially but remains 3.07 dB below the equally
+trained control. Both pass exact GPU save/resume and trained streaming parity.
+[Results and curves](results/2026-11-09-matched-windows/README.md).
+
+Current status: the unchanged pretrained baseline has been evaluated on
+[100 distinct English DEV/AMI mixtures](docs/DEV100_EVALUATION.md), with corpus
+WER **63.84% → 61.58%** (53 improved / 11 tied / 36 worse). A verified
+[5,000/500/500 Libri2Mix training/dev/test subset](docs/LIBRIMIX_DATA.md) is ready
+on EC2. Bounded matched adaptation pilots are complete; full-pool/converged
+training, broader adapted REAL-T scoring, distillation and a multi-point latency–quality
+curve remain pending. The unchanged-checkpoint benchmark scores above remain
+separate from these newly adapted models.
 
 November 9: [20 prespecified English DEV/AMI trials](docs/DEV20_EVALUATION.md)
 gave corpus WER **58.19% → 56.29%**, with 12 improved, 2 tied and 6 worse trials.

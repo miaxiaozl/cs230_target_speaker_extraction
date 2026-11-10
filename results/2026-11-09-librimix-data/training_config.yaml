@@ -1,0 +1,115 @@
+dataloader_args:
+  batch_size: 1
+  drop_last: true
+  num_workers: 2
+  pin_memory: true
+  prefetch_factor: 2
+dataset_args:
+  resample_rate: 16000
+  sample_num_per_epoch: 0
+  shuffle: true
+  shuffle_args:
+    shuffle_size: 128
+  chunk_len: 48000
+  noise_prob: 0
+  noise_lmdb_file: ./data/musan/lmdb
+  cues:
+    audio:
+      use: true
+      required: true
+  cue_processing:
+    audio:
+      reverb_enroll_prob: 0
+      noise_enroll_prob: 0
+  validation_whole_utterance: true
+enable_amp: false
+exp_dir: runs/baseline_finetune_libri5000
+gpus:
+- 0
+log_batch_interval: 50
+loss: SISDR
+loss_args: {}
+model:
+  tse_model: TSE_BSRNN_SPK
+model_args:
+  tse_model:
+    separator:
+      causal: true
+      feature_dim: 128
+      nspk: 1
+      num_repeat: 6
+      sr: 16000
+      stride: 128
+      win: 512
+    speaker:
+      features:
+        context:
+          atten_dim: 128
+          embed_dim: 512
+          enabled: false
+          fusion": multiply
+          num_heads: 2
+          speaker_model: null
+        listen:
+          enabled: false
+          glue: 512
+        spkemb:
+          enabled: true
+          fusion: multiply
+          speaker_model: null
+        tfmap:
+          enabled: false
+          type: spec
+        usef:
+          approx_qk_dim: 512
+          enabled: false
+          n_head: 4
+          spec_dim: 2
+          t_ksize: 3
+      speaker_model:
+        fbank:
+          dither: 1.0
+          frame_length: 25
+          frame_shift: 10
+          num_mel_bins: 80
+          sample_rate: 16000
+        speaker_encoder:
+          model: ECAPA_TDNN_GLOB_c512
+          pretrained: null
+          spk_args:
+            embed_dim: 192
+            feat_dim: 80
+            pooling_func: ASTP
+          freeze: true
+model_init:
+  tse_model: pretrained/spk_emb_causal_100/avg_model.pt
+  discriminator: null
+  spk_model: null
+num_avg: 1
+num_epochs: 1
+optimizer:
+  tse_model: Adam
+optimizer_args:
+  tse_model:
+    lr: 0.001
+    weight_decay: 0.0001
+clip_grad: 5.0
+save_epoch_interval: 1
+scheduler:
+  tse_model: ExponentialDecrease
+scheduler_args:
+  tse_model:
+    final_lr: 2.5e-05
+    initial_lr: 0.0001
+    warm_from_zero: false
+    warm_up_epoch: 0
+    num_epochs: 1
+seed: 42
+data_type: raw
+speaker_encoder_policy: frozen_parameters_and_eval_statistics
+train_data: data/librimix_subset5000/train/raw.list
+train_samples: data/librimix_subset5000/train/samples.jsonl
+train_cues: data/librimix_subset5000/train/cues.yaml
+val_data: data/librimix_subset5000/dev/raw.list
+val_samples: data/librimix_subset5000/dev/samples.jsonl
+val_cues: data/librimix_subset5000/dev/cues.yaml

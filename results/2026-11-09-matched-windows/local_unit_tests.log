@@ -1,0 +1,19 @@
+test_equal_shapes_do_not_allow_cross_window_resume (test_frontend_policy.FrontendPolicyTests) ... ok
+test_legacy_resume_is_only_allowed_for_original_window (test_frontend_policy.FrontendPolicyTests) ... ok
+test_only_available_partial_hop_is_omitted (test_frontend_policy.FrontendPolicyTests) ... ok
+test_bad_predictions_fail_and_preserve_diagnostics (test_streaming_validation.ValidationFailureTests) ... ok
+test_exact_prefix_checks_reject_small_changes (test_streaming_validation.ValidationFailureTests) ... ok
+test_float32_rounding_is_accepted (test_streaming_validation.ValidationFailureTests) ... ok
+test_nonfinite_reference_is_also_rejected (test_streaming_validation.ValidationFailureTests) ... ok
+test_silent_output_is_valid_and_json_safe (test_streaming_validation.ValidationFailureTests) ... ok
+test_successful_report_returns_normally (test_streaming_validation.ValidationFailureTests) ... ok
+test_checkpoint_keys_remain_compatible_with_original_model (test_training_policy.TrainingPolicyTests) ... ok
+test_training_changes_separator_but_preserves_complete_encoder_state (test_training_policy.TrainingPolicyTests) ... ok
+test_full_validation_does_not_change_training_or_callers_config (test_validation_policy.ValidationPolicyTests) ... ok
+test_old_configs_keep_their_existing_behavior (test_validation_policy.ValidationPolicyTests) ... ok
+test_trainer_wrapper_preserves_dataset_call_arguments (test_validation_policy.ValidationPolicyTests) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.928s
+
+OK

@@ -1,0 +1,8 @@
+{
+  "removed_remote_midpoint": "runs/matched_windows_20261109/original32/models/checkpoint_1.pt",
+  "sha256": "6e0cf5af54b3dc0d92358c4340a02bd4651c9dfb87a459764896d951fddd59cb",
+  "local_archive": "runs/matched_windows_20261109/original32/models/checkpoint_1.pt",
+  "local_archive_sha256_verified": true,
+  "final_checkpoint_retained": "runs/matched_windows_20261109/original32/models/checkpoint_2.pt",
+  "fresh_process_resume_verified": true
+}

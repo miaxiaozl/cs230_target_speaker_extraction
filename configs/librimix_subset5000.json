@@ -1,0 +1,41 @@
+{
+  "dataset": "Libri2Mix-100 clean 16 kHz min subset",
+  "source_repository": "https://github.com/JorisCos/LibriMix",
+  "revision": "b898ca375c03e4039cdb3dbe3dd485aad58ec7d1",
+  "selection_seed": 20261109,
+  "selection_rule": "Within each official split, rank mixture_ID by SHA256(cs230-libri:20261109:mixture_ID), take the first count. No quality-based selection or repetitions. Use official source gains and min-length alignment. Enrollment is custom: three held-out utterances per speaker from the same native split, excluded from every selected mixture source; centered crops of at most five seconds, at least three seconds. Training samples the pool randomly; dev/test use a fixed hash-selected enrollment per mixture/target.",
+  "sample_rate": 16000,
+  "subtype": "PCM_16",
+  "mode": "min",
+  "noise": "none; mix_clean only; WHAM is not required",
+  "enrollment_pool_per_speaker": 3,
+  "enrollment_max_seconds": 5,
+  "enrollment_min_seconds": 3,
+  "splits": {
+    "train": {
+      "metadata_filename": "libri2mix_train-clean-100.csv",
+      "metadata_sha256": "4de1fdee085ed3f0149c42159d7774be427c8a48eeb2e4d6a92fc632022647d5",
+      "count": 5000,
+      "source_split": "train-clean-100"
+    },
+    "dev": {
+      "metadata_filename": "libri2mix_dev-clean.csv",
+      "metadata_sha256": "43ad88e65ee8678be73a79920fba1dcf44fa87271ba95a57205707edc0b85f77",
+      "count": 500,
+      "source_split": "dev-clean"
+    },
+    "test": {
+      "metadata_filename": "libri2mix_test-clean.csv",
+      "metadata_sha256": "e3d4dc64a03fbbb00ba807a821df2994dbc0c3a9c6fe6a176cfa14949bd8624e",
+      "count": 500,
+      "source_split": "test-clean"
+    }
+  },
+  "limitations": [
+    "A reproducible subset, not a full published benchmark reproduction.",
+    "Custom enrollment protocol differs from the BUT SpeakerBeam evaluation map.",
+    "Train sources overlap expected baseline pretraining; dev may have been used in upstream checkpoint selection.",
+    "REAL-T DEV/EVAL audio is excluded from training and augmentation.",
+    "Test is prepared and reserved; no tuning or test scoring in this task."
+  ]
+}

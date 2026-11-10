@@ -1,0 +1,13 @@
+{
+  "primary": "Unweighted mean per-trial TER from the unchanged official evaluator and summary function",
+  "published_target": 0.705,
+  "match_rule": "The primary score must round to 0.705 at three decimals. Report any mismatch; do not substitute another aggregation.",
+  "diagnostics": [
+    "per-corpus mean TER",
+    "English mean WER and Mandarin mean CER",
+    "equal-corpus and equal-language averages",
+    "token-weighted aggregate, clearly distinguished from the primary"
+  ],
+  "metadata": "All 1991 pairs; no exclusions or replacement based on quality",
+  "baseline_choice": "Public pretrained causal BSRNN with reproducible recipe and related teacher variants; practical fixed-family control for latency/windowing/distillation experiments, not established best real-world quality."
+}

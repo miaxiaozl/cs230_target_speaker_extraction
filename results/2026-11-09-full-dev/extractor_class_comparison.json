@@ -1,0 +1,8 @@
+{
+  "extractor_class_ast_sha256": {
+    "b812a4997ccce546a86f81bbe3fe999d4adfca27": "71541359ad22b78e6805a1210b9e0a9083b2445d9714901ebfbb3655dc7b1302",
+    "d9ed77d788e9bc8ca08d15854defe404e4593773": "71541359ad22b78e6805a1210b9e0a9083b2445d9714901ebfbb3655dc7b1302"
+  },
+  "class_identical": true,
+  "scope": "Source-class equivalence, not a claim of identical package/hardware runtime. The three-line file change is in CLI main, outside the Extractor class."
+}

@@ -1,0 +1,10 @@
+cues:
+  audio:
+    type: raw
+    required: true
+    guaranteed: true
+    scope: speaker
+    policy:
+      type: random
+      key: spk_id
+      resource: data/librimix_subset5000/train/enrollment_pool.json

@@ -1,0 +1,439 @@
+[0;93m2026-11-10 02:17:18.412886594 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+/home/ubuntu/cs230_target_speaker_extraction/.venv/lib/python3.10/site-packages/s3prl/upstream/byol_s/byol_a/common.py:20: UserWarning: torchaudio._backend.set_audio_backend has been deprecated. With dispatcher enabled, this function is no-op. You can remove the function call.
+  torchaudio.set_audio_backend("sox_io")
+ESPnet is not installed, cannot use espnet_hubert upstream
+------------------- 0 1
+[ INFO : 2026-11-10 02:17:21,595 ] - exp_dir is: runs/matched_windows_20261109/short16
+[ INFO : 2026-11-10 02:17:21,595 ] - <== Passed Arguments ==>
+[ INFO : 2026-11-10 02:17:21,597 ] - {'checkpoint': 'runs/matched_windows_20261109/short16/models/checkpoint_1.pt',
+[ INFO : 2026-11-10 02:17:21,597 ] -  'clip_grad': 5.0,
+[ INFO : 2026-11-10 02:17:21,597 ] -  'config': 'configs/matched_windows_pilot/short16_resume.yaml',
+[ INFO : 2026-11-10 02:17:21,598 ] -  'data_type': 'raw',
+[ INFO : 2026-11-10 02:17:21,598 ] -  'dataloader_args': {'batch_size': 1,
+[ INFO : 2026-11-10 02:17:21,598 ] -                      'drop_last': True,
+[ INFO : 2026-11-10 02:17:21,598 ] -                      'num_workers': 2,
+[ INFO : 2026-11-10 02:17:21,598 ] -                      'pin_memory': True,
+[ INFO : 2026-11-10 02:17:21,598 ] -                      'prefetch_factor': 2},
+[ INFO : 2026-11-10 02:17:21,598 ] -  'dataset_args': {'chunk_len': 48000,
+[ INFO : 2026-11-10 02:17:21,598 ] -                   'cue_processing': {'audio': {'noise_enroll_prob': 0,
+[ INFO : 2026-11-10 02:17:21,598 ] -                                                'reverb_enroll_prob': 0}},
+[ INFO : 2026-11-10 02:17:21,598 ] -                   'cues': {'audio': {'required': True, 'use': True}},
+[ INFO : 2026-11-10 02:17:21,598 ] -                   'noise_lmdb_file': './data/musan/lmdb',
+[ INFO : 2026-11-10 02:17:21,598 ] -                   'noise_prob': 0,
+[ INFO : 2026-11-10 02:17:21,598 ] -                   'resample_rate': 16000,
+[ INFO : 2026-11-10 02:17:21,598 ] -                   'sample_num_per_epoch': 256,
+[ INFO : 2026-11-10 02:17:21,598 ] -                   'shuffle': True,
+[ INFO : 2026-11-10 02:17:21,598 ] -                   'shuffle_args': {'shuffle_size': 128},
+[ INFO : 2026-11-10 02:17:21,598 ] -                   'validation_whole_utterance': True},
+[ INFO : 2026-11-10 02:17:21,598 ] -  'enable_amp': False,
+[ INFO : 2026-11-10 02:17:21,598 ] -  'exp_dir': 'runs/matched_windows_20261109/short16',
+[ INFO : 2026-11-10 02:17:21,598 ] -  'gpus': [0],
+[ INFO : 2026-11-10 02:17:21,598 ] -  'log_batch_interval': 64,
+[ INFO : 2026-11-10 02:17:21,598 ] -  'loss': 'SISDR',
+[ INFO : 2026-11-10 02:17:21,598 ] -  'loss_args': {},
+[ INFO : 2026-11-10 02:17:21,598 ] -  'model': {'tse_model': 'TSE_BSRNN_SPK'},
+[ INFO : 2026-11-10 02:17:21,598 ] -  'model_args': {'tse_model': {'frontend': {'analysis_window': 256,
+[ INFO : 2026-11-10 02:17:21,598 ] -                                            'fft_size': 512,
+[ INFO : 2026-11-10 02:17:21,598 ] -                                            'hop_length': 128,
+[ INFO : 2026-11-10 02:17:21,598 ] -                                            'synthesis_window': 256},
+[ INFO : 2026-11-10 02:17:21,598 ] -                               'separator': {'causal': True,
+[ INFO : 2026-11-10 02:17:21,598 ] -                                             'feature_dim': 128,
+[ INFO : 2026-11-10 02:17:21,598 ] -                                             'nspk': 1,
+[ INFO : 2026-11-10 02:17:21,598 ] -                                             'num_repeat': 6,
+[ INFO : 2026-11-10 02:17:21,598 ] -                                             'sr': 16000,
+[ INFO : 2026-11-10 02:17:21,598 ] -                                             'stride': 128,
+[ INFO : 2026-11-10 02:17:21,599 ] -                                             'win': 512},
+[ INFO : 2026-11-10 02:17:21,599 ] -                               'speaker': {'features': {'context': {'atten_dim': 128,
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                                    'embed_dim': 512,
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                                    'enabled': False,
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                                    'fusion"': 'multiply',
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                                    'num_heads': 2,
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                                    'speaker_model': None},
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                        'listen': {'enabled': False,
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                                   'glue': 512},
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                        'spkemb': {'enabled': True,
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                                   'fusion': 'multiply',
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                                   'speaker_model': None},
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                        'tfmap': {'enabled': False,
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                                  'type': 'spec'},
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                        'usef': {'approx_qk_dim': 512,
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                                 'enabled': False,
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                                 'n_head': 4,
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                                 'spec_dim': 2,
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                                 't_ksize': 3}},
+[ INFO : 2026-11-10 02:17:21,599 ] -                                           'speaker_model': {'fbank': {'dither': 1.0,
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                                       'frame_length': 25,
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                                       'frame_shift': 10,
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                                       'num_mel_bins': 80,
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                                       'sample_rate': 16000},
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                             'speaker_encoder': {'freeze': True,
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                                                 'model': 'ECAPA_TDNN_GLOB_c512',
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                                                 'pretrained': None,
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                                                 'spk_args': {'embed_dim': 192,
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                                                              'feat_dim': 80,
+[ INFO : 2026-11-10 02:17:21,599 ] -                                                                                              'pooling_func': 'ASTP'}}}}}},
+[ INFO : 2026-11-10 02:17:21,599 ] -  'model_init': {'discriminator': None, 'spk_model': None, 'tse_model': None},
+[ INFO : 2026-11-10 02:17:21,599 ] -  'num_avg': 1,
+[ INFO : 2026-11-10 02:17:21,599 ] -  'num_epochs': 2,
+[ INFO : 2026-11-10 02:17:21,600 ] -  'optimizer': {'tse_model': 'Adam'},
+[ INFO : 2026-11-10 02:17:21,600 ] -  'optimizer_args': {'tse_model': {'lr': 0.0001, 'weight_decay': 0.0001}},
+[ INFO : 2026-11-10 02:17:21,600 ] -  'pilot_protocol': {'batch_size_mixtures': 1,
+[ INFO : 2026-11-10 02:17:21,600 ] -                     'data_protocol_sha256': '439010b239cef790bc466b0b264727e0046e093e80779c19f0b06f92f67e90af',
+[ INFO : 2026-11-10 02:17:21,600 ] -                     'encoder_policy': 'frozen parameters and BatchNorm '
+[ INFO : 2026-11-10 02:17:21,600 ] -                                       'statistics',
+[ INFO : 2026-11-10 02:17:21,600 ] -                     'epochs': 2,
+[ INFO : 2026-11-10 02:17:21,600 ] -                     'final_lr': 5e-05,
+[ INFO : 2026-11-10 02:17:21,600 ] -                     'gradient_clip': 5.0,
+[ INFO : 2026-11-10 02:17:21,600 ] -                     'id': 'matched-windows-20261109-v1',
+[ INFO : 2026-11-10 02:17:21,600 ] -                     'initial_checkpoint_sha256': {'avg_model.pt': '42b73219eefefcbba4b5da0dcb89dce292359c9f93b1a951c7b6d196da2155b3',
+[ INFO : 2026-11-10 02:17:21,600 ] -                                                   'config.yaml': '80820eb78de6639160f7124d09cbacbc8397e321d8075721e89edb7cec50a0fa'},
+[ INFO : 2026-11-10 02:17:21,600 ] -                     'initial_lr': 0.0001,
+[ INFO : 2026-11-10 02:17:21,600 ] -                     'loss': 'mean negative SI-SDR, available output prefix',
+[ INFO : 2026-11-10 02:17:21,600 ] -                     'only_experiment_variable': 'symmetric active '
+[ INFO : 2026-11-10 02:17:21,600 ] -                                                 'analysis/synthesis window:512 '
+[ INFO : 2026-11-10 02:17:21,600 ] -                                                 'vs256; FFT512/hop128 fixed',
+[ INFO : 2026-11-10 02:17:21,600 ] -                     'real_t_training_used': False,
+[ INFO : 2026-11-10 02:17:21,600 ] -                     'retention': 'Final resumable checkpoint retained for each '
+[ INFO : 2026-11-10 02:17:21,600 ] -                                  'arm; intermediate checkpoints copied locally '
+[ INFO : 2026-11-10 02:17:21,600 ] -                                  'and hash-verified before removing only those '
+[ INFO : 2026-11-10 02:17:21,600 ] -                                  'new remote intermediates',
+[ INFO : 2026-11-10 02:17:21,600 ] -                     'target_examples_per_batch': 2,
+[ INFO : 2026-11-10 02:17:21,600 ] -                     'test_split_used': False,
+[ INFO : 2026-11-10 02:17:21,600 ] -                     'total_updates': 512,
+[ INFO : 2026-11-10 02:17:21,600 ] -                     'train_crop_samples': 48000,
+[ INFO : 2026-11-10 02:17:21,600 ] -                     'training_epoch_seed': '4200+epoch',
+[ INFO : 2026-11-10 02:17:21,600 ] -                     'updates_per_epoch': 256,
+[ INFO : 2026-11-10 02:17:21,600 ] -                     'validation_mixtures': 500,
+[ INFO : 2026-11-10 02:17:21,600 ] -                     'validation_seed': 1701},
+[ INFO : 2026-11-10 02:17:21,600 ] -  'save_epoch_interval': 1,
+[ INFO : 2026-11-10 02:17:21,600 ] -  'scheduler': {'tse_model': 'ExponentialDecrease'},
+[ INFO : 2026-11-10 02:17:21,600 ] -  'scheduler_args': {'tse_model': {'final_lr': 5e-05,
+[ INFO : 2026-11-10 02:17:21,601 ] -                                   'initial_lr': 0.0001,
+[ INFO : 2026-11-10 02:17:21,601 ] -                                   'num_epochs': 2,
+[ INFO : 2026-11-10 02:17:21,601 ] -                                   'warm_from_zero': False,
+[ INFO : 2026-11-10 02:17:21,601 ] -                                   'warm_up_epoch': 0}},
+[ INFO : 2026-11-10 02:17:21,601 ] -  'seed': 42,
+[ INFO : 2026-11-10 02:17:21,601 ] -  'speaker_encoder_policy': 'frozen_parameters_and_eval_statistics',
+[ INFO : 2026-11-10 02:17:21,601 ] -  'train_cues': 'data/librimix_subset5000/train/cues.yaml',
+[ INFO : 2026-11-10 02:17:21,601 ] -  'train_data': 'data/librimix_subset5000/train/raw.list',
+[ INFO : 2026-11-10 02:17:21,601 ] -  'train_samples': 'data/librimix_subset5000/train/samples.jsonl',
+[ INFO : 2026-11-10 02:17:21,601 ] -  'val_cues': 'data/librimix_subset5000/dev/cues.yaml',
+[ INFO : 2026-11-10 02:17:21,601 ] -  'val_data': 'data/librimix_subset5000/dev/raw.list',
+[ INFO : 2026-11-10 02:17:21,601 ] -  'val_samples': 'data/librimix_subset5000/dev/samples.jsonl'}
+[ INFO : 2026-11-10 02:17:21,619 ] - <== Dataloaders ==>
+[ INFO : 2026-11-10 02:17:21,619 ] - train dataloaders created
+[ INFO : 2026-11-10 02:17:21,619 ] - epoch iteration number: 256
+[ INFO : 2026-11-10 02:17:21,619 ] - val iteration number: 500
+[ INFO : 2026-11-10 02:17:21,619 ] - <== Model ==>
+[ INFO : 2026-11-10 02:17:21,887 ] - tse_model size: 25.05 M
+[ INFO : 2026-11-10 02:17:21,891 ] - IndependentWindowFrozenEncoderTSE_BSRNN_SPK(
+[ INFO : 2026-11-10 02:17:21,891 ] -   (sep_model): BSRNN(
+[ INFO : 2026-11-10 02:17:21,891 ] -     (stft): STFT()
+[ INFO : 2026-11-10 02:17:21,891 ] -     (band_split): BandSplit()
+[ INFO : 2026-11-10 02:17:21,891 ] -     (subband_norm): SubbandNorm(
+[ INFO : 2026-11-10 02:17:21,891 ] -       (BN): ModuleList(
+[ INFO : 2026-11-10 02:17:21,891 ] -         (0-14): 15 x Sequential(
+[ INFO : 2026-11-10 02:17:21,891 ] -           (0): ChannelWiseLayerNorm((6,), eps=1.1920928955078125e-07, elementwise_affine=True)
+[ INFO : 2026-11-10 02:17:21,891 ] -           (1): Conv1d(6, 128, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,891 ] -         )
+[ INFO : 2026-11-10 02:17:21,891 ] -         (15-24): 10 x Sequential(
+[ INFO : 2026-11-10 02:17:21,891 ] -           (0): ChannelWiseLayerNorm((12,), eps=1.1920928955078125e-07, elementwise_affine=True)
+[ INFO : 2026-11-10 02:17:21,891 ] -           (1): Conv1d(12, 128, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,891 ] -         )
+[ INFO : 2026-11-10 02:17:21,891 ] -         (25-29): 5 x Sequential(
+[ INFO : 2026-11-10 02:17:21,891 ] -           (0): ChannelWiseLayerNorm((32,), eps=1.1920928955078125e-07, elementwise_affine=True)
+[ INFO : 2026-11-10 02:17:21,891 ] -           (1): Conv1d(32, 128, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,891 ] -         )
+[ INFO : 2026-11-10 02:17:21,891 ] -         (30): Sequential(
+[ INFO : 2026-11-10 02:17:21,891 ] -           (0): ChannelWiseLayerNorm((128,), eps=1.1920928955078125e-07, elementwise_affine=True)
+[ INFO : 2026-11-10 02:17:21,891 ] -           (1): Conv1d(128, 128, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,891 ] -         )
+[ INFO : 2026-11-10 02:17:21,891 ] -         (31): Sequential(
+[ INFO : 2026-11-10 02:17:21,891 ] -           (0): ChannelWiseLayerNorm((16,), eps=1.1920928955078125e-07, elementwise_affine=True)
+[ INFO : 2026-11-10 02:17:21,891 ] -           (1): Conv1d(16, 128, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,891 ] -         )
+[ INFO : 2026-11-10 02:17:21,891 ] -       )
+[ INFO : 2026-11-10 02:17:21,892 ] -     )
+[ INFO : 2026-11-10 02:17:21,892 ] -     (separator): BSRNN_Separator(
+[ INFO : 2026-11-10 02:17:21,892 ] -       (separation): ModuleList(
+[ INFO : 2026-11-10 02:17:21,892 ] -         (0-5): 6 x BSNet(
+[ INFO : 2026-11-10 02:17:21,892 ] -           (band_rnn): ResRNN(
+[ INFO : 2026-11-10 02:17:21,892 ] -             (norm): ChannelWiseLayerNorm((128,), eps=1e-05, elementwise_affine=True)
+[ INFO : 2026-11-10 02:17:21,892 ] -             (rnn): LSTM(128, 256, batch_first=True)
+[ INFO : 2026-11-10 02:17:21,892 ] -             (proj): Linear(in_features=256, out_features=128, bias=True)
+[ INFO : 2026-11-10 02:17:21,892 ] -           )
+[ INFO : 2026-11-10 02:17:21,892 ] -           (band_comm): ResRNN(
+[ INFO : 2026-11-10 02:17:21,892 ] -             (norm): GroupNorm(1, 128, eps=1e-05, affine=True)
+[ INFO : 2026-11-10 02:17:21,892 ] -             (rnn): LSTM(128, 256, batch_first=True, bidirectional=True)
+[ INFO : 2026-11-10 02:17:21,892 ] -             (proj): Linear(in_features=512, out_features=128, bias=True)
+[ INFO : 2026-11-10 02:17:21,892 ] -           )
+[ INFO : 2026-11-10 02:17:21,892 ] -         )
+[ INFO : 2026-11-10 02:17:21,892 ] -       )
+[ INFO : 2026-11-10 02:17:21,892 ] -     )
+[ INFO : 2026-11-10 02:17:21,892 ] -     (band_masker): BandMasker(
+[ INFO : 2026-11-10 02:17:21,892 ] -       (mask): ModuleList(
+[ INFO : 2026-11-10 02:17:21,892 ] -         (0-14): 15 x Sequential(
+[ INFO : 2026-11-10 02:17:21,892 ] -           (0): ChannelWiseLayerNorm((128,), eps=1.1920928955078125e-07, elementwise_affine=True)
+[ INFO : 2026-11-10 02:17:21,892 ] -           (1): Conv1d(128, 512, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,892 ] -           (2): Tanh()
+[ INFO : 2026-11-10 02:17:21,892 ] -           (3): Conv1d(512, 512, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,892 ] -           (4): Tanh()
+[ INFO : 2026-11-10 02:17:21,892 ] -           (5): Conv1d(512, 12, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,892 ] -         )
+[ INFO : 2026-11-10 02:17:21,892 ] -         (15-24): 10 x Sequential(
+[ INFO : 2026-11-10 02:17:21,892 ] -           (0): ChannelWiseLayerNorm((128,), eps=1.1920928955078125e-07, elementwise_affine=True)
+[ INFO : 2026-11-10 02:17:21,892 ] -           (1): Conv1d(128, 512, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,892 ] -           (2): Tanh()
+[ INFO : 2026-11-10 02:17:21,892 ] -           (3): Conv1d(512, 512, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,892 ] -           (4): Tanh()
+[ INFO : 2026-11-10 02:17:21,892 ] -           (5): Conv1d(512, 24, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,893 ] -         )
+[ INFO : 2026-11-10 02:17:21,893 ] -         (25-29): 5 x Sequential(
+[ INFO : 2026-11-10 02:17:21,893 ] -           (0): ChannelWiseLayerNorm((128,), eps=1.1920928955078125e-07, elementwise_affine=True)
+[ INFO : 2026-11-10 02:17:21,893 ] -           (1): Conv1d(128, 512, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,893 ] -           (2): Tanh()
+[ INFO : 2026-11-10 02:17:21,893 ] -           (3): Conv1d(512, 512, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,893 ] -           (4): Tanh()
+[ INFO : 2026-11-10 02:17:21,893 ] -           (5): Conv1d(512, 64, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,893 ] -         )
+[ INFO : 2026-11-10 02:17:21,893 ] -         (30): Sequential(
+[ INFO : 2026-11-10 02:17:21,893 ] -           (0): ChannelWiseLayerNorm((128,), eps=1.1920928955078125e-07, elementwise_affine=True)
+[ INFO : 2026-11-10 02:17:21,893 ] -           (1): Conv1d(128, 512, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,893 ] -           (2): Tanh()
+[ INFO : 2026-11-10 02:17:21,893 ] -           (3): Conv1d(512, 512, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,893 ] -           (4): Tanh()
+[ INFO : 2026-11-10 02:17:21,893 ] -           (5): Conv1d(512, 256, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,893 ] -         )
+[ INFO : 2026-11-10 02:17:21,893 ] -         (31): Sequential(
+[ INFO : 2026-11-10 02:17:21,893 ] -           (0): ChannelWiseLayerNorm((128,), eps=1.1920928955078125e-07, elementwise_affine=True)
+[ INFO : 2026-11-10 02:17:21,893 ] -           (1): Conv1d(128, 512, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,893 ] -           (2): Tanh()
+[ INFO : 2026-11-10 02:17:21,893 ] -           (3): Conv1d(512, 512, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,893 ] -           (4): Tanh()
+[ INFO : 2026-11-10 02:17:21,893 ] -           (5): Conv1d(512, 32, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,893 ] -         )
+[ INFO : 2026-11-10 02:17:21,893 ] -       )
+[ INFO : 2026-11-10 02:17:21,893 ] -     )
+[ INFO : 2026-11-10 02:17:21,893 ] -     (istft): iSTFT()
+[ INFO : 2026-11-10 02:17:21,893 ] -   )
+[ INFO : 2026-11-10 02:17:21,893 ] -   (spk_ft): SpeakerFrontend(
+[ INFO : 2026-11-10 02:17:21,893 ] -     (fbank): Fbank_kaldi()
+[ INFO : 2026-11-10 02:17:21,893 ] -     (encoder): SpeakerEncoder(
+[ INFO : 2026-11-10 02:17:21,893 ] -       (spk_model): ECAPA_TDNN(
+[ INFO : 2026-11-10 02:17:21,893 ] -         (layer1): Conv1dReluBn(
+[ INFO : 2026-11-10 02:17:21,894 ] -           (conv): Conv1d(80, 512, kernel_size=(5,), stride=(1,), padding=(2,))
+[ INFO : 2026-11-10 02:17:21,894 ] -           (bn): BatchNorm1d(512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+[ INFO : 2026-11-10 02:17:21,894 ] -         )
+[ INFO : 2026-11-10 02:17:21,894 ] -         (layer2): SE_Res2Block(
+[ INFO : 2026-11-10 02:17:21,894 ] -           (se_res2block): Sequential(
+[ INFO : 2026-11-10 02:17:21,894 ] -             (0): Conv1dReluBn(
+[ INFO : 2026-11-10 02:17:21,894 ] -               (conv): Conv1d(512, 512, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,894 ] -               (bn): BatchNorm1d(512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+[ INFO : 2026-11-10 02:17:21,894 ] -             )
+[ INFO : 2026-11-10 02:17:21,894 ] -             (1): Res2Conv1dReluBn(
+[ INFO : 2026-11-10 02:17:21,894 ] -               (convs): ModuleList(
+[ INFO : 2026-11-10 02:17:21,894 ] -                 (0-6): 7 x Conv1d(64, 64, kernel_size=(3,), stride=(1,), padding=(2,), dilation=(2,))
+[ INFO : 2026-11-10 02:17:21,894 ] -               )
+[ INFO : 2026-11-10 02:17:21,894 ] -               (bns): ModuleList(
+[ INFO : 2026-11-10 02:17:21,894 ] -                 (0-6): 7 x BatchNorm1d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+[ INFO : 2026-11-10 02:17:21,894 ] -               )
+[ INFO : 2026-11-10 02:17:21,894 ] -             )
+[ INFO : 2026-11-10 02:17:21,894 ] -             (2): Conv1dReluBn(
+[ INFO : 2026-11-10 02:17:21,894 ] -               (conv): Conv1d(512, 512, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,894 ] -               (bn): BatchNorm1d(512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+[ INFO : 2026-11-10 02:17:21,894 ] -             )
+[ INFO : 2026-11-10 02:17:21,894 ] -             (3): SE_Connect(
+[ INFO : 2026-11-10 02:17:21,894 ] -               (linear1): Linear(in_features=512, out_features=128, bias=True)
+[ INFO : 2026-11-10 02:17:21,894 ] -               (linear2): Linear(in_features=128, out_features=512, bias=True)
+[ INFO : 2026-11-10 02:17:21,894 ] -             )
+[ INFO : 2026-11-10 02:17:21,894 ] -           )
+[ INFO : 2026-11-10 02:17:21,894 ] -         )
+[ INFO : 2026-11-10 02:17:21,894 ] -         (layer3): SE_Res2Block(
+[ INFO : 2026-11-10 02:17:21,894 ] -           (se_res2block): Sequential(
+[ INFO : 2026-11-10 02:17:21,894 ] -             (0): Conv1dReluBn(
+[ INFO : 2026-11-10 02:17:21,894 ] -               (conv): Conv1d(512, 512, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,894 ] -               (bn): BatchNorm1d(512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+[ INFO : 2026-11-10 02:17:21,894 ] -             )
+[ INFO : 2026-11-10 02:17:21,894 ] -             (1): Res2Conv1dReluBn(
+[ INFO : 2026-11-10 02:17:21,895 ] -               (convs): ModuleList(
+[ INFO : 2026-11-10 02:17:21,895 ] -                 (0-6): 7 x Conv1d(64, 64, kernel_size=(3,), stride=(1,), padding=(3,), dilation=(3,))
+[ INFO : 2026-11-10 02:17:21,895 ] -               )
+[ INFO : 2026-11-10 02:17:21,895 ] -               (bns): ModuleList(
+[ INFO : 2026-11-10 02:17:21,895 ] -                 (0-6): 7 x BatchNorm1d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+[ INFO : 2026-11-10 02:17:21,895 ] -               )
+[ INFO : 2026-11-10 02:17:21,895 ] -             )
+[ INFO : 2026-11-10 02:17:21,895 ] -             (2): Conv1dReluBn(
+[ INFO : 2026-11-10 02:17:21,895 ] -               (conv): Conv1d(512, 512, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,895 ] -               (bn): BatchNorm1d(512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+[ INFO : 2026-11-10 02:17:21,895 ] -             )
+[ INFO : 2026-11-10 02:17:21,895 ] -             (3): SE_Connect(
+[ INFO : 2026-11-10 02:17:21,895 ] -               (linear1): Linear(in_features=512, out_features=128, bias=True)
+[ INFO : 2026-11-10 02:17:21,895 ] -               (linear2): Linear(in_features=128, out_features=512, bias=True)
+[ INFO : 2026-11-10 02:17:21,895 ] -             )
+[ INFO : 2026-11-10 02:17:21,895 ] -           )
+[ INFO : 2026-11-10 02:17:21,895 ] -         )
+[ INFO : 2026-11-10 02:17:21,895 ] -         (layer4): SE_Res2Block(
+[ INFO : 2026-11-10 02:17:21,895 ] -           (se_res2block): Sequential(
+[ INFO : 2026-11-10 02:17:21,895 ] -             (0): Conv1dReluBn(
+[ INFO : 2026-11-10 02:17:21,895 ] -               (conv): Conv1d(512, 512, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,895 ] -               (bn): BatchNorm1d(512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+[ INFO : 2026-11-10 02:17:21,895 ] -             )
+[ INFO : 2026-11-10 02:17:21,895 ] -             (1): Res2Conv1dReluBn(
+[ INFO : 2026-11-10 02:17:21,895 ] -               (convs): ModuleList(
+[ INFO : 2026-11-10 02:17:21,895 ] -                 (0-6): 7 x Conv1d(64, 64, kernel_size=(3,), stride=(1,), padding=(4,), dilation=(4,))
+[ INFO : 2026-11-10 02:17:21,895 ] -               )
+[ INFO : 2026-11-10 02:17:21,895 ] -               (bns): ModuleList(
+[ INFO : 2026-11-10 02:17:21,895 ] -                 (0-6): 7 x BatchNorm1d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+[ INFO : 2026-11-10 02:17:21,895 ] -               )
+[ INFO : 2026-11-10 02:17:21,895 ] -             )
+[ INFO : 2026-11-10 02:17:21,895 ] -             (2): Conv1dReluBn(
+[ INFO : 2026-11-10 02:17:21,895 ] -               (conv): Conv1d(512, 512, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,896 ] -               (bn): BatchNorm1d(512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+[ INFO : 2026-11-10 02:17:21,896 ] -             )
+[ INFO : 2026-11-10 02:17:21,896 ] -             (3): SE_Connect(
+[ INFO : 2026-11-10 02:17:21,896 ] -               (linear1): Linear(in_features=512, out_features=128, bias=True)
+[ INFO : 2026-11-10 02:17:21,896 ] -               (linear2): Linear(in_features=128, out_features=512, bias=True)
+[ INFO : 2026-11-10 02:17:21,896 ] -             )
+[ INFO : 2026-11-10 02:17:21,896 ] -           )
+[ INFO : 2026-11-10 02:17:21,896 ] -         )
+[ INFO : 2026-11-10 02:17:21,896 ] -         (conv): Conv1d(1536, 1536, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,896 ] -         (pool): ASTP(
+[ INFO : 2026-11-10 02:17:21,896 ] -           (linear1): Conv1d(4608, 128, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,896 ] -           (linear2): Conv1d(128, 1536, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,896 ] -         )
+[ INFO : 2026-11-10 02:17:21,896 ] -         (bn): BatchNorm1d(3072, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+[ INFO : 2026-11-10 02:17:21,896 ] -         (linear): Linear(in_features=3072, out_features=192, bias=True)
+[ INFO : 2026-11-10 02:17:21,896 ] -         (bn2): Identity()
+[ INFO : 2026-11-10 02:17:21,896 ] -       )
+[ INFO : 2026-11-10 02:17:21,896 ] -     )
+[ INFO : 2026-11-10 02:17:21,896 ] -     (spkemb): SpeakerEmbFeature(
+[ INFO : 2026-11-10 02:17:21,896 ] -       (fbank): Fbank_kaldi()
+[ INFO : 2026-11-10 02:17:21,896 ] -       (encoder): SpeakerEncoder(
+[ INFO : 2026-11-10 02:17:21,896 ] -         (spk_model): ECAPA_TDNN(
+[ INFO : 2026-11-10 02:17:21,896 ] -           (layer1): Conv1dReluBn(
+[ INFO : 2026-11-10 02:17:21,896 ] -             (conv): Conv1d(80, 512, kernel_size=(5,), stride=(1,), padding=(2,))
+[ INFO : 2026-11-10 02:17:21,896 ] -             (bn): BatchNorm1d(512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+[ INFO : 2026-11-10 02:17:21,896 ] -           )
+[ INFO : 2026-11-10 02:17:21,896 ] -           (layer2): SE_Res2Block(
+[ INFO : 2026-11-10 02:17:21,896 ] -             (se_res2block): Sequential(
+[ INFO : 2026-11-10 02:17:21,896 ] -               (0): Conv1dReluBn(
+[ INFO : 2026-11-10 02:17:21,896 ] -                 (conv): Conv1d(512, 512, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,896 ] -                 (bn): BatchNorm1d(512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+[ INFO : 2026-11-10 02:17:21,896 ] -               )
+[ INFO : 2026-11-10 02:17:21,896 ] -               (1): Res2Conv1dReluBn(
+[ INFO : 2026-11-10 02:17:21,896 ] -                 (convs): ModuleList(
+[ INFO : 2026-11-10 02:17:21,897 ] -                   (0-6): 7 x Conv1d(64, 64, kernel_size=(3,), stride=(1,), padding=(2,), dilation=(2,))
+[ INFO : 2026-11-10 02:17:21,897 ] -                 )
+[ INFO : 2026-11-10 02:17:21,897 ] -                 (bns): ModuleList(
+[ INFO : 2026-11-10 02:17:21,897 ] -                   (0-6): 7 x BatchNorm1d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+[ INFO : 2026-11-10 02:17:21,897 ] -                 )
+[ INFO : 2026-11-10 02:17:21,897 ] -               )
+[ INFO : 2026-11-10 02:17:21,897 ] -               (2): Conv1dReluBn(
+[ INFO : 2026-11-10 02:17:21,897 ] -                 (conv): Conv1d(512, 512, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,897 ] -                 (bn): BatchNorm1d(512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+[ INFO : 2026-11-10 02:17:21,897 ] -               )
+[ INFO : 2026-11-10 02:17:21,897 ] -               (3): SE_Connect(
+[ INFO : 2026-11-10 02:17:21,897 ] -                 (linear1): Linear(in_features=512, out_features=128, bias=True)
+[ INFO : 2026-11-10 02:17:21,897 ] -                 (linear2): Linear(in_features=128, out_features=512, bias=True)
+[ INFO : 2026-11-10 02:17:21,897 ] -               )
+[ INFO : 2026-11-10 02:17:21,897 ] -             )
+[ INFO : 2026-11-10 02:17:21,897 ] -           )
+[ INFO : 2026-11-10 02:17:21,897 ] -           (layer3): SE_Res2Block(
+[ INFO : 2026-11-10 02:17:21,897 ] -             (se_res2block): Sequential(
+[ INFO : 2026-11-10 02:17:21,897 ] -               (0): Conv1dReluBn(
+[ INFO : 2026-11-10 02:17:21,897 ] -                 (conv): Conv1d(512, 512, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,897 ] -                 (bn): BatchNorm1d(512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+[ INFO : 2026-11-10 02:17:21,897 ] -               )
+[ INFO : 2026-11-10 02:17:21,897 ] -               (1): Res2Conv1dReluBn(
+[ INFO : 2026-11-10 02:17:21,897 ] -                 (convs): ModuleList(
+[ INFO : 2026-11-10 02:17:21,897 ] -                   (0-6): 7 x Conv1d(64, 64, kernel_size=(3,), stride=(1,), padding=(3,), dilation=(3,))
+[ INFO : 2026-11-10 02:17:21,897 ] -                 )
+[ INFO : 2026-11-10 02:17:21,897 ] -                 (bns): ModuleList(
+[ INFO : 2026-11-10 02:17:21,897 ] -                   (0-6): 7 x BatchNorm1d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+[ INFO : 2026-11-10 02:17:21,897 ] -                 )
+[ INFO : 2026-11-10 02:17:21,897 ] -               )
+[ INFO : 2026-11-10 02:17:21,897 ] -               (2): Conv1dReluBn(
+[ INFO : 2026-11-10 02:17:21,897 ] -                 (conv): Conv1d(512, 512, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,897 ] -                 (bn): BatchNorm1d(512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+[ INFO : 2026-11-10 02:17:21,897 ] -               )
+[ INFO : 2026-11-10 02:17:21,897 ] -               (3): SE_Connect(
+[ INFO : 2026-11-10 02:17:21,898 ] -                 (linear1): Linear(in_features=512, out_features=128, bias=True)
+[ INFO : 2026-11-10 02:17:21,898 ] -                 (linear2): Linear(in_features=128, out_features=512, bias=True)
+[ INFO : 2026-11-10 02:17:21,898 ] -               )
+[ INFO : 2026-11-10 02:17:21,898 ] -             )
+[ INFO : 2026-11-10 02:17:21,898 ] -           )
+[ INFO : 2026-11-10 02:17:21,898 ] -           (layer4): SE_Res2Block(
+[ INFO : 2026-11-10 02:17:21,898 ] -             (se_res2block): Sequential(
+[ INFO : 2026-11-10 02:17:21,898 ] -               (0): Conv1dReluBn(
+[ INFO : 2026-11-10 02:17:21,898 ] -                 (conv): Conv1d(512, 512, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,898 ] -                 (bn): BatchNorm1d(512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+[ INFO : 2026-11-10 02:17:21,898 ] -               )
+[ INFO : 2026-11-10 02:17:21,898 ] -               (1): Res2Conv1dReluBn(
+[ INFO : 2026-11-10 02:17:21,898 ] -                 (convs): ModuleList(
+[ INFO : 2026-11-10 02:17:21,898 ] -                   (0-6): 7 x Conv1d(64, 64, kernel_size=(3,), stride=(1,), padding=(4,), dilation=(4,))
+[ INFO : 2026-11-10 02:17:21,898 ] -                 )
+[ INFO : 2026-11-10 02:17:21,898 ] -                 (bns): ModuleList(
+[ INFO : 2026-11-10 02:17:21,898 ] -                   (0-6): 7 x BatchNorm1d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+[ INFO : 2026-11-10 02:17:21,898 ] -                 )
+[ INFO : 2026-11-10 02:17:21,898 ] -               )
+[ INFO : 2026-11-10 02:17:21,898 ] -               (2): Conv1dReluBn(
+[ INFO : 2026-11-10 02:17:21,898 ] -                 (conv): Conv1d(512, 512, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,898 ] -                 (bn): BatchNorm1d(512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+[ INFO : 2026-11-10 02:17:21,898 ] -               )
+[ INFO : 2026-11-10 02:17:21,898 ] -               (3): SE_Connect(
+[ INFO : 2026-11-10 02:17:21,898 ] -                 (linear1): Linear(in_features=512, out_features=128, bias=True)
+[ INFO : 2026-11-10 02:17:21,898 ] -                 (linear2): Linear(in_features=128, out_features=512, bias=True)
+[ INFO : 2026-11-10 02:17:21,898 ] -               )
+[ INFO : 2026-11-10 02:17:21,898 ] -             )
+[ INFO : 2026-11-10 02:17:21,898 ] -           )
+[ INFO : 2026-11-10 02:17:21,898 ] -           (conv): Conv1d(1536, 1536, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,898 ] -           (pool): ASTP(
+[ INFO : 2026-11-10 02:17:21,898 ] -             (linear1): Conv1d(4608, 128, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,898 ] -             (linear2): Conv1d(128, 1536, kernel_size=(1,), stride=(1,))
+[ INFO : 2026-11-10 02:17:21,898 ] -           )
+[ INFO : 2026-11-10 02:17:21,899 ] -           (bn): BatchNorm1d(3072, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+[ INFO : 2026-11-10 02:17:21,899 ] -           (linear): Linear(in_features=3072, out_features=192, bias=True)
+[ INFO : 2026-11-10 02:17:21,899 ] -           (bn2): Identity()
+[ INFO : 2026-11-10 02:17:21,899 ] -         )
+[ INFO : 2026-11-10 02:17:21,899 ] -       )
+[ INFO : 2026-11-10 02:17:21,899 ] -       (fusionLayer): SpeakerFuseLayer(
+[ INFO : 2026-11-10 02:17:21,899 ] -         (fc): LinearLayer(
+[ INFO : 2026-11-10 02:17:21,899 ] -           (linear): Linear(in_features=192, out_features=128, bias=True)
+[ INFO : 2026-11-10 02:17:21,899 ] -         )
+[ INFO : 2026-11-10 02:17:21,899 ] -       )
+[ INFO : 2026-11-10 02:17:21,899 ] -     )
+[ INFO : 2026-11-10 02:17:21,899 ] -   )
+[ INFO : 2026-11-10 02:17:21,899 ] - )
+[ INFO : 2026-11-10 02:17:22,007 ] - <== TSE Model Loss ==>
+[ INFO : 2026-11-10 02:17:22,008 ] - loss criterion is: SISDR
+[ INFO : 2026-11-10 02:17:22,009 ] - <== TSE Model Optimizer ==>
+[ INFO : 2026-11-10 02:17:22,009 ] - optimizer is: Adam
+[ INFO : 2026-11-10 02:17:22,009 ] - <== TSE Model Scheduler ==>
+[ INFO : 2026-11-10 02:17:22,009 ] - scheduler is: ExponentialDecrease
+/home/ubuntu/cs230_target_speaker_extraction/vendor/wesep-real-tse/wesep/bin/train.py:228: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=configs["enable_amp"])
+[ INFO : 2026-11-10 02:17:23,634 ] - Load checkpoint: /home/ubuntu/cs230_target_speaker_extraction/runs/matched_windows_20261109/short16/models/checkpoint_1.pt
+[ INFO : 2026-11-10 02:17:23,634 ] - start_epoch: 2
+[ INFO : 2026-11-10 02:17:23,643 ] - <========== Training process ==========>
+[ INFO : 2026-11-10 02:17:23,643 ] - +----------+----------+----------+----------+----------+
+[ INFO : 2026-11-10 02:17:23,643 ] - | Train/Val|     Epoch|      iter|      Loss|        LR|
+[ INFO : 2026-11-10 02:17:23,643 ] - +----------+----------+----------+----------+----------+
+/home/ubuntu/cs230_target_speaker_extraction/vendor/wesep-real-tse/wesep/utils/executor.py:111: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=enable_amp):
+[ INFO : 2026-11-10 02:18:09,048 ] - |     TRAIN|         2|        64|    -6.991| 6.493e-05|
+[ INFO : 2026-11-10 02:18:52,599 ] - |     TRAIN|         2|       128|   -6.9919|5.9541e-05|
+[ INFO : 2026-11-10 02:19:36,334 ] - |     TRAIN|         2|       192|   -7.2407|5.4599e-05|
+[ INFO : 2026-11-10 02:20:20,559 ] - |     TRAIN|         2|       256|   -7.2978|5.0068e-05|
+/home/ubuntu/cs230_target_speaker_extraction/vendor/wesep-real-tse/wesep/utils/executor.py:187: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=enable_amp):
+[ INFO : 2026-11-10 02:20:43,868 ] - |       VAL|         2|        64|   -4.3542|         -|
+[ INFO : 2026-11-10 02:21:09,827 ] - |       VAL|         2|       128|   -4.8847|         -|
+[ INFO : 2026-11-10 02:21:35,340 ] - |       VAL|         2|       192|   -5.1544|         -|
+[ INFO : 2026-11-10 02:22:00,372 ] - |       VAL|         2|       256|   -5.0724|         -|
+[ INFO : 2026-11-10 02:22:26,717 ] - |       VAL|         2|       320|   -5.0847|         -|
+[ INFO : 2026-11-10 02:22:50,105 ] - |       VAL|         2|       384|   -5.1023|         -|
+[ INFO : 2026-11-10 02:23:14,951 ] - |       VAL|         2|       448|    -5.019|         -|
+[ INFO : 2026-11-10 02:23:34,762 ] - Epoch 2 Train info train_loss -7.297809999785386
+[ INFO : 2026-11-10 02:23:34,762 ] - Epoch 2 Val info val_loss -4.993890284150839
+[ DEBUG : 2026-11-10 02:23:34,764 ] - Loaded backend agg version v2.2.
+[ INFO : 2026-11-10 02:23:36,648 ] - +----------+----------+----------+----------+----------+

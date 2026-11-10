@@ -1,0 +1,150 @@
+checkpoint: runs/matched_windows_20261109/short16/models/checkpoint_1.pt
+clip_grad: 5.0
+config: configs/matched_windows_pilot/short16_resume.yaml
+data_type: raw
+dataloader_args:
+  batch_size: 1
+  drop_last: true
+  num_workers: 2
+  pin_memory: true
+  prefetch_factor: 2
+dataset_args:
+  chunk_len: 48000
+  cue_processing:
+    audio:
+      noise_enroll_prob: 0
+      reverb_enroll_prob: 0
+  cues:
+    audio:
+      required: true
+      use: true
+  noise_lmdb_file: ./data/musan/lmdb
+  noise_prob: 0
+  resample_rate: 16000
+  sample_num_per_epoch: 256
+  shuffle: true
+  shuffle_args:
+    shuffle_size: 128
+  validation_whole_utterance: true
+enable_amp: false
+exp_dir: runs/matched_windows_20261109/short16
+gpus:
+- 0
+log_batch_interval: 64
+loss: SISDR
+loss_args: {}
+model:
+  tse_model: TSE_BSRNN_SPK
+model_args:
+  tse_model:
+    frontend:
+      analysis_window: 256
+      fft_size: 512
+      hop_length: 128
+      synthesis_window: 256
+    separator:
+      causal: true
+      feature_dim: 128
+      nspk: 1
+      num_repeat: 6
+      sr: 16000
+      stride: 128
+      win: 512
+    speaker:
+      features:
+        context:
+          atten_dim: 128
+          embed_dim: 512
+          enabled: false
+          fusion": multiply
+          num_heads: 2
+          speaker_model: null
+        listen:
+          enabled: false
+          glue: 512
+        spkemb:
+          enabled: true
+          fusion: multiply
+          speaker_model: null
+        tfmap:
+          enabled: false
+          type: spec
+        usef:
+          approx_qk_dim: 512
+          enabled: false
+          n_head: 4
+          spec_dim: 2
+          t_ksize: 3
+      speaker_model:
+        fbank:
+          dither: 1.0
+          frame_length: 25
+          frame_shift: 10
+          num_mel_bins: 80
+          sample_rate: 16000
+        speaker_encoder:
+          freeze: true
+          model: ECAPA_TDNN_GLOB_c512
+          pretrained: null
+          spk_args:
+            embed_dim: 192
+            feat_dim: 80
+            pooling_func: ASTP
+model_init:
+  discriminator: null
+  spk_model: null
+  tse_model: null
+num_avg: 1
+num_epochs: 2
+optimizer:
+  tse_model: Adam
+optimizer_args:
+  tse_model:
+    lr: 0.0001
+    weight_decay: 0.0001
+pilot_protocol:
+  batch_size_mixtures: 1
+  data_protocol_sha256: 439010b239cef790bc466b0b264727e0046e093e80779c19f0b06f92f67e90af
+  encoder_policy: frozen parameters and BatchNorm statistics
+  epochs: 2
+  final_lr: 5.0e-05
+  gradient_clip: 5.0
+  id: matched-windows-20261109-v1
+  initial_checkpoint_sha256:
+    avg_model.pt: 42b73219eefefcbba4b5da0dcb89dce292359c9f93b1a951c7b6d196da2155b3
+    config.yaml: 80820eb78de6639160f7124d09cbacbc8397e321d8075721e89edb7cec50a0fa
+  initial_lr: 0.0001
+  loss: mean negative SI-SDR, available output prefix
+  only_experiment_variable: symmetric active analysis/synthesis window:512 vs256;
+    FFT512/hop128 fixed
+  real_t_training_used: false
+  retention: Final resumable checkpoint retained for each arm; intermediate checkpoints
+    copied locally and hash-verified before removing only those new remote intermediates
+  target_examples_per_batch: 2
+  test_split_used: false
+  total_updates: 512
+  train_crop_samples: 48000
+  training_epoch_seed: 4200+epoch
+  updates_per_epoch: 256
+  validation_mixtures: 500
+  validation_seed: 1701
+save_epoch_interval: 1
+scheduler:
+  tse_model: ExponentialDecrease
+scheduler_args:
+  scale_ratio: 1.0
+  tse_model:
+    epoch_iter: 256
+    final_lr: 5.0e-05
+    initial_lr: 0.0001
+    num_epochs: 2
+    warm_from_zero: false
+    warm_up_epoch: 0
+seed: 42
+speaker_encoder_policy: frozen_parameters_and_eval_statistics
+train_cues: data/librimix_subset5000/train/cues.yaml
+train_data: data/librimix_subset5000/train/raw.list
+train_samples: data/librimix_subset5000/train/samples.jsonl
+val_cues: data/librimix_subset5000/dev/cues.yaml
+val_data: data/librimix_subset5000/dev/raw.list
+val_samples: data/librimix_subset5000/dev/samples.jsonl

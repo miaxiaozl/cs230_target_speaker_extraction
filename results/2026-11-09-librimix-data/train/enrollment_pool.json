@@ -1,0 +1,3516 @@
+{
+  "103": [
+    {
+      "utt_id": "103-1241-0022",
+      "path": "data/librimix_subset5000/train/enrollment/103-1241-0022.wav"
+    },
+    {
+      "utt_id": "103-1241-0011",
+      "path": "data/librimix_subset5000/train/enrollment/103-1241-0011.wav"
+    },
+    {
+      "utt_id": "103-1241-0004",
+      "path": "data/librimix_subset5000/train/enrollment/103-1241-0004.wav"
+    }
+  ],
+  "1034": [
+    {
+      "utt_id": "1034-121119-0067",
+      "path": "data/librimix_subset5000/train/enrollment/1034-121119-0067.wav"
+    },
+    {
+      "utt_id": "1034-121119-0034",
+      "path": "data/librimix_subset5000/train/enrollment/1034-121119-0034.wav"
+    },
+    {
+      "utt_id": "1034-121119-0013",
+      "path": "data/librimix_subset5000/train/enrollment/1034-121119-0013.wav"
+    }
+  ],
+  "1040": [
+    {
+      "utt_id": "1040-133433-0068",
+      "path": "data/librimix_subset5000/train/enrollment/1040-133433-0068.wav"
+    },
+    {
+      "utt_id": "1040-133433-0036",
+      "path": "data/librimix_subset5000/train/enrollment/1040-133433-0036.wav"
+    },
+    {
+      "utt_id": "1040-133433-0071",
+      "path": "data/librimix_subset5000/train/enrollment/1040-133433-0071.wav"
+    }
+  ],
+  "1069": [
+    {
+      "utt_id": "1069-133699-0038",
+      "path": "data/librimix_subset5000/train/enrollment/1069-133699-0038.wav"
+    },
+    {
+      "utt_id": "1069-133709-0012",
+      "path": "data/librimix_subset5000/train/enrollment/1069-133709-0012.wav"
+    },
+    {
+      "utt_id": "1069-133709-0001",
+      "path": "data/librimix_subset5000/train/enrollment/1069-133709-0001.wav"
+    }
+  ],
+  "1081": [
+    {
+      "utt_id": "1081-125237-0068",
+      "path": "data/librimix_subset5000/train/enrollment/1081-125237-0068.wav"
+    },
+    {
+      "utt_id": "1081-125237-0089",
+      "path": "data/librimix_subset5000/train/enrollment/1081-125237-0089.wav"
+    },
+    {
+      "utt_id": "1081-125237-0102",
+      "path": "data/librimix_subset5000/train/enrollment/1081-125237-0102.wav"
+    }
+  ],
+  "1088": [
+    {
+      "utt_id": "1088-134315-0009",
+      "path": "data/librimix_subset5000/train/enrollment/1088-134315-0009.wav"
+    },
+    {
+      "utt_id": "1088-134318-0004",
+      "path": "data/librimix_subset5000/train/enrollment/1088-134318-0004.wav"
+    },
+    {
+      "utt_id": "1088-134315-0042",
+      "path": "data/librimix_subset5000/train/enrollment/1088-134315-0042.wav"
+    }
+  ],
+  "1098": [
+    {
+      "utt_id": "1098-133695-0060",
+      "path": "data/librimix_subset5000/train/enrollment/1098-133695-0060.wav"
+    },
+    {
+      "utt_id": "1098-133695-0043",
+      "path": "data/librimix_subset5000/train/enrollment/1098-133695-0043.wav"
+    },
+    {
+      "utt_id": "1098-133695-0081",
+      "path": "data/librimix_subset5000/train/enrollment/1098-133695-0081.wav"
+    }
+  ],
+  "1116": [
+    {
+      "utt_id": "1116-137572-0052",
+      "path": "data/librimix_subset5000/train/enrollment/1116-137572-0052.wav"
+    },
+    {
+      "utt_id": "1116-137572-0037",
+      "path": "data/librimix_subset5000/train/enrollment/1116-137572-0037.wav"
+    },
+    {
+      "utt_id": "1116-137572-0011",
+      "path": "data/librimix_subset5000/train/enrollment/1116-137572-0011.wav"
+    }
+  ],
+  "118": [
+    {
+      "utt_id": "118-124588-0016",
+      "path": "data/librimix_subset5000/train/enrollment/118-124588-0016.wav"
+    },
+    {
+      "utt_id": "118-124588-0013",
+      "path": "data/librimix_subset5000/train/enrollment/118-124588-0013.wav"
+    },
+    {
+      "utt_id": "118-121721-0022",
+      "path": "data/librimix_subset5000/train/enrollment/118-121721-0022.wav"
+    }
+  ],
+  "1183": [
+    {
+      "utt_id": "1183-128659-0019",
+      "path": "data/librimix_subset5000/train/enrollment/1183-128659-0019.wav"
+    },
+    {
+      "utt_id": "1183-133256-0000",
+      "path": "data/librimix_subset5000/train/enrollment/1183-133256-0000.wav"
+    },
+    {
+      "utt_id": "1183-124566-0002",
+      "path": "data/librimix_subset5000/train/enrollment/1183-124566-0002.wav"
+    }
+  ],
+  "1235": [
+    {
+      "utt_id": "1235-135887-0025",
+      "path": "data/librimix_subset5000/train/enrollment/1235-135887-0025.wav"
+    },
+    {
+      "utt_id": "1235-135883-0043",
+      "path": "data/librimix_subset5000/train/enrollment/1235-135883-0043.wav"
+    },
+    {
+      "utt_id": "1235-135883-0027",
+      "path": "data/librimix_subset5000/train/enrollment/1235-135883-0027.wav"
+    }
+  ],
+  "1246": [
+    {
+      "utt_id": "1246-124548-0014",
+      "path": "data/librimix_subset5000/train/enrollment/1246-124548-0014.wav"
+    },
+    {
+      "utt_id": "1246-135815-0019",
+      "path": "data/librimix_subset5000/train/enrollment/1246-135815-0019.wav"
+    },
+    {
+      "utt_id": "1246-124548-0017",
+      "path": "data/librimix_subset5000/train/enrollment/1246-124548-0017.wav"
+    }
+  ],
+  "125": [
+    {
+      "utt_id": "125-121124-0028",
+      "path": "data/librimix_subset5000/train/enrollment/125-121124-0028.wav"
+    },
+    {
+      "utt_id": "125-121342-0037",
+      "path": "data/librimix_subset5000/train/enrollment/125-121342-0037.wav"
+    },
+    {
+      "utt_id": "125-121124-0079",
+      "path": "data/librimix_subset5000/train/enrollment/125-121124-0079.wav"
+    }
+  ],
+  "1263": [
+    {
+      "utt_id": "1263-141777-0022",
+      "path": "data/librimix_subset5000/train/enrollment/1263-141777-0022.wav"
+    },
+    {
+      "utt_id": "1263-138246-0017",
+      "path": "data/librimix_subset5000/train/enrollment/1263-138246-0017.wav"
+    },
+    {
+      "utt_id": "1263-138246-0031",
+      "path": "data/librimix_subset5000/train/enrollment/1263-138246-0031.wav"
+    }
+  ],
+  "1334": [
+    {
+      "utt_id": "1334-135589-0097",
+      "path": "data/librimix_subset5000/train/enrollment/1334-135589-0097.wav"
+    },
+    {
+      "utt_id": "1334-135589-0082",
+      "path": "data/librimix_subset5000/train/enrollment/1334-135589-0082.wav"
+    },
+    {
+      "utt_id": "1334-135589-0029",
+      "path": "data/librimix_subset5000/train/enrollment/1334-135589-0029.wav"
+    }
+  ],
+  "1355": [
+    {
+      "utt_id": "1355-39947-0067",
+      "path": "data/librimix_subset5000/train/enrollment/1355-39947-0067.wav"
+    },
+    {
+      "utt_id": "1355-39947-0002",
+      "path": "data/librimix_subset5000/train/enrollment/1355-39947-0002.wav"
+    },
+    {
+      "utt_id": "1355-39947-0060",
+      "path": "data/librimix_subset5000/train/enrollment/1355-39947-0060.wav"
+    }
+  ],
+  "1363": [
+    {
+      "utt_id": "1363-139304-0014",
+      "path": "data/librimix_subset5000/train/enrollment/1363-139304-0014.wav"
+    },
+    {
+      "utt_id": "1363-135842-0017",
+      "path": "data/librimix_subset5000/train/enrollment/1363-135842-0017.wav"
+    },
+    {
+      "utt_id": "1363-139304-0039",
+      "path": "data/librimix_subset5000/train/enrollment/1363-139304-0039.wav"
+    }
+  ],
+  "1447": [
+    {
+      "utt_id": "1447-130552-0017",
+      "path": "data/librimix_subset5000/train/enrollment/1447-130552-0017.wav"
+    },
+    {
+      "utt_id": "1447-17506-0031",
+      "path": "data/librimix_subset5000/train/enrollment/1447-17506-0031.wav"
+    },
+    {
+      "utt_id": "1447-17506-0034",
+      "path": "data/librimix_subset5000/train/enrollment/1447-17506-0034.wav"
+    }
+  ],
+  "1455": [
+    {
+      "utt_id": "1455-138263-0056",
+      "path": "data/librimix_subset5000/train/enrollment/1455-138263-0056.wav"
+    },
+    {
+      "utt_id": "1455-138263-0048",
+      "path": "data/librimix_subset5000/train/enrollment/1455-138263-0048.wav"
+    },
+    {
+      "utt_id": "1455-134435-0042",
+      "path": "data/librimix_subset5000/train/enrollment/1455-134435-0042.wav"
+    }
+  ],
+  "150": [
+    {
+      "utt_id": "150-126107-0002",
+      "path": "data/librimix_subset5000/train/enrollment/150-126107-0002.wav"
+    },
+    {
+      "utt_id": "150-126112-0009",
+      "path": "data/librimix_subset5000/train/enrollment/150-126112-0009.wav"
+    },
+    {
+      "utt_id": "150-126107-0032",
+      "path": "data/librimix_subset5000/train/enrollment/150-126107-0032.wav"
+    }
+  ],
+  "1502": [
+    {
+      "utt_id": "1502-122619-0010",
+      "path": "data/librimix_subset5000/train/enrollment/1502-122619-0010.wav"
+    },
+    {
+      "utt_id": "1502-122615-0037",
+      "path": "data/librimix_subset5000/train/enrollment/1502-122615-0037.wav"
+    },
+    {
+      "utt_id": "1502-122619-0080",
+      "path": "data/librimix_subset5000/train/enrollment/1502-122619-0080.wav"
+    }
+  ],
+  "1553": [
+    {
+      "utt_id": "1553-140048-0017",
+      "path": "data/librimix_subset5000/train/enrollment/1553-140048-0017.wav"
+    },
+    {
+      "utt_id": "1553-140047-0012",
+      "path": "data/librimix_subset5000/train/enrollment/1553-140047-0012.wav"
+    },
+    {
+      "utt_id": "1553-140048-0006",
+      "path": "data/librimix_subset5000/train/enrollment/1553-140048-0006.wav"
+    }
+  ],
+  "1578": [
+    {
+      "utt_id": "1578-6379-0012",
+      "path": "data/librimix_subset5000/train/enrollment/1578-6379-0012.wav"
+    },
+    {
+      "utt_id": "1578-140049-0015",
+      "path": "data/librimix_subset5000/train/enrollment/1578-140049-0015.wav"
+    },
+    {
+      "utt_id": "1578-6379-0033",
+      "path": "data/librimix_subset5000/train/enrollment/1578-6379-0033.wav"
+    }
+  ],
+  "1594": [
+    {
+      "utt_id": "1594-135914-0095",
+      "path": "data/librimix_subset5000/train/enrollment/1594-135914-0095.wav"
+    },
+    {
+      "utt_id": "1594-135914-0049",
+      "path": "data/librimix_subset5000/train/enrollment/1594-135914-0049.wav"
+    },
+    {
+      "utt_id": "1594-135914-0051",
+      "path": "data/librimix_subset5000/train/enrollment/1594-135914-0051.wav"
+    }
+  ],
+  "1624": [
+    {
+      "utt_id": "1624-142933-0017",
+      "path": "data/librimix_subset5000/train/enrollment/1624-142933-0017.wav"
+    },
+    {
+      "utt_id": "1624-142933-0032",
+      "path": "data/librimix_subset5000/train/enrollment/1624-142933-0032.wav"
+    },
+    {
+      "utt_id": "1624-142933-0028",
+      "path": "data/librimix_subset5000/train/enrollment/1624-142933-0028.wav"
+    }
+  ],
+  "163": [
+    {
+      "utt_id": "163-122947-0043",
+      "path": "data/librimix_subset5000/train/enrollment/163-122947-0043.wav"
+    },
+    {
+      "utt_id": "163-122947-0094",
+      "path": "data/librimix_subset5000/train/enrollment/163-122947-0094.wav"
+    },
+    {
+      "utt_id": "163-122947-0073",
+      "path": "data/librimix_subset5000/train/enrollment/163-122947-0073.wav"
+    }
+  ],
+  "1723": [
+    {
+      "utt_id": "1723-141149-0014",
+      "path": "data/librimix_subset5000/train/enrollment/1723-141149-0014.wav"
+    },
+    {
+      "utt_id": "1723-141149-0108",
+      "path": "data/librimix_subset5000/train/enrollment/1723-141149-0108.wav"
+    },
+    {
+      "utt_id": "1723-141149-0023",
+      "path": "data/librimix_subset5000/train/enrollment/1723-141149-0023.wav"
+    }
+  ],
+  "1737": [
+    {
+      "utt_id": "1737-148989-0024",
+      "path": "data/librimix_subset5000/train/enrollment/1737-148989-0024.wav"
+    },
+    {
+      "utt_id": "1737-146161-0002",
+      "path": "data/librimix_subset5000/train/enrollment/1737-146161-0002.wav"
+    },
+    {
+      "utt_id": "1737-148989-0031",
+      "path": "data/librimix_subset5000/train/enrollment/1737-148989-0031.wav"
+    }
+  ],
+  "1743": [
+    {
+      "utt_id": "1743-142912-0018",
+      "path": "data/librimix_subset5000/train/enrollment/1743-142912-0018.wav"
+    },
+    {
+      "utt_id": "1743-142913-0000",
+      "path": "data/librimix_subset5000/train/enrollment/1743-142913-0000.wav"
+    },
+    {
+      "utt_id": "1743-142914-0008",
+      "path": "data/librimix_subset5000/train/enrollment/1743-142914-0008.wav"
+    }
+  ],
+  "1841": [
+    {
+      "utt_id": "1841-159771-0040",
+      "path": "data/librimix_subset5000/train/enrollment/1841-159771-0040.wav"
+    },
+    {
+      "utt_id": "1841-179183-0029",
+      "path": "data/librimix_subset5000/train/enrollment/1841-179183-0029.wav"
+    },
+    {
+      "utt_id": "1841-150351-0031",
+      "path": "data/librimix_subset5000/train/enrollment/1841-150351-0031.wav"
+    }
+  ],
+  "1867": [
+    {
+      "utt_id": "1867-154075-0026",
+      "path": "data/librimix_subset5000/train/enrollment/1867-154075-0026.wav"
+    },
+    {
+      "utt_id": "1867-154071-0011",
+      "path": "data/librimix_subset5000/train/enrollment/1867-154071-0011.wav"
+    },
+    {
+      "utt_id": "1867-154075-0039",
+      "path": "data/librimix_subset5000/train/enrollment/1867-154075-0039.wav"
+    }
+  ],
+  "1898": [
+    {
+      "utt_id": "1898-145715-0030",
+      "path": "data/librimix_subset5000/train/enrollment/1898-145715-0030.wav"
+    },
+    {
+      "utt_id": "1898-145715-0009",
+      "path": "data/librimix_subset5000/train/enrollment/1898-145715-0009.wav"
+    },
+    {
+      "utt_id": "1898-145724-0037",
+      "path": "data/librimix_subset5000/train/enrollment/1898-145724-0037.wav"
+    }
+  ],
+  "19": [
+    {
+      "utt_id": "19-227-0065",
+      "path": "data/librimix_subset5000/train/enrollment/19-227-0065.wav"
+    },
+    {
+      "utt_id": "19-227-0025",
+      "path": "data/librimix_subset5000/train/enrollment/19-227-0025.wav"
+    },
+    {
+      "utt_id": "19-227-0016",
+      "path": "data/librimix_subset5000/train/enrollment/19-227-0016.wav"
+    }
+  ],
+  "1926": [
+    {
+      "utt_id": "1926-147987-0021",
+      "path": "data/librimix_subset5000/train/enrollment/1926-147987-0021.wav"
+    },
+    {
+      "utt_id": "1926-143879-0044",
+      "path": "data/librimix_subset5000/train/enrollment/1926-143879-0044.wav"
+    },
+    {
+      "utt_id": "1926-147987-0018",
+      "path": "data/librimix_subset5000/train/enrollment/1926-147987-0018.wav"
+    }
+  ],
+  "196": [
+    {
+      "utt_id": "196-122152-0013",
+      "path": "data/librimix_subset5000/train/enrollment/196-122152-0013.wav"
+    },
+    {
+      "utt_id": "196-122159-0020",
+      "path": "data/librimix_subset5000/train/enrollment/196-122159-0020.wav"
+    },
+    {
+      "utt_id": "196-122152-0003",
+      "path": "data/librimix_subset5000/train/enrollment/196-122152-0003.wav"
+    }
+  ],
+  "1963": [
+    {
+      "utt_id": "1963-142393-0010",
+      "path": "data/librimix_subset5000/train/enrollment/1963-142393-0010.wav"
+    },
+    {
+      "utt_id": "1963-142776-0021",
+      "path": "data/librimix_subset5000/train/enrollment/1963-142776-0021.wav"
+    },
+    {
+      "utt_id": "1963-142776-0002",
+      "path": "data/librimix_subset5000/train/enrollment/1963-142776-0002.wav"
+    }
+  ],
+  "1970": [
+    {
+      "utt_id": "1970-26100-0024",
+      "path": "data/librimix_subset5000/train/enrollment/1970-26100-0024.wav"
+    },
+    {
+      "utt_id": "1970-26100-0006",
+      "path": "data/librimix_subset5000/train/enrollment/1970-26100-0006.wav"
+    },
+    {
+      "utt_id": "1970-28415-0015",
+      "path": "data/librimix_subset5000/train/enrollment/1970-28415-0015.wav"
+    }
+  ],
+  "198": [
+    {
+      "utt_id": "198-209-0006",
+      "path": "data/librimix_subset5000/train/enrollment/198-209-0006.wav"
+    },
+    {
+      "utt_id": "198-209-0013",
+      "path": "data/librimix_subset5000/train/enrollment/198-209-0013.wav"
+    },
+    {
+      "utt_id": "198-126831-0040",
+      "path": "data/librimix_subset5000/train/enrollment/198-126831-0040.wav"
+    }
+  ],
+  "1992": [
+    {
+      "utt_id": "1992-141719-0037",
+      "path": "data/librimix_subset5000/train/enrollment/1992-141719-0037.wav"
+    },
+    {
+      "utt_id": "1992-141719-0041",
+      "path": "data/librimix_subset5000/train/enrollment/1992-141719-0041.wav"
+    },
+    {
+      "utt_id": "1992-141719-0022",
+      "path": "data/librimix_subset5000/train/enrollment/1992-141719-0022.wav"
+    }
+  ],
+  "200": [
+    {
+      "utt_id": "200-126784-0002",
+      "path": "data/librimix_subset5000/train/enrollment/200-126784-0002.wav"
+    },
+    {
+      "utt_id": "200-126784-0020",
+      "path": "data/librimix_subset5000/train/enrollment/200-126784-0020.wav"
+    },
+    {
+      "utt_id": "200-124139-0014",
+      "path": "data/librimix_subset5000/train/enrollment/200-124139-0014.wav"
+    }
+  ],
+  "2002": [
+    {
+      "utt_id": "2002-139469-0038",
+      "path": "data/librimix_subset5000/train/enrollment/2002-139469-0038.wav"
+    },
+    {
+      "utt_id": "2002-139469-0003",
+      "path": "data/librimix_subset5000/train/enrollment/2002-139469-0003.wav"
+    },
+    {
+      "utt_id": "2002-139469-0057",
+      "path": "data/librimix_subset5000/train/enrollment/2002-139469-0057.wav"
+    }
+  ],
+  "2007": [
+    {
+      "utt_id": "2007-149877-0060",
+      "path": "data/librimix_subset5000/train/enrollment/2007-149877-0060.wav"
+    },
+    {
+      "utt_id": "2007-149877-0056",
+      "path": "data/librimix_subset5000/train/enrollment/2007-149877-0056.wav"
+    },
+    {
+      "utt_id": "2007-149877-0006",
+      "path": "data/librimix_subset5000/train/enrollment/2007-149877-0006.wav"
+    }
+  ],
+  "201": [
+    {
+      "utt_id": "201-122255-0006",
+      "path": "data/librimix_subset5000/train/enrollment/201-122255-0006.wav"
+    },
+    {
+      "utt_id": "201-127786-0040",
+      "path": "data/librimix_subset5000/train/enrollment/201-127786-0040.wav"
+    },
+    {
+      "utt_id": "201-127786-0011",
+      "path": "data/librimix_subset5000/train/enrollment/201-127786-0011.wav"
+    }
+  ],
+  "2092": [
+    {
+      "utt_id": "2092-145706-0042",
+      "path": "data/librimix_subset5000/train/enrollment/2092-145706-0042.wav"
+    },
+    {
+      "utt_id": "2092-145706-0013",
+      "path": "data/librimix_subset5000/train/enrollment/2092-145706-0013.wav"
+    },
+    {
+      "utt_id": "2092-145706-0062",
+      "path": "data/librimix_subset5000/train/enrollment/2092-145706-0062.wav"
+    }
+  ],
+  "211": [
+    {
+      "utt_id": "211-122425-0078",
+      "path": "data/librimix_subset5000/train/enrollment/211-122425-0078.wav"
+    },
+    {
+      "utt_id": "211-122425-0005",
+      "path": "data/librimix_subset5000/train/enrollment/211-122425-0005.wav"
+    },
+    {
+      "utt_id": "211-122425-0075",
+      "path": "data/librimix_subset5000/train/enrollment/211-122425-0075.wav"
+    }
+  ],
+  "2136": [
+    {
+      "utt_id": "2136-5140-0021",
+      "path": "data/librimix_subset5000/train/enrollment/2136-5140-0021.wav"
+    },
+    {
+      "utt_id": "2136-5143-0010",
+      "path": "data/librimix_subset5000/train/enrollment/2136-5143-0010.wav"
+    },
+    {
+      "utt_id": "2136-5143-0002",
+      "path": "data/librimix_subset5000/train/enrollment/2136-5143-0002.wav"
+    }
+  ],
+  "2159": [
+    {
+      "utt_id": "2159-179156-0013",
+      "path": "data/librimix_subset5000/train/enrollment/2159-179156-0013.wav"
+    },
+    {
+      "utt_id": "2159-179156-0034",
+      "path": "data/librimix_subset5000/train/enrollment/2159-179156-0034.wav"
+    },
+    {
+      "utt_id": "2159-179156-0010",
+      "path": "data/librimix_subset5000/train/enrollment/2159-179156-0010.wav"
+    }
+  ],
+  "2182": [
+    {
+      "utt_id": "2182-181173-0016",
+      "path": "data/librimix_subset5000/train/enrollment/2182-181173-0016.wav"
+    },
+    {
+      "utt_id": "2182-150130-0025",
+      "path": "data/librimix_subset5000/train/enrollment/2182-150130-0025.wav"
+    },
+    {
+      "utt_id": "2182-181173-0026",
+      "path": "data/librimix_subset5000/train/enrollment/2182-181173-0026.wav"
+    }
+  ],
+  "2196": [
+    {
+      "utt_id": "2196-170379-0030",
+      "path": "data/librimix_subset5000/train/enrollment/2196-170379-0030.wav"
+    },
+    {
+      "utt_id": "2196-170151-0030",
+      "path": "data/librimix_subset5000/train/enrollment/2196-170151-0030.wav"
+    },
+    {
+      "utt_id": "2196-170151-0007",
+      "path": "data/librimix_subset5000/train/enrollment/2196-170151-0007.wav"
+    }
+  ],
+  "226": [
+    {
+      "utt_id": "226-131533-0004",
+      "path": "data/librimix_subset5000/train/enrollment/226-131533-0004.wav"
+    },
+    {
+      "utt_id": "226-131533-0005",
+      "path": "data/librimix_subset5000/train/enrollment/226-131533-0005.wav"
+    },
+    {
+      "utt_id": "226-131532-0025",
+      "path": "data/librimix_subset5000/train/enrollment/226-131532-0025.wav"
+    }
+  ],
+  "2289": [
+    {
+      "utt_id": "2289-152254-0003",
+      "path": "data/librimix_subset5000/train/enrollment/2289-152254-0003.wav"
+    },
+    {
+      "utt_id": "2289-152254-0023",
+      "path": "data/librimix_subset5000/train/enrollment/2289-152254-0023.wav"
+    },
+    {
+      "utt_id": "2289-152258-0016",
+      "path": "data/librimix_subset5000/train/enrollment/2289-152258-0016.wav"
+    }
+  ],
+  "229": [
+    {
+      "utt_id": "229-130880-0000",
+      "path": "data/librimix_subset5000/train/enrollment/229-130880-0000.wav"
+    },
+    {
+      "utt_id": "229-130880-0018",
+      "path": "data/librimix_subset5000/train/enrollment/229-130880-0018.wav"
+    },
+    {
+      "utt_id": "229-130880-0062",
+      "path": "data/librimix_subset5000/train/enrollment/229-130880-0062.wav"
+    }
+  ],
+  "233": [
+    {
+      "utt_id": "233-134440-0055",
+      "path": "data/librimix_subset5000/train/enrollment/233-134440-0055.wav"
+    },
+    {
+      "utt_id": "233-134440-0022",
+      "path": "data/librimix_subset5000/train/enrollment/233-134440-0022.wav"
+    },
+    {
+      "utt_id": "233-134440-0039",
+      "path": "data/librimix_subset5000/train/enrollment/233-134440-0039.wav"
+    }
+  ],
+  "2384": [
+    {
+      "utt_id": "2384-152900-0082",
+      "path": "data/librimix_subset5000/train/enrollment/2384-152900-0082.wav"
+    },
+    {
+      "utt_id": "2384-152900-0052",
+      "path": "data/librimix_subset5000/train/enrollment/2384-152900-0052.wav"
+    },
+    {
+      "utt_id": "2384-152900-0018",
+      "path": "data/librimix_subset5000/train/enrollment/2384-152900-0018.wav"
+    }
+  ],
+  "2391": [
+    {
+      "utt_id": "2391-145015-0080",
+      "path": "data/librimix_subset5000/train/enrollment/2391-145015-0080.wav"
+    },
+    {
+      "utt_id": "2391-145015-0094",
+      "path": "data/librimix_subset5000/train/enrollment/2391-145015-0094.wav"
+    },
+    {
+      "utt_id": "2391-145015-0043",
+      "path": "data/librimix_subset5000/train/enrollment/2391-145015-0043.wav"
+    }
+  ],
+  "2416": [
+    {
+      "utt_id": "2416-152139-0050",
+      "path": "data/librimix_subset5000/train/enrollment/2416-152139-0050.wav"
+    },
+    {
+      "utt_id": "2416-152139-0017",
+      "path": "data/librimix_subset5000/train/enrollment/2416-152139-0017.wav"
+    },
+    {
+      "utt_id": "2416-152139-0000",
+      "path": "data/librimix_subset5000/train/enrollment/2416-152139-0000.wav"
+    }
+  ],
+  "2436": [
+    {
+      "utt_id": "2436-2476-0012",
+      "path": "data/librimix_subset5000/train/enrollment/2436-2476-0012.wav"
+    },
+    {
+      "utt_id": "2436-2476-0018",
+      "path": "data/librimix_subset5000/train/enrollment/2436-2476-0018.wav"
+    },
+    {
+      "utt_id": "2436-2476-0037",
+      "path": "data/librimix_subset5000/train/enrollment/2436-2476-0037.wav"
+    }
+  ],
+  "248": [
+    {
+      "utt_id": "248-130652-0008",
+      "path": "data/librimix_subset5000/train/enrollment/248-130652-0008.wav"
+    },
+    {
+      "utt_id": "248-130644-0036",
+      "path": "data/librimix_subset5000/train/enrollment/248-130644-0036.wav"
+    },
+    {
+      "utt_id": "248-130697-0020",
+      "path": "data/librimix_subset5000/train/enrollment/248-130697-0020.wav"
+    }
+  ],
+  "250": [
+    {
+      "utt_id": "250-142286-0027",
+      "path": "data/librimix_subset5000/train/enrollment/250-142286-0027.wav"
+    },
+    {
+      "utt_id": "250-142276-0043",
+      "path": "data/librimix_subset5000/train/enrollment/250-142276-0043.wav"
+    },
+    {
+      "utt_id": "250-142276-0016",
+      "path": "data/librimix_subset5000/train/enrollment/250-142276-0016.wav"
+    }
+  ],
+  "2514": [
+    {
+      "utt_id": "2514-149482-0037",
+      "path": "data/librimix_subset5000/train/enrollment/2514-149482-0037.wav"
+    },
+    {
+      "utt_id": "2514-149482-0013",
+      "path": "data/librimix_subset5000/train/enrollment/2514-149482-0013.wav"
+    },
+    {
+      "utt_id": "2514-149482-0003",
+      "path": "data/librimix_subset5000/train/enrollment/2514-149482-0003.wav"
+    }
+  ],
+  "2518": [
+    {
+      "utt_id": "2518-154826-0015",
+      "path": "data/librimix_subset5000/train/enrollment/2518-154826-0015.wav"
+    },
+    {
+      "utt_id": "2518-154826-0016",
+      "path": "data/librimix_subset5000/train/enrollment/2518-154826-0016.wav"
+    },
+    {
+      "utt_id": "2518-154826-0004",
+      "path": "data/librimix_subset5000/train/enrollment/2518-154826-0004.wav"
+    }
+  ],
+  "254": [
+    {
+      "utt_id": "254-127705-0018",
+      "path": "data/librimix_subset5000/train/enrollment/254-127705-0018.wav"
+    },
+    {
+      "utt_id": "254-127705-0001",
+      "path": "data/librimix_subset5000/train/enrollment/254-127705-0001.wav"
+    },
+    {
+      "utt_id": "254-127705-0021",
+      "path": "data/librimix_subset5000/train/enrollment/254-127705-0021.wav"
+    }
+  ],
+  "26": [
+    {
+      "utt_id": "26-495-0089",
+      "path": "data/librimix_subset5000/train/enrollment/26-495-0089.wav"
+    },
+    {
+      "utt_id": "26-495-0078",
+      "path": "data/librimix_subset5000/train/enrollment/26-495-0078.wav"
+    },
+    {
+      "utt_id": "26-495-0036",
+      "path": "data/librimix_subset5000/train/enrollment/26-495-0036.wav"
+    }
+  ],
+  "2691": [
+    {
+      "utt_id": "2691-156755-0000",
+      "path": "data/librimix_subset5000/train/enrollment/2691-156755-0000.wav"
+    },
+    {
+      "utt_id": "2691-156755-0034",
+      "path": "data/librimix_subset5000/train/enrollment/2691-156755-0034.wav"
+    },
+    {
+      "utt_id": "2691-156745-0032",
+      "path": "data/librimix_subset5000/train/enrollment/2691-156745-0032.wav"
+    }
+  ],
+  "27": [
+    {
+      "utt_id": "27-123349-0036",
+      "path": "data/librimix_subset5000/train/enrollment/27-123349-0036.wav"
+    },
+    {
+      "utt_id": "27-124992-0054",
+      "path": "data/librimix_subset5000/train/enrollment/27-124992-0054.wav"
+    },
+    {
+      "utt_id": "27-123349-0049",
+      "path": "data/librimix_subset5000/train/enrollment/27-123349-0049.wav"
+    }
+  ],
+  "2764": [
+    {
+      "utt_id": "2764-36617-0037",
+      "path": "data/librimix_subset5000/train/enrollment/2764-36617-0037.wav"
+    },
+    {
+      "utt_id": "2764-36619-0007",
+      "path": "data/librimix_subset5000/train/enrollment/2764-36619-0007.wav"
+    },
+    {
+      "utt_id": "2764-36616-0026",
+      "path": "data/librimix_subset5000/train/enrollment/2764-36616-0026.wav"
+    }
+  ],
+  "2817": [
+    {
+      "utt_id": "2817-142371-0010",
+      "path": "data/librimix_subset5000/train/enrollment/2817-142371-0010.wav"
+    },
+    {
+      "utt_id": "2817-142371-0055",
+      "path": "data/librimix_subset5000/train/enrollment/2817-142371-0055.wav"
+    },
+    {
+      "utt_id": "2817-142371-0047",
+      "path": "data/librimix_subset5000/train/enrollment/2817-142371-0047.wav"
+    }
+  ],
+  "2836": [
+    {
+      "utt_id": "2836-5354-0030",
+      "path": "data/librimix_subset5000/train/enrollment/2836-5354-0030.wav"
+    },
+    {
+      "utt_id": "2836-5354-0009",
+      "path": "data/librimix_subset5000/train/enrollment/2836-5354-0009.wav"
+    },
+    {
+      "utt_id": "2836-5355-0013",
+      "path": "data/librimix_subset5000/train/enrollment/2836-5355-0013.wav"
+    }
+  ],
+  "2843": [
+    {
+      "utt_id": "2843-152918-0023",
+      "path": "data/librimix_subset5000/train/enrollment/2843-152918-0023.wav"
+    },
+    {
+      "utt_id": "2843-152918-0010",
+      "path": "data/librimix_subset5000/train/enrollment/2843-152918-0010.wav"
+    },
+    {
+      "utt_id": "2843-152918-0015",
+      "path": "data/librimix_subset5000/train/enrollment/2843-152918-0015.wav"
+    }
+  ],
+  "289": [
+    {
+      "utt_id": "289-121652-0026",
+      "path": "data/librimix_subset5000/train/enrollment/289-121652-0026.wav"
+    },
+    {
+      "utt_id": "289-121665-0003",
+      "path": "data/librimix_subset5000/train/enrollment/289-121665-0003.wav"
+    },
+    {
+      "utt_id": "289-121652-0013",
+      "path": "data/librimix_subset5000/train/enrollment/289-121652-0013.wav"
+    }
+  ],
+  "2893": [
+    {
+      "utt_id": "2893-139322-0004",
+      "path": "data/librimix_subset5000/train/enrollment/2893-139322-0004.wav"
+    },
+    {
+      "utt_id": "2893-139310-0014",
+      "path": "data/librimix_subset5000/train/enrollment/2893-139310-0014.wav"
+    },
+    {
+      "utt_id": "2893-139310-0048",
+      "path": "data/librimix_subset5000/train/enrollment/2893-139310-0048.wav"
+    }
+  ],
+  "2910": [
+    {
+      "utt_id": "2910-131096-0016",
+      "path": "data/librimix_subset5000/train/enrollment/2910-131096-0016.wav"
+    },
+    {
+      "utt_id": "2910-131096-0084",
+      "path": "data/librimix_subset5000/train/enrollment/2910-131096-0084.wav"
+    },
+    {
+      "utt_id": "2910-131096-0027",
+      "path": "data/librimix_subset5000/train/enrollment/2910-131096-0027.wav"
+    }
+  ],
+  "2911": [
+    {
+      "utt_id": "2911-7601-0021",
+      "path": "data/librimix_subset5000/train/enrollment/2911-7601-0021.wav"
+    },
+    {
+      "utt_id": "2911-12359-0001",
+      "path": "data/librimix_subset5000/train/enrollment/2911-12359-0001.wav"
+    },
+    {
+      "utt_id": "2911-15045-0026",
+      "path": "data/librimix_subset5000/train/enrollment/2911-15045-0026.wav"
+    }
+  ],
+  "2952": [
+    {
+      "utt_id": "2952-410-0052",
+      "path": "data/librimix_subset5000/train/enrollment/2952-410-0052.wav"
+    },
+    {
+      "utt_id": "2952-408-0002",
+      "path": "data/librimix_subset5000/train/enrollment/2952-408-0002.wav"
+    },
+    {
+      "utt_id": "2952-410-0003",
+      "path": "data/librimix_subset5000/train/enrollment/2952-410-0003.wav"
+    }
+  ],
+  "298": [
+    {
+      "utt_id": "298-126790-0007",
+      "path": "data/librimix_subset5000/train/enrollment/298-126790-0007.wav"
+    },
+    {
+      "utt_id": "298-126790-0030",
+      "path": "data/librimix_subset5000/train/enrollment/298-126790-0030.wav"
+    },
+    {
+      "utt_id": "298-126791-0010",
+      "path": "data/librimix_subset5000/train/enrollment/298-126791-0010.wav"
+    }
+  ],
+  "2989": [
+    {
+      "utt_id": "2989-138035-0041",
+      "path": "data/librimix_subset5000/train/enrollment/2989-138035-0041.wav"
+    },
+    {
+      "utt_id": "2989-138028-0023",
+      "path": "data/librimix_subset5000/train/enrollment/2989-138028-0023.wav"
+    },
+    {
+      "utt_id": "2989-138035-0037",
+      "path": "data/librimix_subset5000/train/enrollment/2989-138035-0037.wav"
+    }
+  ],
+  "302": [
+    {
+      "utt_id": "302-123504-0028",
+      "path": "data/librimix_subset5000/train/enrollment/302-123504-0028.wav"
+    },
+    {
+      "utt_id": "302-123504-0015",
+      "path": "data/librimix_subset5000/train/enrollment/302-123504-0015.wav"
+    },
+    {
+      "utt_id": "302-123504-0016",
+      "path": "data/librimix_subset5000/train/enrollment/302-123504-0016.wav"
+    }
+  ],
+  "307": [
+    {
+      "utt_id": "307-127535-0041",
+      "path": "data/librimix_subset5000/train/enrollment/307-127535-0041.wav"
+    },
+    {
+      "utt_id": "307-127535-0032",
+      "path": "data/librimix_subset5000/train/enrollment/307-127535-0032.wav"
+    },
+    {
+      "utt_id": "307-127535-0018",
+      "path": "data/librimix_subset5000/train/enrollment/307-127535-0018.wav"
+    }
+  ],
+  "311": [
+    {
+      "utt_id": "311-124404-0049",
+      "path": "data/librimix_subset5000/train/enrollment/311-124404-0049.wav"
+    },
+    {
+      "utt_id": "311-124404-0073",
+      "path": "data/librimix_subset5000/train/enrollment/311-124404-0073.wav"
+    },
+    {
+      "utt_id": "311-124404-0055",
+      "path": "data/librimix_subset5000/train/enrollment/311-124404-0055.wav"
+    }
+  ],
+  "3112": [
+    {
+      "utt_id": "3112-9555-0049",
+      "path": "data/librimix_subset5000/train/enrollment/3112-9555-0049.wav"
+    },
+    {
+      "utt_id": "3112-9554-0022",
+      "path": "data/librimix_subset5000/train/enrollment/3112-9554-0022.wav"
+    },
+    {
+      "utt_id": "3112-9554-0019",
+      "path": "data/librimix_subset5000/train/enrollment/3112-9554-0019.wav"
+    }
+  ],
+  "3168": [
+    {
+      "utt_id": "3168-173565-0059",
+      "path": "data/librimix_subset5000/train/enrollment/3168-173565-0059.wav"
+    },
+    {
+      "utt_id": "3168-173564-0025",
+      "path": "data/librimix_subset5000/train/enrollment/3168-173564-0025.wav"
+    },
+    {
+      "utt_id": "3168-173564-0021",
+      "path": "data/librimix_subset5000/train/enrollment/3168-173564-0021.wav"
+    }
+  ],
+  "32": [
+    {
+      "utt_id": "32-21634-0007",
+      "path": "data/librimix_subset5000/train/enrollment/32-21634-0007.wav"
+    },
+    {
+      "utt_id": "32-21625-0010",
+      "path": "data/librimix_subset5000/train/enrollment/32-21625-0010.wav"
+    },
+    {
+      "utt_id": "32-21634-0008",
+      "path": "data/librimix_subset5000/train/enrollment/32-21634-0008.wav"
+    }
+  ],
+  "3214": [
+    {
+      "utt_id": "3214-167607-0031",
+      "path": "data/librimix_subset5000/train/enrollment/3214-167607-0031.wav"
+    },
+    {
+      "utt_id": "3214-167606-0024",
+      "path": "data/librimix_subset5000/train/enrollment/3214-167606-0024.wav"
+    },
+    {
+      "utt_id": "3214-167602-0025",
+      "path": "data/librimix_subset5000/train/enrollment/3214-167602-0025.wav"
+    }
+  ],
+  "322": [
+    {
+      "utt_id": "322-124147-0030",
+      "path": "data/librimix_subset5000/train/enrollment/322-124147-0030.wav"
+    },
+    {
+      "utt_id": "322-124146-0037",
+      "path": "data/librimix_subset5000/train/enrollment/322-124146-0037.wav"
+    },
+    {
+      "utt_id": "322-124146-0027",
+      "path": "data/librimix_subset5000/train/enrollment/322-124146-0027.wav"
+    }
+  ],
+  "3235": [
+    {
+      "utt_id": "3235-28452-0009",
+      "path": "data/librimix_subset5000/train/enrollment/3235-28452-0009.wav"
+    },
+    {
+      "utt_id": "3235-28452-0013",
+      "path": "data/librimix_subset5000/train/enrollment/3235-28452-0013.wav"
+    },
+    {
+      "utt_id": "3235-11599-0010",
+      "path": "data/librimix_subset5000/train/enrollment/3235-11599-0010.wav"
+    }
+  ],
+  "3240": [
+    {
+      "utt_id": "3240-131231-0048",
+      "path": "data/librimix_subset5000/train/enrollment/3240-131231-0048.wav"
+    },
+    {
+      "utt_id": "3240-131231-0026",
+      "path": "data/librimix_subset5000/train/enrollment/3240-131231-0026.wav"
+    },
+    {
+      "utt_id": "3240-131231-0003",
+      "path": "data/librimix_subset5000/train/enrollment/3240-131231-0003.wav"
+    }
+  ],
+  "3242": [
+    {
+      "utt_id": "3242-67153-0008",
+      "path": "data/librimix_subset5000/train/enrollment/3242-67153-0008.wav"
+    },
+    {
+      "utt_id": "3242-67168-0025",
+      "path": "data/librimix_subset5000/train/enrollment/3242-67168-0025.wav"
+    },
+    {
+      "utt_id": "3242-67153-0030",
+      "path": "data/librimix_subset5000/train/enrollment/3242-67153-0030.wav"
+    }
+  ],
+  "3259": [
+    {
+      "utt_id": "3259-158083-0109",
+      "path": "data/librimix_subset5000/train/enrollment/3259-158083-0109.wav"
+    },
+    {
+      "utt_id": "3259-158083-0058",
+      "path": "data/librimix_subset5000/train/enrollment/3259-158083-0058.wav"
+    },
+    {
+      "utt_id": "3259-158083-0103",
+      "path": "data/librimix_subset5000/train/enrollment/3259-158083-0103.wav"
+    }
+  ],
+  "328": [
+    {
+      "utt_id": "328-129766-0087",
+      "path": "data/librimix_subset5000/train/enrollment/328-129766-0087.wav"
+    },
+    {
+      "utt_id": "328-129766-0081",
+      "path": "data/librimix_subset5000/train/enrollment/328-129766-0081.wav"
+    },
+    {
+      "utt_id": "328-129766-0008",
+      "path": "data/librimix_subset5000/train/enrollment/328-129766-0008.wav"
+    }
+  ],
+  "332": [
+    {
+      "utt_id": "332-128985-0039",
+      "path": "data/librimix_subset5000/train/enrollment/332-128985-0039.wav"
+    },
+    {
+      "utt_id": "332-128985-0004",
+      "path": "data/librimix_subset5000/train/enrollment/332-128985-0004.wav"
+    },
+    {
+      "utt_id": "332-128985-0015",
+      "path": "data/librimix_subset5000/train/enrollment/332-128985-0015.wav"
+    }
+  ],
+  "3374": [
+    {
+      "utt_id": "3374-298032-0021",
+      "path": "data/librimix_subset5000/train/enrollment/3374-298032-0021.wav"
+    },
+    {
+      "utt_id": "3374-298032-0010",
+      "path": "data/librimix_subset5000/train/enrollment/3374-298032-0010.wav"
+    },
+    {
+      "utt_id": "3374-298032-0034",
+      "path": "data/librimix_subset5000/train/enrollment/3374-298032-0034.wav"
+    }
+  ],
+  "3436": [
+    {
+      "utt_id": "3436-172162-0021",
+      "path": "data/librimix_subset5000/train/enrollment/3436-172162-0021.wav"
+    },
+    {
+      "utt_id": "3436-172171-0012",
+      "path": "data/librimix_subset5000/train/enrollment/3436-172171-0012.wav"
+    },
+    {
+      "utt_id": "3436-172171-0023",
+      "path": "data/librimix_subset5000/train/enrollment/3436-172171-0023.wav"
+    }
+  ],
+  "3440": [
+    {
+      "utt_id": "3440-171009-0017",
+      "path": "data/librimix_subset5000/train/enrollment/3440-171009-0017.wav"
+    },
+    {
+      "utt_id": "3440-171009-0065",
+      "path": "data/librimix_subset5000/train/enrollment/3440-171009-0065.wav"
+    },
+    {
+      "utt_id": "3440-171009-0007",
+      "path": "data/librimix_subset5000/train/enrollment/3440-171009-0007.wav"
+    }
+  ],
+  "3486": [
+    {
+      "utt_id": "3486-166446-0042",
+      "path": "data/librimix_subset5000/train/enrollment/3486-166446-0042.wav"
+    },
+    {
+      "utt_id": "3486-166424-0032",
+      "path": "data/librimix_subset5000/train/enrollment/3486-166424-0032.wav"
+    },
+    {
+      "utt_id": "3486-166424-0013",
+      "path": "data/librimix_subset5000/train/enrollment/3486-166424-0013.wav"
+    }
+  ],
+  "3526": [
+    {
+      "utt_id": "3526-175658-0021",
+      "path": "data/librimix_subset5000/train/enrollment/3526-175658-0021.wav"
+    },
+    {
+      "utt_id": "3526-175658-0011",
+      "path": "data/librimix_subset5000/train/enrollment/3526-175658-0011.wav"
+    },
+    {
+      "utt_id": "3526-176653-0048",
+      "path": "data/librimix_subset5000/train/enrollment/3526-176653-0048.wav"
+    }
+  ],
+  "3607": [
+    {
+      "utt_id": "3607-135982-0046",
+      "path": "data/librimix_subset5000/train/enrollment/3607-135982-0046.wav"
+    },
+    {
+      "utt_id": "3607-135982-0015",
+      "path": "data/librimix_subset5000/train/enrollment/3607-135982-0015.wav"
+    },
+    {
+      "utt_id": "3607-135982-0040",
+      "path": "data/librimix_subset5000/train/enrollment/3607-135982-0040.wav"
+    }
+  ],
+  "3664": [
+    {
+      "utt_id": "3664-11714-0004",
+      "path": "data/librimix_subset5000/train/enrollment/3664-11714-0004.wav"
+    },
+    {
+      "utt_id": "3664-11714-0029",
+      "path": "data/librimix_subset5000/train/enrollment/3664-11714-0029.wav"
+    },
+    {
+      "utt_id": "3664-178366-0017",
+      "path": "data/librimix_subset5000/train/enrollment/3664-178366-0017.wav"
+    }
+  ],
+  "3699": [
+    {
+      "utt_id": "3699-47246-0028",
+      "path": "data/librimix_subset5000/train/enrollment/3699-47246-0028.wav"
+    },
+    {
+      "utt_id": "3699-19402-0022",
+      "path": "data/librimix_subset5000/train/enrollment/3699-19402-0022.wav"
+    },
+    {
+      "utt_id": "3699-19402-0019",
+      "path": "data/librimix_subset5000/train/enrollment/3699-19402-0019.wav"
+    }
+  ],
+  "3723": [
+    {
+      "utt_id": "3723-171115-0015",
+      "path": "data/librimix_subset5000/train/enrollment/3723-171115-0015.wav"
+    },
+    {
+      "utt_id": "3723-171115-0042",
+      "path": "data/librimix_subset5000/train/enrollment/3723-171115-0042.wav"
+    },
+    {
+      "utt_id": "3723-171115-0027",
+      "path": "data/librimix_subset5000/train/enrollment/3723-171115-0027.wav"
+    }
+  ],
+  "374": [
+    {
+      "utt_id": "374-180299-0038",
+      "path": "data/librimix_subset5000/train/enrollment/374-180299-0038.wav"
+    },
+    {
+      "utt_id": "374-180298-0014",
+      "path": "data/librimix_subset5000/train/enrollment/374-180298-0014.wav"
+    },
+    {
+      "utt_id": "374-180298-0039",
+      "path": "data/librimix_subset5000/train/enrollment/374-180298-0039.wav"
+    }
+  ],
+  "3807": [
+    {
+      "utt_id": "3807-4955-0014",
+      "path": "data/librimix_subset5000/train/enrollment/3807-4955-0014.wav"
+    },
+    {
+      "utt_id": "3807-4923-0041",
+      "path": "data/librimix_subset5000/train/enrollment/3807-4923-0041.wav"
+    },
+    {
+      "utt_id": "3807-4955-0019",
+      "path": "data/librimix_subset5000/train/enrollment/3807-4955-0019.wav"
+    }
+  ],
+  "3830": [
+    {
+      "utt_id": "3830-12530-0015",
+      "path": "data/librimix_subset5000/train/enrollment/3830-12530-0015.wav"
+    },
+    {
+      "utt_id": "3830-12531-0000",
+      "path": "data/librimix_subset5000/train/enrollment/3830-12531-0000.wav"
+    },
+    {
+      "utt_id": "3830-12530-0016",
+      "path": "data/librimix_subset5000/train/enrollment/3830-12530-0016.wav"
+    }
+  ],
+  "3857": [
+    {
+      "utt_id": "3857-180923-0018",
+      "path": "data/librimix_subset5000/train/enrollment/3857-180923-0018.wav"
+    },
+    {
+      "utt_id": "3857-182315-0020",
+      "path": "data/librimix_subset5000/train/enrollment/3857-182315-0020.wav"
+    },
+    {
+      "utt_id": "3857-182315-0035",
+      "path": "data/librimix_subset5000/train/enrollment/3857-182315-0035.wav"
+    }
+  ],
+  "3879": [
+    {
+      "utt_id": "3879-173592-0013",
+      "path": "data/librimix_subset5000/train/enrollment/3879-173592-0013.wav"
+    },
+    {
+      "utt_id": "3879-174923-0029",
+      "path": "data/librimix_subset5000/train/enrollment/3879-174923-0029.wav"
+    },
+    {
+      "utt_id": "3879-174923-0040",
+      "path": "data/librimix_subset5000/train/enrollment/3879-174923-0040.wav"
+    }
+  ],
+  "39": [
+    {
+      "utt_id": "39-121914-0045",
+      "path": "data/librimix_subset5000/train/enrollment/39-121914-0045.wav"
+    },
+    {
+      "utt_id": "39-121914-0012",
+      "path": "data/librimix_subset5000/train/enrollment/39-121914-0012.wav"
+    },
+    {
+      "utt_id": "39-121916-0009",
+      "path": "data/librimix_subset5000/train/enrollment/39-121916-0009.wav"
+    }
+  ],
+  "3947": [
+    {
+      "utt_id": "3947-13262-0002",
+      "path": "data/librimix_subset5000/train/enrollment/3947-13262-0002.wav"
+    },
+    {
+      "utt_id": "3947-13262-0030",
+      "path": "data/librimix_subset5000/train/enrollment/3947-13262-0030.wav"
+    },
+    {
+      "utt_id": "3947-13260-0009",
+      "path": "data/librimix_subset5000/train/enrollment/3947-13260-0009.wav"
+    }
+  ],
+  "3982": [
+    {
+      "utt_id": "3982-178459-0030",
+      "path": "data/librimix_subset5000/train/enrollment/3982-178459-0030.wav"
+    },
+    {
+      "utt_id": "3982-182255-0034",
+      "path": "data/librimix_subset5000/train/enrollment/3982-182255-0034.wav"
+    },
+    {
+      "utt_id": "3982-178459-0025",
+      "path": "data/librimix_subset5000/train/enrollment/3982-178459-0025.wav"
+    }
+  ],
+  "3983": [
+    {
+      "utt_id": "3983-5371-0024",
+      "path": "data/librimix_subset5000/train/enrollment/3983-5371-0024.wav"
+    },
+    {
+      "utt_id": "3983-5371-0001",
+      "path": "data/librimix_subset5000/train/enrollment/3983-5371-0001.wav"
+    },
+    {
+      "utt_id": "3983-5371-0007",
+      "path": "data/librimix_subset5000/train/enrollment/3983-5371-0007.wav"
+    }
+  ],
+  "40": [
+    {
+      "utt_id": "40-121026-0041",
+      "path": "data/librimix_subset5000/train/enrollment/40-121026-0041.wav"
+    },
+    {
+      "utt_id": "40-222-0043",
+      "path": "data/librimix_subset5000/train/enrollment/40-222-0043.wav"
+    },
+    {
+      "utt_id": "40-222-0017",
+      "path": "data/librimix_subset5000/train/enrollment/40-222-0017.wav"
+    }
+  ],
+  "4014": [
+    {
+      "utt_id": "4014-186175-0013",
+      "path": "data/librimix_subset5000/train/enrollment/4014-186175-0013.wav"
+    },
+    {
+      "utt_id": "4014-186175-0039",
+      "path": "data/librimix_subset5000/train/enrollment/4014-186175-0039.wav"
+    },
+    {
+      "utt_id": "4014-186176-0008",
+      "path": "data/librimix_subset5000/train/enrollment/4014-186176-0008.wav"
+    }
+  ],
+  "4018": [
+    {
+      "utt_id": "4018-107338-0017",
+      "path": "data/librimix_subset5000/train/enrollment/4018-107338-0017.wav"
+    },
+    {
+      "utt_id": "4018-103416-0027",
+      "path": "data/librimix_subset5000/train/enrollment/4018-103416-0027.wav"
+    },
+    {
+      "utt_id": "4018-103416-0004",
+      "path": "data/librimix_subset5000/train/enrollment/4018-103416-0004.wav"
+    }
+  ],
+  "403": [
+    {
+      "utt_id": "403-126855-0005",
+      "path": "data/librimix_subset5000/train/enrollment/403-126855-0005.wav"
+    },
+    {
+      "utt_id": "403-128339-0027",
+      "path": "data/librimix_subset5000/train/enrollment/403-128339-0027.wav"
+    },
+    {
+      "utt_id": "403-126855-0001",
+      "path": "data/librimix_subset5000/train/enrollment/403-126855-0001.wav"
+    }
+  ],
+  "405": [
+    {
+      "utt_id": "405-130894-0043",
+      "path": "data/librimix_subset5000/train/enrollment/405-130894-0043.wav"
+    },
+    {
+      "utt_id": "405-130894-0027",
+      "path": "data/librimix_subset5000/train/enrollment/405-130894-0027.wav"
+    },
+    {
+      "utt_id": "405-130894-0010",
+      "path": "data/librimix_subset5000/train/enrollment/405-130894-0010.wav"
+    }
+  ],
+  "4051": [
+    {
+      "utt_id": "4051-11217-0031",
+      "path": "data/librimix_subset5000/train/enrollment/4051-11217-0031.wav"
+    },
+    {
+      "utt_id": "4051-10927-0010",
+      "path": "data/librimix_subset5000/train/enrollment/4051-10927-0010.wav"
+    },
+    {
+      "utt_id": "4051-11218-0027",
+      "path": "data/librimix_subset5000/train/enrollment/4051-11218-0027.wav"
+    }
+  ],
+  "4088": [
+    {
+      "utt_id": "4088-158077-0013",
+      "path": "data/librimix_subset5000/train/enrollment/4088-158077-0013.wav"
+    },
+    {
+      "utt_id": "4088-158079-0003",
+      "path": "data/librimix_subset5000/train/enrollment/4088-158079-0003.wav"
+    },
+    {
+      "utt_id": "4088-158077-0076",
+      "path": "data/librimix_subset5000/train/enrollment/4088-158077-0076.wav"
+    }
+  ],
+  "412": [
+    {
+      "utt_id": "412-126975-0036",
+      "path": "data/librimix_subset5000/train/enrollment/412-126975-0036.wav"
+    },
+    {
+      "utt_id": "412-126975-0037",
+      "path": "data/librimix_subset5000/train/enrollment/412-126975-0037.wav"
+    },
+    {
+      "utt_id": "412-126975-0017",
+      "path": "data/librimix_subset5000/train/enrollment/412-126975-0017.wav"
+    }
+  ],
+  "4137": [
+    {
+      "utt_id": "4137-11701-0049",
+      "path": "data/librimix_subset5000/train/enrollment/4137-11701-0049.wav"
+    },
+    {
+      "utt_id": "4137-11702-0053",
+      "path": "data/librimix_subset5000/train/enrollment/4137-11702-0053.wav"
+    },
+    {
+      "utt_id": "4137-11701-0024",
+      "path": "data/librimix_subset5000/train/enrollment/4137-11701-0024.wav"
+    }
+  ],
+  "4160": [
+    {
+      "utt_id": "4160-11550-0007",
+      "path": "data/librimix_subset5000/train/enrollment/4160-11550-0007.wav"
+    },
+    {
+      "utt_id": "4160-11550-0021",
+      "path": "data/librimix_subset5000/train/enrollment/4160-11550-0021.wav"
+    },
+    {
+      "utt_id": "4160-11549-0020",
+      "path": "data/librimix_subset5000/train/enrollment/4160-11549-0020.wav"
+    }
+  ],
+  "4195": [
+    {
+      "utt_id": "4195-186238-0003",
+      "path": "data/librimix_subset5000/train/enrollment/4195-186238-0003.wav"
+    },
+    {
+      "utt_id": "4195-17507-0011",
+      "path": "data/librimix_subset5000/train/enrollment/4195-17507-0011.wav"
+    },
+    {
+      "utt_id": "4195-186238-0007",
+      "path": "data/librimix_subset5000/train/enrollment/4195-186238-0007.wav"
+    }
+  ],
+  "4214": [
+    {
+      "utt_id": "4214-7146-0035",
+      "path": "data/librimix_subset5000/train/enrollment/4214-7146-0035.wav"
+    },
+    {
+      "utt_id": "4214-7146-0033",
+      "path": "data/librimix_subset5000/train/enrollment/4214-7146-0033.wav"
+    },
+    {
+      "utt_id": "4214-7146-0054",
+      "path": "data/librimix_subset5000/train/enrollment/4214-7146-0054.wav"
+    }
+  ],
+  "426": [
+    {
+      "utt_id": "426-122822-0023",
+      "path": "data/librimix_subset5000/train/enrollment/426-122822-0023.wav"
+    },
+    {
+      "utt_id": "426-122821-0005",
+      "path": "data/librimix_subset5000/train/enrollment/426-122821-0005.wav"
+    },
+    {
+      "utt_id": "426-122819-0027",
+      "path": "data/librimix_subset5000/train/enrollment/426-122819-0027.wav"
+    }
+  ],
+  "4267": [
+    {
+      "utt_id": "4267-72637-0016",
+      "path": "data/librimix_subset5000/train/enrollment/4267-72637-0016.wav"
+    },
+    {
+      "utt_id": "4267-287369-0008",
+      "path": "data/librimix_subset5000/train/enrollment/4267-287369-0008.wav"
+    },
+    {
+      "utt_id": "4267-78186-0002",
+      "path": "data/librimix_subset5000/train/enrollment/4267-78186-0002.wav"
+    }
+  ],
+  "4297": [
+    {
+      "utt_id": "4297-13006-0023",
+      "path": "data/librimix_subset5000/train/enrollment/4297-13006-0023.wav"
+    },
+    {
+      "utt_id": "4297-13009-0050",
+      "path": "data/librimix_subset5000/train/enrollment/4297-13009-0050.wav"
+    },
+    {
+      "utt_id": "4297-13009-0032",
+      "path": "data/librimix_subset5000/train/enrollment/4297-13009-0032.wav"
+    }
+  ],
+  "4340": [
+    {
+      "utt_id": "4340-15220-0017",
+      "path": "data/librimix_subset5000/train/enrollment/4340-15220-0017.wav"
+    },
+    {
+      "utt_id": "4340-15220-0002",
+      "path": "data/librimix_subset5000/train/enrollment/4340-15220-0002.wav"
+    },
+    {
+      "utt_id": "4340-15220-0072",
+      "path": "data/librimix_subset5000/train/enrollment/4340-15220-0072.wav"
+    }
+  ],
+  "4362": [
+    {
+      "utt_id": "4362-15663-0067",
+      "path": "data/librimix_subset5000/train/enrollment/4362-15663-0067.wav"
+    },
+    {
+      "utt_id": "4362-15663-0064",
+      "path": "data/librimix_subset5000/train/enrollment/4362-15663-0064.wav"
+    },
+    {
+      "utt_id": "4362-15663-0095",
+      "path": "data/librimix_subset5000/train/enrollment/4362-15663-0095.wav"
+    }
+  ],
+  "4397": [
+    {
+      "utt_id": "4397-15668-0005",
+      "path": "data/librimix_subset5000/train/enrollment/4397-15668-0005.wav"
+    },
+    {
+      "utt_id": "4397-15668-0017",
+      "path": "data/librimix_subset5000/train/enrollment/4397-15668-0017.wav"
+    },
+    {
+      "utt_id": "4397-15666-0012",
+      "path": "data/librimix_subset5000/train/enrollment/4397-15666-0012.wav"
+    }
+  ],
+  "4406": [
+    {
+      "utt_id": "4406-16883-0046",
+      "path": "data/librimix_subset5000/train/enrollment/4406-16883-0046.wav"
+    },
+    {
+      "utt_id": "4406-16883-0053",
+      "path": "data/librimix_subset5000/train/enrollment/4406-16883-0053.wav"
+    },
+    {
+      "utt_id": "4406-16883-0044",
+      "path": "data/librimix_subset5000/train/enrollment/4406-16883-0044.wav"
+    }
+  ],
+  "441": [
+    {
+      "utt_id": "441-128982-0033",
+      "path": "data/librimix_subset5000/train/enrollment/441-128982-0033.wav"
+    },
+    {
+      "utt_id": "441-128988-0034",
+      "path": "data/librimix_subset5000/train/enrollment/441-128988-0034.wav"
+    },
+    {
+      "utt_id": "441-128982-0014",
+      "path": "data/librimix_subset5000/train/enrollment/441-128982-0014.wav"
+    }
+  ],
+  "4441": [
+    {
+      "utt_id": "4441-76263-0019",
+      "path": "data/librimix_subset5000/train/enrollment/4441-76263-0019.wav"
+    },
+    {
+      "utt_id": "4441-76250-0018",
+      "path": "data/librimix_subset5000/train/enrollment/4441-76250-0018.wav"
+    },
+    {
+      "utt_id": "4441-76262-0003",
+      "path": "data/librimix_subset5000/train/enrollment/4441-76262-0003.wav"
+    }
+  ],
+  "445": [
+    {
+      "utt_id": "445-123857-0002",
+      "path": "data/librimix_subset5000/train/enrollment/445-123857-0002.wav"
+    },
+    {
+      "utt_id": "445-123857-0019",
+      "path": "data/librimix_subset5000/train/enrollment/445-123857-0019.wav"
+    },
+    {
+      "utt_id": "445-123860-0011",
+      "path": "data/librimix_subset5000/train/enrollment/445-123860-0011.wav"
+    }
+  ],
+  "446": [
+    {
+      "utt_id": "446-123501-0027",
+      "path": "data/librimix_subset5000/train/enrollment/446-123501-0027.wav"
+    },
+    {
+      "utt_id": "446-123501-0023",
+      "path": "data/librimix_subset5000/train/enrollment/446-123501-0023.wav"
+    },
+    {
+      "utt_id": "446-123502-0043",
+      "path": "data/librimix_subset5000/train/enrollment/446-123502-0043.wav"
+    }
+  ],
+  "4481": [
+    {
+      "utt_id": "4481-17499-0009",
+      "path": "data/librimix_subset5000/train/enrollment/4481-17499-0009.wav"
+    },
+    {
+      "utt_id": "4481-17498-0045",
+      "path": "data/librimix_subset5000/train/enrollment/4481-17498-0045.wav"
+    },
+    {
+      "utt_id": "4481-17499-0005",
+      "path": "data/librimix_subset5000/train/enrollment/4481-17499-0005.wav"
+    }
+  ],
+  "458": [
+    {
+      "utt_id": "458-126290-0014",
+      "path": "data/librimix_subset5000/train/enrollment/458-126290-0014.wav"
+    },
+    {
+      "utt_id": "458-126305-0026",
+      "path": "data/librimix_subset5000/train/enrollment/458-126305-0026.wav"
+    },
+    {
+      "utt_id": "458-126305-0000",
+      "path": "data/librimix_subset5000/train/enrollment/458-126305-0000.wav"
+    }
+  ],
+  "460": [
+    {
+      "utt_id": "460-172359-0025",
+      "path": "data/librimix_subset5000/train/enrollment/460-172359-0025.wav"
+    },
+    {
+      "utt_id": "460-172359-0001",
+      "path": "data/librimix_subset5000/train/enrollment/460-172359-0001.wav"
+    },
+    {
+      "utt_id": "460-172359-0067",
+      "path": "data/librimix_subset5000/train/enrollment/460-172359-0067.wav"
+    }
+  ],
+  "4640": [
+    {
+      "utt_id": "4640-19187-0026",
+      "path": "data/librimix_subset5000/train/enrollment/4640-19187-0026.wav"
+    },
+    {
+      "utt_id": "4640-19189-0007",
+      "path": "data/librimix_subset5000/train/enrollment/4640-19189-0007.wav"
+    },
+    {
+      "utt_id": "4640-19189-0034",
+      "path": "data/librimix_subset5000/train/enrollment/4640-19189-0034.wav"
+    }
+  ],
+  "4680": [
+    {
+      "utt_id": "4680-16026-0001",
+      "path": "data/librimix_subset5000/train/enrollment/4680-16026-0001.wav"
+    },
+    {
+      "utt_id": "4680-16042-0015",
+      "path": "data/librimix_subset5000/train/enrollment/4680-16042-0015.wav"
+    },
+    {
+      "utt_id": "4680-16041-0015",
+      "path": "data/librimix_subset5000/train/enrollment/4680-16041-0015.wav"
+    }
+  ],
+  "4788": [
+    {
+      "utt_id": "4788-94904-0029",
+      "path": "data/librimix_subset5000/train/enrollment/4788-94904-0029.wav"
+    },
+    {
+      "utt_id": "4788-91208-0026",
+      "path": "data/librimix_subset5000/train/enrollment/4788-91208-0026.wav"
+    },
+    {
+      "utt_id": "4788-91208-0020",
+      "path": "data/librimix_subset5000/train/enrollment/4788-91208-0020.wav"
+    }
+  ],
+  "481": [
+    {
+      "utt_id": "481-123720-0068",
+      "path": "data/librimix_subset5000/train/enrollment/481-123720-0068.wav"
+    },
+    {
+      "utt_id": "481-123720-0048",
+      "path": "data/librimix_subset5000/train/enrollment/481-123720-0048.wav"
+    },
+    {
+      "utt_id": "481-123719-0033",
+      "path": "data/librimix_subset5000/train/enrollment/481-123719-0033.wav"
+    }
+  ],
+  "4813": [
+    {
+      "utt_id": "4813-248638-0049",
+      "path": "data/librimix_subset5000/train/enrollment/4813-248638-0049.wav"
+    },
+    {
+      "utt_id": "4813-248638-0012",
+      "path": "data/librimix_subset5000/train/enrollment/4813-248638-0012.wav"
+    },
+    {
+      "utt_id": "4813-248641-0028",
+      "path": "data/librimix_subset5000/train/enrollment/4813-248641-0028.wav"
+    }
+  ],
+  "4830": [
+    {
+      "utt_id": "4830-25898-0050",
+      "path": "data/librimix_subset5000/train/enrollment/4830-25898-0050.wav"
+    },
+    {
+      "utt_id": "4830-25904-0042",
+      "path": "data/librimix_subset5000/train/enrollment/4830-25904-0042.wav"
+    },
+    {
+      "utt_id": "4830-25904-0036",
+      "path": "data/librimix_subset5000/train/enrollment/4830-25904-0036.wav"
+    }
+  ],
+  "4853": [
+    {
+      "utt_id": "4853-29413-0027",
+      "path": "data/librimix_subset5000/train/enrollment/4853-29413-0027.wav"
+    },
+    {
+      "utt_id": "4853-29413-0002",
+      "path": "data/librimix_subset5000/train/enrollment/4853-29413-0002.wav"
+    },
+    {
+      "utt_id": "4853-29413-0014",
+      "path": "data/librimix_subset5000/train/enrollment/4853-29413-0014.wav"
+    }
+  ],
+  "4859": [
+    {
+      "utt_id": "4859-26870-0016",
+      "path": "data/librimix_subset5000/train/enrollment/4859-26870-0016.wav"
+    },
+    {
+      "utt_id": "4859-22176-0004",
+      "path": "data/librimix_subset5000/train/enrollment/4859-22176-0004.wav"
+    },
+    {
+      "utt_id": "4859-29340-0015",
+      "path": "data/librimix_subset5000/train/enrollment/4859-29340-0015.wav"
+    }
+  ],
+  "4898": [
+    {
+      "utt_id": "4898-20016-0034",
+      "path": "data/librimix_subset5000/train/enrollment/4898-20016-0034.wav"
+    },
+    {
+      "utt_id": "4898-28461-0046",
+      "path": "data/librimix_subset5000/train/enrollment/4898-28461-0046.wav"
+    },
+    {
+      "utt_id": "4898-28461-0018",
+      "path": "data/librimix_subset5000/train/enrollment/4898-28461-0018.wav"
+    }
+  ],
+  "5022": [
+    {
+      "utt_id": "5022-29411-0012",
+      "path": "data/librimix_subset5000/train/enrollment/5022-29411-0012.wav"
+    },
+    {
+      "utt_id": "5022-29411-0066",
+      "path": "data/librimix_subset5000/train/enrollment/5022-29411-0066.wav"
+    },
+    {
+      "utt_id": "5022-29411-0016",
+      "path": "data/librimix_subset5000/train/enrollment/5022-29411-0016.wav"
+    }
+  ],
+  "5049": [
+    {
+      "utt_id": "5049-25947-0075",
+      "path": "data/librimix_subset5000/train/enrollment/5049-25947-0075.wav"
+    },
+    {
+      "utt_id": "5049-25947-0005",
+      "path": "data/librimix_subset5000/train/enrollment/5049-25947-0005.wav"
+    },
+    {
+      "utt_id": "5049-25947-0054",
+      "path": "data/librimix_subset5000/train/enrollment/5049-25947-0054.wav"
+    }
+  ],
+  "5104": [
+    {
+      "utt_id": "5104-33407-0032",
+      "path": "data/librimix_subset5000/train/enrollment/5104-33407-0032.wav"
+    },
+    {
+      "utt_id": "5104-33406-0006",
+      "path": "data/librimix_subset5000/train/enrollment/5104-33406-0006.wav"
+    },
+    {
+      "utt_id": "5104-33406-0034",
+      "path": "data/librimix_subset5000/train/enrollment/5104-33406-0034.wav"
+    }
+  ],
+  "5163": [
+    {
+      "utt_id": "5163-18515-0000",
+      "path": "data/librimix_subset5000/train/enrollment/5163-18515-0000.wav"
+    },
+    {
+      "utt_id": "5163-18515-0016",
+      "path": "data/librimix_subset5000/train/enrollment/5163-18515-0016.wav"
+    },
+    {
+      "utt_id": "5163-39921-0005",
+      "path": "data/librimix_subset5000/train/enrollment/5163-39921-0005.wav"
+    }
+  ],
+  "5192": [
+    {
+      "utt_id": "5192-19396-0021",
+      "path": "data/librimix_subset5000/train/enrollment/5192-19396-0021.wav"
+    },
+    {
+      "utt_id": "5192-19397-0055",
+      "path": "data/librimix_subset5000/train/enrollment/5192-19397-0055.wav"
+    },
+    {
+      "utt_id": "5192-19396-0009",
+      "path": "data/librimix_subset5000/train/enrollment/5192-19396-0009.wav"
+    }
+  ],
+  "5322": [
+    {
+      "utt_id": "5322-7678-0013",
+      "path": "data/librimix_subset5000/train/enrollment/5322-7678-0013.wav"
+    },
+    {
+      "utt_id": "5322-7680-0030",
+      "path": "data/librimix_subset5000/train/enrollment/5322-7680-0030.wav"
+    },
+    {
+      "utt_id": "5322-7678-0021",
+      "path": "data/librimix_subset5000/train/enrollment/5322-7678-0021.wav"
+    }
+  ],
+  "5339": [
+    {
+      "utt_id": "5339-14134-0060",
+      "path": "data/librimix_subset5000/train/enrollment/5339-14134-0060.wav"
+    },
+    {
+      "utt_id": "5339-14133-0042",
+      "path": "data/librimix_subset5000/train/enrollment/5339-14133-0042.wav"
+    },
+    {
+      "utt_id": "5339-14133-0030",
+      "path": "data/librimix_subset5000/train/enrollment/5339-14133-0030.wav"
+    }
+  ],
+  "5390": [
+    {
+      "utt_id": "5390-30096-0003",
+      "path": "data/librimix_subset5000/train/enrollment/5390-30096-0003.wav"
+    },
+    {
+      "utt_id": "5390-30096-0015",
+      "path": "data/librimix_subset5000/train/enrollment/5390-30096-0015.wav"
+    },
+    {
+      "utt_id": "5390-24512-0002",
+      "path": "data/librimix_subset5000/train/enrollment/5390-24512-0002.wav"
+    }
+  ],
+  "5393": [
+    {
+      "utt_id": "5393-19219-0005",
+      "path": "data/librimix_subset5000/train/enrollment/5393-19219-0005.wav"
+    },
+    {
+      "utt_id": "5393-19218-0025",
+      "path": "data/librimix_subset5000/train/enrollment/5393-19218-0025.wav"
+    },
+    {
+      "utt_id": "5393-19218-0060",
+      "path": "data/librimix_subset5000/train/enrollment/5393-19218-0060.wav"
+    }
+  ],
+  "5456": [
+    {
+      "utt_id": "5456-58161-0014",
+      "path": "data/librimix_subset5000/train/enrollment/5456-58161-0014.wav"
+    },
+    {
+      "utt_id": "5456-24741-0018",
+      "path": "data/librimix_subset5000/train/enrollment/5456-24741-0018.wav"
+    },
+    {
+      "utt_id": "5456-58161-0018",
+      "path": "data/librimix_subset5000/train/enrollment/5456-58161-0018.wav"
+    }
+  ],
+  "5463": [
+    {
+      "utt_id": "5463-39174-0022",
+      "path": "data/librimix_subset5000/train/enrollment/5463-39174-0022.wav"
+    },
+    {
+      "utt_id": "5463-39174-0018",
+      "path": "data/librimix_subset5000/train/enrollment/5463-39174-0018.wav"
+    },
+    {
+      "utt_id": "5463-39174-0021",
+      "path": "data/librimix_subset5000/train/enrollment/5463-39174-0021.wav"
+    }
+  ],
+  "5514": [
+    {
+      "utt_id": "5514-19192-0028",
+      "path": "data/librimix_subset5000/train/enrollment/5514-19192-0028.wav"
+    },
+    {
+      "utt_id": "5514-19192-0009",
+      "path": "data/librimix_subset5000/train/enrollment/5514-19192-0009.wav"
+    },
+    {
+      "utt_id": "5514-19192-0038",
+      "path": "data/librimix_subset5000/train/enrollment/5514-19192-0038.wav"
+    }
+  ],
+  "5561": [
+    {
+      "utt_id": "5561-39621-0017",
+      "path": "data/librimix_subset5000/train/enrollment/5561-39621-0017.wav"
+    },
+    {
+      "utt_id": "5561-41616-0037",
+      "path": "data/librimix_subset5000/train/enrollment/5561-41616-0037.wav"
+    },
+    {
+      "utt_id": "5561-39621-0036",
+      "path": "data/librimix_subset5000/train/enrollment/5561-39621-0036.wav"
+    }
+  ],
+  "5652": [
+    {
+      "utt_id": "5652-39938-0053",
+      "path": "data/librimix_subset5000/train/enrollment/5652-39938-0053.wav"
+    },
+    {
+      "utt_id": "5652-39938-0018",
+      "path": "data/librimix_subset5000/train/enrollment/5652-39938-0018.wav"
+    },
+    {
+      "utt_id": "5652-39938-0044",
+      "path": "data/librimix_subset5000/train/enrollment/5652-39938-0044.wav"
+    }
+  ],
+  "5678": [
+    {
+      "utt_id": "5678-43302-0037",
+      "path": "data/librimix_subset5000/train/enrollment/5678-43302-0037.wav"
+    },
+    {
+      "utt_id": "5678-43301-0022",
+      "path": "data/librimix_subset5000/train/enrollment/5678-43301-0022.wav"
+    },
+    {
+      "utt_id": "5678-43302-0002",
+      "path": "data/librimix_subset5000/train/enrollment/5678-43302-0002.wav"
+    }
+  ],
+  "5688": [
+    {
+      "utt_id": "5688-15787-0014",
+      "path": "data/librimix_subset5000/train/enrollment/5688-15787-0014.wav"
+    },
+    {
+      "utt_id": "5688-15787-0006",
+      "path": "data/librimix_subset5000/train/enrollment/5688-15787-0006.wav"
+    },
+    {
+      "utt_id": "5688-41232-0001",
+      "path": "data/librimix_subset5000/train/enrollment/5688-41232-0001.wav"
+    }
+  ],
+  "5703": [
+    {
+      "utt_id": "5703-47212-0031",
+      "path": "data/librimix_subset5000/train/enrollment/5703-47212-0031.wav"
+    },
+    {
+      "utt_id": "5703-47198-0043",
+      "path": "data/librimix_subset5000/train/enrollment/5703-47198-0043.wav"
+    },
+    {
+      "utt_id": "5703-47212-0021",
+      "path": "data/librimix_subset5000/train/enrollment/5703-47212-0021.wav"
+    }
+  ],
+  "5750": [
+    {
+      "utt_id": "5750-100289-0030",
+      "path": "data/librimix_subset5000/train/enrollment/5750-100289-0030.wav"
+    },
+    {
+      "utt_id": "5750-35690-0016",
+      "path": "data/librimix_subset5000/train/enrollment/5750-35690-0016.wav"
+    },
+    {
+      "utt_id": "5750-100289-0065",
+      "path": "data/librimix_subset5000/train/enrollment/5750-100289-0065.wav"
+    }
+  ],
+  "5778": [
+    {
+      "utt_id": "5778-12761-0018",
+      "path": "data/librimix_subset5000/train/enrollment/5778-12761-0018.wav"
+    },
+    {
+      "utt_id": "5778-12761-0012",
+      "path": "data/librimix_subset5000/train/enrollment/5778-12761-0012.wav"
+    },
+    {
+      "utt_id": "5778-54535-0008",
+      "path": "data/librimix_subset5000/train/enrollment/5778-54535-0008.wav"
+    }
+  ],
+  "5789": [
+    {
+      "utt_id": "5789-70653-0010",
+      "path": "data/librimix_subset5000/train/enrollment/5789-70653-0010.wav"
+    },
+    {
+      "utt_id": "5789-57158-0006",
+      "path": "data/librimix_subset5000/train/enrollment/5789-57158-0006.wav"
+    },
+    {
+      "utt_id": "5789-57158-0004",
+      "path": "data/librimix_subset5000/train/enrollment/5789-57158-0004.wav"
+    }
+  ],
+  "5808": [
+    {
+      "utt_id": "5808-54425-0055",
+      "path": "data/librimix_subset5000/train/enrollment/5808-54425-0055.wav"
+    },
+    {
+      "utt_id": "5808-48608-0046",
+      "path": "data/librimix_subset5000/train/enrollment/5808-48608-0046.wav"
+    },
+    {
+      "utt_id": "5808-48608-0045",
+      "path": "data/librimix_subset5000/train/enrollment/5808-48608-0045.wav"
+    }
+  ],
+  "5867": [
+    {
+      "utt_id": "5867-48852-0056",
+      "path": "data/librimix_subset5000/train/enrollment/5867-48852-0056.wav"
+    },
+    {
+      "utt_id": "5867-48852-0086",
+      "path": "data/librimix_subset5000/train/enrollment/5867-48852-0086.wav"
+    },
+    {
+      "utt_id": "5867-48852-0049",
+      "path": "data/librimix_subset5000/train/enrollment/5867-48852-0049.wav"
+    }
+  ],
+  "587": [
+    {
+      "utt_id": "587-54108-0036",
+      "path": "data/librimix_subset5000/train/enrollment/587-54108-0036.wav"
+    },
+    {
+      "utt_id": "587-41619-0003",
+      "path": "data/librimix_subset5000/train/enrollment/587-41619-0003.wav"
+    },
+    {
+      "utt_id": "587-54108-0016",
+      "path": "data/librimix_subset5000/train/enrollment/587-54108-0016.wav"
+    }
+  ],
+  "60": [
+    {
+      "utt_id": "60-121082-0074",
+      "path": "data/librimix_subset5000/train/enrollment/60-121082-0074.wav"
+    },
+    {
+      "utt_id": "60-121082-0014",
+      "path": "data/librimix_subset5000/train/enrollment/60-121082-0014.wav"
+    },
+    {
+      "utt_id": "60-121082-0090",
+      "path": "data/librimix_subset5000/train/enrollment/60-121082-0090.wav"
+    }
+  ],
+  "6000": [
+    {
+      "utt_id": "6000-55211-0039",
+      "path": "data/librimix_subset5000/train/enrollment/6000-55211-0039.wav"
+    },
+    {
+      "utt_id": "6000-86686-0016",
+      "path": "data/librimix_subset5000/train/enrollment/6000-86686-0016.wav"
+    },
+    {
+      "utt_id": "6000-86686-0009",
+      "path": "data/librimix_subset5000/train/enrollment/6000-86686-0009.wav"
+    }
+  ],
+  "6019": [
+    {
+      "utt_id": "6019-3185-0038",
+      "path": "data/librimix_subset5000/train/enrollment/6019-3185-0038.wav"
+    },
+    {
+      "utt_id": "6019-3185-0037",
+      "path": "data/librimix_subset5000/train/enrollment/6019-3185-0037.wav"
+    },
+    {
+      "utt_id": "6019-3185-0042",
+      "path": "data/librimix_subset5000/train/enrollment/6019-3185-0042.wav"
+    }
+  ],
+  "6064": [
+    {
+      "utt_id": "6064-56165-0009",
+      "path": "data/librimix_subset5000/train/enrollment/6064-56165-0009.wav"
+    },
+    {
+      "utt_id": "6064-56168-0006",
+      "path": "data/librimix_subset5000/train/enrollment/6064-56168-0006.wav"
+    },
+    {
+      "utt_id": "6064-56165-0027",
+      "path": "data/librimix_subset5000/train/enrollment/6064-56165-0027.wav"
+    }
+  ],
+  "6078": [
+    {
+      "utt_id": "6078-54013-0038",
+      "path": "data/librimix_subset5000/train/enrollment/6078-54013-0038.wav"
+    },
+    {
+      "utt_id": "6078-54007-0031",
+      "path": "data/librimix_subset5000/train/enrollment/6078-54007-0031.wav"
+    },
+    {
+      "utt_id": "6078-54007-0035",
+      "path": "data/librimix_subset5000/train/enrollment/6078-54007-0035.wav"
+    }
+  ],
+  "6081": [
+    {
+      "utt_id": "6081-41997-0037",
+      "path": "data/librimix_subset5000/train/enrollment/6081-41997-0037.wav"
+    },
+    {
+      "utt_id": "6081-42010-0036",
+      "path": "data/librimix_subset5000/train/enrollment/6081-42010-0036.wav"
+    },
+    {
+      "utt_id": "6081-42010-0026",
+      "path": "data/librimix_subset5000/train/enrollment/6081-42010-0026.wav"
+    }
+  ],
+  "6147": [
+    {
+      "utt_id": "6147-34606-0007",
+      "path": "data/librimix_subset5000/train/enrollment/6147-34606-0007.wav"
+    },
+    {
+      "utt_id": "6147-34607-0000",
+      "path": "data/librimix_subset5000/train/enrollment/6147-34607-0000.wav"
+    },
+    {
+      "utt_id": "6147-34606-0027",
+      "path": "data/librimix_subset5000/train/enrollment/6147-34606-0027.wav"
+    }
+  ],
+  "6181": [
+    {
+      "utt_id": "6181-216552-0070",
+      "path": "data/librimix_subset5000/train/enrollment/6181-216552-0070.wav"
+    },
+    {
+      "utt_id": "6181-216552-0045",
+      "path": "data/librimix_subset5000/train/enrollment/6181-216552-0045.wav"
+    },
+    {
+      "utt_id": "6181-216552-0048",
+      "path": "data/librimix_subset5000/train/enrollment/6181-216552-0048.wav"
+    }
+  ],
+  "6209": [
+    {
+      "utt_id": "6209-34601-0035",
+      "path": "data/librimix_subset5000/train/enrollment/6209-34601-0035.wav"
+    },
+    {
+      "utt_id": "6209-34600-0028",
+      "path": "data/librimix_subset5000/train/enrollment/6209-34600-0028.wav"
+    },
+    {
+      "utt_id": "6209-34600-0004",
+      "path": "data/librimix_subset5000/train/enrollment/6209-34600-0004.wav"
+    }
+  ],
+  "625": [
+    {
+      "utt_id": "625-132112-0012",
+      "path": "data/librimix_subset5000/train/enrollment/625-132112-0012.wav"
+    },
+    {
+      "utt_id": "625-132118-0041",
+      "path": "data/librimix_subset5000/train/enrollment/625-132118-0041.wav"
+    },
+    {
+      "utt_id": "625-132112-0028",
+      "path": "data/librimix_subset5000/train/enrollment/625-132112-0028.wav"
+    }
+  ],
+  "6272": [
+    {
+      "utt_id": "6272-70171-0006",
+      "path": "data/librimix_subset5000/train/enrollment/6272-70171-0006.wav"
+    },
+    {
+      "utt_id": "6272-70168-0010",
+      "path": "data/librimix_subset5000/train/enrollment/6272-70168-0010.wav"
+    },
+    {
+      "utt_id": "6272-70168-0020",
+      "path": "data/librimix_subset5000/train/enrollment/6272-70168-0020.wav"
+    }
+  ],
+  "6367": [
+    {
+      "utt_id": "6367-74004-0037",
+      "path": "data/librimix_subset5000/train/enrollment/6367-74004-0037.wav"
+    },
+    {
+      "utt_id": "6367-74004-0035",
+      "path": "data/librimix_subset5000/train/enrollment/6367-74004-0035.wav"
+    },
+    {
+      "utt_id": "6367-74004-0015",
+      "path": "data/librimix_subset5000/train/enrollment/6367-74004-0015.wav"
+    }
+  ],
+  "6385": [
+    {
+      "utt_id": "6385-34669-0011",
+      "path": "data/librimix_subset5000/train/enrollment/6385-34669-0011.wav"
+    },
+    {
+      "utt_id": "6385-220959-0032",
+      "path": "data/librimix_subset5000/train/enrollment/6385-220959-0032.wav"
+    },
+    {
+      "utt_id": "6385-220959-0027",
+      "path": "data/librimix_subset5000/train/enrollment/6385-220959-0027.wav"
+    }
+  ],
+  "6415": [
+    {
+      "utt_id": "6415-111615-0026",
+      "path": "data/librimix_subset5000/train/enrollment/6415-111615-0026.wav"
+    },
+    {
+      "utt_id": "6415-111615-0024",
+      "path": "data/librimix_subset5000/train/enrollment/6415-111615-0024.wav"
+    },
+    {
+      "utt_id": "6415-100596-0026",
+      "path": "data/librimix_subset5000/train/enrollment/6415-100596-0026.wav"
+    }
+  ],
+  "6437": [
+    {
+      "utt_id": "6437-66172-0033",
+      "path": "data/librimix_subset5000/train/enrollment/6437-66172-0033.wav"
+    },
+    {
+      "utt_id": "6437-66172-0006",
+      "path": "data/librimix_subset5000/train/enrollment/6437-66172-0006.wav"
+    },
+    {
+      "utt_id": "6437-66173-0040",
+      "path": "data/librimix_subset5000/train/enrollment/6437-66173-0040.wav"
+    }
+  ],
+  "6454": [
+    {
+      "utt_id": "6454-93938-0021",
+      "path": "data/librimix_subset5000/train/enrollment/6454-93938-0021.wav"
+    },
+    {
+      "utt_id": "6454-107462-0026",
+      "path": "data/librimix_subset5000/train/enrollment/6454-107462-0026.wav"
+    },
+    {
+      "utt_id": "6454-107462-0000",
+      "path": "data/librimix_subset5000/train/enrollment/6454-107462-0000.wav"
+    }
+  ],
+  "6476": [
+    {
+      "utt_id": "6476-96661-0022",
+      "path": "data/librimix_subset5000/train/enrollment/6476-96661-0022.wav"
+    },
+    {
+      "utt_id": "6476-57446-0018",
+      "path": "data/librimix_subset5000/train/enrollment/6476-57446-0018.wav"
+    },
+    {
+      "utt_id": "6476-96661-0003",
+      "path": "data/librimix_subset5000/train/enrollment/6476-96661-0003.wav"
+    }
+  ],
+  "6529": [
+    {
+      "utt_id": "6529-62556-0039",
+      "path": "data/librimix_subset5000/train/enrollment/6529-62556-0039.wav"
+    },
+    {
+      "utt_id": "6529-62556-0034",
+      "path": "data/librimix_subset5000/train/enrollment/6529-62556-0034.wav"
+    },
+    {
+      "utt_id": "6529-62556-0036",
+      "path": "data/librimix_subset5000/train/enrollment/6529-62556-0036.wav"
+    }
+  ],
+  "6531": [
+    {
+      "utt_id": "6531-61334-0097",
+      "path": "data/librimix_subset5000/train/enrollment/6531-61334-0097.wav"
+    },
+    {
+      "utt_id": "6531-61334-0004",
+      "path": "data/librimix_subset5000/train/enrollment/6531-61334-0004.wav"
+    },
+    {
+      "utt_id": "6531-61334-0043",
+      "path": "data/librimix_subset5000/train/enrollment/6531-61334-0043.wav"
+    }
+  ],
+  "6563": [
+    {
+      "utt_id": "6563-285357-0014",
+      "path": "data/librimix_subset5000/train/enrollment/6563-285357-0014.wav"
+    },
+    {
+      "utt_id": "6563-285357-0041",
+      "path": "data/librimix_subset5000/train/enrollment/6563-285357-0041.wav"
+    },
+    {
+      "utt_id": "6563-63821-0038",
+      "path": "data/librimix_subset5000/train/enrollment/6563-63821-0038.wav"
+    }
+  ],
+  "669": [
+    {
+      "utt_id": "669-129074-0013",
+      "path": "data/librimix_subset5000/train/enrollment/669-129074-0013.wav"
+    },
+    {
+      "utt_id": "669-129061-0013",
+      "path": "data/librimix_subset5000/train/enrollment/669-129061-0013.wav"
+    },
+    {
+      "utt_id": "669-129061-0024",
+      "path": "data/librimix_subset5000/train/enrollment/669-129061-0024.wav"
+    }
+  ],
+  "6818": [
+    {
+      "utt_id": "6818-68772-0018",
+      "path": "data/librimix_subset5000/train/enrollment/6818-68772-0018.wav"
+    },
+    {
+      "utt_id": "6818-76332-0017",
+      "path": "data/librimix_subset5000/train/enrollment/6818-76332-0017.wav"
+    },
+    {
+      "utt_id": "6818-68772-0039",
+      "path": "data/librimix_subset5000/train/enrollment/6818-68772-0039.wav"
+    }
+  ],
+  "6836": [
+    {
+      "utt_id": "6836-76549-0030",
+      "path": "data/librimix_subset5000/train/enrollment/6836-76549-0030.wav"
+    },
+    {
+      "utt_id": "6836-61803-0003",
+      "path": "data/librimix_subset5000/train/enrollment/6836-61803-0003.wav"
+    },
+    {
+      "utt_id": "6836-61803-0009",
+      "path": "data/librimix_subset5000/train/enrollment/6836-61803-0009.wav"
+    }
+  ],
+  "6848": [
+    {
+      "utt_id": "6848-252323-0021",
+      "path": "data/librimix_subset5000/train/enrollment/6848-252323-0021.wav"
+    },
+    {
+      "utt_id": "6848-252322-0002",
+      "path": "data/librimix_subset5000/train/enrollment/6848-252322-0002.wav"
+    },
+    {
+      "utt_id": "6848-252322-0010",
+      "path": "data/librimix_subset5000/train/enrollment/6848-252322-0010.wav"
+    }
+  ],
+  "6880": [
+    {
+      "utt_id": "6880-216547-0067",
+      "path": "data/librimix_subset5000/train/enrollment/6880-216547-0067.wav"
+    },
+    {
+      "utt_id": "6880-216547-0004",
+      "path": "data/librimix_subset5000/train/enrollment/6880-216547-0004.wav"
+    },
+    {
+      "utt_id": "6880-216547-0006",
+      "path": "data/librimix_subset5000/train/enrollment/6880-216547-0006.wav"
+    }
+  ],
+  "6925": [
+    {
+      "utt_id": "6925-80680-0006",
+      "path": "data/librimix_subset5000/train/enrollment/6925-80680-0006.wav"
+    },
+    {
+      "utt_id": "6925-80680-0028",
+      "path": "data/librimix_subset5000/train/enrollment/6925-80680-0028.wav"
+    },
+    {
+      "utt_id": "6925-80680-0078",
+      "path": "data/librimix_subset5000/train/enrollment/6925-80680-0078.wav"
+    }
+  ],
+  "696": [
+    {
+      "utt_id": "696-93314-0059",
+      "path": "data/librimix_subset5000/train/enrollment/696-93314-0059.wav"
+    },
+    {
+      "utt_id": "696-93314-0017",
+      "path": "data/librimix_subset5000/train/enrollment/696-93314-0017.wav"
+    },
+    {
+      "utt_id": "696-92939-0029",
+      "path": "data/librimix_subset5000/train/enrollment/696-92939-0029.wav"
+    }
+  ],
+  "7059": [
+    {
+      "utt_id": "7059-77900-0003",
+      "path": "data/librimix_subset5000/train/enrollment/7059-77900-0003.wav"
+    },
+    {
+      "utt_id": "7059-88364-0007",
+      "path": "data/librimix_subset5000/train/enrollment/7059-88364-0007.wav"
+    },
+    {
+      "utt_id": "7059-77900-0029",
+      "path": "data/librimix_subset5000/train/enrollment/7059-77900-0029.wav"
+    }
+  ],
+  "7067": [
+    {
+      "utt_id": "7067-76048-0025",
+      "path": "data/librimix_subset5000/train/enrollment/7067-76048-0025.wav"
+    },
+    {
+      "utt_id": "7067-76047-0012",
+      "path": "data/librimix_subset5000/train/enrollment/7067-76047-0012.wav"
+    },
+    {
+      "utt_id": "7067-76048-0049",
+      "path": "data/librimix_subset5000/train/enrollment/7067-76048-0049.wav"
+    }
+  ],
+  "7078": [
+    {
+      "utt_id": "7078-271888-0074",
+      "path": "data/librimix_subset5000/train/enrollment/7078-271888-0074.wav"
+    },
+    {
+      "utt_id": "7078-271888-0062",
+      "path": "data/librimix_subset5000/train/enrollment/7078-271888-0062.wav"
+    },
+    {
+      "utt_id": "7078-271888-0054",
+      "path": "data/librimix_subset5000/train/enrollment/7078-271888-0054.wav"
+    }
+  ],
+  "7113": [
+    {
+      "utt_id": "7113-86041-0072",
+      "path": "data/librimix_subset5000/train/enrollment/7113-86041-0072.wav"
+    },
+    {
+      "utt_id": "7113-86041-0057",
+      "path": "data/librimix_subset5000/train/enrollment/7113-86041-0057.wav"
+    },
+    {
+      "utt_id": "7113-86041-0099",
+      "path": "data/librimix_subset5000/train/enrollment/7113-86041-0099.wav"
+    }
+  ],
+  "7148": [
+    {
+      "utt_id": "7148-59157-0021",
+      "path": "data/librimix_subset5000/train/enrollment/7148-59157-0021.wav"
+    },
+    {
+      "utt_id": "7148-7763-0002",
+      "path": "data/librimix_subset5000/train/enrollment/7148-7763-0002.wav"
+    },
+    {
+      "utt_id": "7148-82991-0028",
+      "path": "data/librimix_subset5000/train/enrollment/7148-82991-0028.wav"
+    }
+  ],
+  "7178": [
+    {
+      "utt_id": "7178-34644-0060",
+      "path": "data/librimix_subset5000/train/enrollment/7178-34644-0060.wav"
+    },
+    {
+      "utt_id": "7178-34644-0041",
+      "path": "data/librimix_subset5000/train/enrollment/7178-34644-0041.wav"
+    },
+    {
+      "utt_id": "7178-34645-0025",
+      "path": "data/librimix_subset5000/train/enrollment/7178-34645-0025.wav"
+    }
+  ],
+  "7190": [
+    {
+      "utt_id": "7190-90542-0064",
+      "path": "data/librimix_subset5000/train/enrollment/7190-90542-0064.wav"
+    },
+    {
+      "utt_id": "7190-90543-0041",
+      "path": "data/librimix_subset5000/train/enrollment/7190-90543-0041.wav"
+    },
+    {
+      "utt_id": "7190-90542-0055",
+      "path": "data/librimix_subset5000/train/enrollment/7190-90542-0055.wav"
+    }
+  ],
+  "7226": [
+    {
+      "utt_id": "7226-86965-0028",
+      "path": "data/librimix_subset5000/train/enrollment/7226-86965-0028.wav"
+    },
+    {
+      "utt_id": "7226-86965-0041",
+      "path": "data/librimix_subset5000/train/enrollment/7226-86965-0041.wav"
+    },
+    {
+      "utt_id": "7226-86964-0045",
+      "path": "data/librimix_subset5000/train/enrollment/7226-86964-0045.wav"
+    }
+  ],
+  "7264": [
+    {
+      "utt_id": "7264-92314-0024",
+      "path": "data/librimix_subset5000/train/enrollment/7264-92314-0024.wav"
+    },
+    {
+      "utt_id": "7264-92310-0002",
+      "path": "data/librimix_subset5000/train/enrollment/7264-92310-0002.wav"
+    },
+    {
+      "utt_id": "7264-92316-0023",
+      "path": "data/librimix_subset5000/train/enrollment/7264-92316-0023.wav"
+    }
+  ],
+  "7278": [
+    {
+      "utt_id": "7278-104730-0026",
+      "path": "data/librimix_subset5000/train/enrollment/7278-104730-0026.wav"
+    },
+    {
+      "utt_id": "7278-104730-0041",
+      "path": "data/librimix_subset5000/train/enrollment/7278-104730-0041.wav"
+    },
+    {
+      "utt_id": "7278-246956-0023",
+      "path": "data/librimix_subset5000/train/enrollment/7278-246956-0023.wav"
+    }
+  ],
+  "730": [
+    {
+      "utt_id": "730-358-0048",
+      "path": "data/librimix_subset5000/train/enrollment/730-358-0048.wav"
+    },
+    {
+      "utt_id": "730-358-0051",
+      "path": "data/librimix_subset5000/train/enrollment/730-358-0051.wav"
+    },
+    {
+      "utt_id": "730-359-0037",
+      "path": "data/librimix_subset5000/train/enrollment/730-359-0037.wav"
+    }
+  ],
+  "7302": [
+    {
+      "utt_id": "7302-86815-0008",
+      "path": "data/librimix_subset5000/train/enrollment/7302-86815-0008.wav"
+    },
+    {
+      "utt_id": "7302-86815-0074",
+      "path": "data/librimix_subset5000/train/enrollment/7302-86815-0074.wav"
+    },
+    {
+      "utt_id": "7302-86814-0030",
+      "path": "data/librimix_subset5000/train/enrollment/7302-86814-0030.wav"
+    }
+  ],
+  "7312": [
+    {
+      "utt_id": "7312-92432-0015",
+      "path": "data/librimix_subset5000/train/enrollment/7312-92432-0015.wav"
+    },
+    {
+      "utt_id": "7312-92432-0004",
+      "path": "data/librimix_subset5000/train/enrollment/7312-92432-0004.wav"
+    },
+    {
+      "utt_id": "7312-92432-0013",
+      "path": "data/librimix_subset5000/train/enrollment/7312-92432-0013.wav"
+    }
+  ],
+  "7367": [
+    {
+      "utt_id": "7367-86737-0003",
+      "path": "data/librimix_subset5000/train/enrollment/7367-86737-0003.wav"
+    },
+    {
+      "utt_id": "7367-86737-0070",
+      "path": "data/librimix_subset5000/train/enrollment/7367-86737-0070.wav"
+    },
+    {
+      "utt_id": "7367-86737-0059",
+      "path": "data/librimix_subset5000/train/enrollment/7367-86737-0059.wav"
+    }
+  ],
+  "7402": [
+    {
+      "utt_id": "7402-90848-0044",
+      "path": "data/librimix_subset5000/train/enrollment/7402-90848-0044.wav"
+    },
+    {
+      "utt_id": "7402-59171-0022",
+      "path": "data/librimix_subset5000/train/enrollment/7402-59171-0022.wav"
+    },
+    {
+      "utt_id": "7402-90848-0060",
+      "path": "data/librimix_subset5000/train/enrollment/7402-90848-0060.wav"
+    }
+  ],
+  "7447": [
+    {
+      "utt_id": "7447-91186-0027",
+      "path": "data/librimix_subset5000/train/enrollment/7447-91186-0027.wav"
+    },
+    {
+      "utt_id": "7447-91186-0015",
+      "path": "data/librimix_subset5000/train/enrollment/7447-91186-0015.wav"
+    },
+    {
+      "utt_id": "7447-91187-0043",
+      "path": "data/librimix_subset5000/train/enrollment/7447-91187-0043.wav"
+    }
+  ],
+  "7505": [
+    {
+      "utt_id": "7505-258964-0002",
+      "path": "data/librimix_subset5000/train/enrollment/7505-258964-0002.wav"
+    },
+    {
+      "utt_id": "7505-258958-0025",
+      "path": "data/librimix_subset5000/train/enrollment/7505-258958-0025.wav"
+    },
+    {
+      "utt_id": "7505-258964-0024",
+      "path": "data/librimix_subset5000/train/enrollment/7505-258964-0024.wav"
+    }
+  ],
+  "7511": [
+    {
+      "utt_id": "7511-102420-0037",
+      "path": "data/librimix_subset5000/train/enrollment/7511-102420-0037.wav"
+    },
+    {
+      "utt_id": "7511-102419-0024",
+      "path": "data/librimix_subset5000/train/enrollment/7511-102419-0024.wav"
+    },
+    {
+      "utt_id": "7511-102420-0038",
+      "path": "data/librimix_subset5000/train/enrollment/7511-102420-0038.wav"
+    }
+  ],
+  "7517": [
+    {
+      "utt_id": "7517-100442-0017",
+      "path": "data/librimix_subset5000/train/enrollment/7517-100442-0017.wav"
+    },
+    {
+      "utt_id": "7517-100429-0005",
+      "path": "data/librimix_subset5000/train/enrollment/7517-100429-0005.wav"
+    },
+    {
+      "utt_id": "7517-100437-0007",
+      "path": "data/librimix_subset5000/train/enrollment/7517-100437-0007.wav"
+    }
+  ],
+  "7635": [
+    {
+      "utt_id": "7635-105409-0025",
+      "path": "data/librimix_subset5000/train/enrollment/7635-105409-0025.wav"
+    },
+    {
+      "utt_id": "7635-105409-0011",
+      "path": "data/librimix_subset5000/train/enrollment/7635-105409-0011.wav"
+    },
+    {
+      "utt_id": "7635-105661-0036",
+      "path": "data/librimix_subset5000/train/enrollment/7635-105661-0036.wav"
+    }
+  ],
+  "7780": [
+    {
+      "utt_id": "7780-274562-0104",
+      "path": "data/librimix_subset5000/train/enrollment/7780-274562-0104.wav"
+    },
+    {
+      "utt_id": "7780-274562-0076",
+      "path": "data/librimix_subset5000/train/enrollment/7780-274562-0076.wav"
+    },
+    {
+      "utt_id": "7780-274562-0032",
+      "path": "data/librimix_subset5000/train/enrollment/7780-274562-0032.wav"
+    }
+  ],
+  "7794": [
+    {
+      "utt_id": "7794-295947-0021",
+      "path": "data/librimix_subset5000/train/enrollment/7794-295947-0021.wav"
+    },
+    {
+      "utt_id": "7794-295947-0035",
+      "path": "data/librimix_subset5000/train/enrollment/7794-295947-0035.wav"
+    },
+    {
+      "utt_id": "7794-295948-0012",
+      "path": "data/librimix_subset5000/train/enrollment/7794-295948-0012.wav"
+    }
+  ],
+  "78": [
+    {
+      "utt_id": "78-368-0043",
+      "path": "data/librimix_subset5000/train/enrollment/78-368-0043.wav"
+    },
+    {
+      "utt_id": "78-368-0036",
+      "path": "data/librimix_subset5000/train/enrollment/78-368-0036.wav"
+    },
+    {
+      "utt_id": "78-369-0054",
+      "path": "data/librimix_subset5000/train/enrollment/78-369-0054.wav"
+    }
+  ],
+  "7800": [
+    {
+      "utt_id": "7800-283492-0019",
+      "path": "data/librimix_subset5000/train/enrollment/7800-283492-0019.wav"
+    },
+    {
+      "utt_id": "7800-283493-0005",
+      "path": "data/librimix_subset5000/train/enrollment/7800-283493-0005.wav"
+    },
+    {
+      "utt_id": "7800-283493-0027",
+      "path": "data/librimix_subset5000/train/enrollment/7800-283493-0027.wav"
+    }
+  ],
+  "7859": [
+    {
+      "utt_id": "7859-102518-0031",
+      "path": "data/librimix_subset5000/train/enrollment/7859-102518-0031.wav"
+    },
+    {
+      "utt_id": "7859-102518-0002",
+      "path": "data/librimix_subset5000/train/enrollment/7859-102518-0002.wav"
+    },
+    {
+      "utt_id": "7859-102519-0003",
+      "path": "data/librimix_subset5000/train/enrollment/7859-102519-0003.wav"
+    }
+  ],
+  "8014": [
+    {
+      "utt_id": "8014-112602-0022",
+      "path": "data/librimix_subset5000/train/enrollment/8014-112602-0022.wav"
+    },
+    {
+      "utt_id": "8014-112586-0015",
+      "path": "data/librimix_subset5000/train/enrollment/8014-112586-0015.wav"
+    },
+    {
+      "utt_id": "8014-112586-0012",
+      "path": "data/librimix_subset5000/train/enrollment/8014-112586-0012.wav"
+    }
+  ],
+  "8051": [
+    {
+      "utt_id": "8051-295385-0033",
+      "path": "data/librimix_subset5000/train/enrollment/8051-295385-0033.wav"
+    },
+    {
+      "utt_id": "8051-119902-0015",
+      "path": "data/librimix_subset5000/train/enrollment/8051-119902-0015.wav"
+    },
+    {
+      "utt_id": "8051-119902-0014",
+      "path": "data/librimix_subset5000/train/enrollment/8051-119902-0014.wav"
+    }
+  ],
+  "8063": [
+    {
+      "utt_id": "8063-274112-0004",
+      "path": "data/librimix_subset5000/train/enrollment/8063-274112-0004.wav"
+    },
+    {
+      "utt_id": "8063-274112-0010",
+      "path": "data/librimix_subset5000/train/enrollment/8063-274112-0010.wav"
+    },
+    {
+      "utt_id": "8063-274117-0017",
+      "path": "data/librimix_subset5000/train/enrollment/8063-274117-0017.wav"
+    }
+  ],
+  "8088": [
+    {
+      "utt_id": "8088-284756-0088",
+      "path": "data/librimix_subset5000/train/enrollment/8088-284756-0088.wav"
+    },
+    {
+      "utt_id": "8088-284756-0091",
+      "path": "data/librimix_subset5000/train/enrollment/8088-284756-0091.wav"
+    },
+    {
+      "utt_id": "8088-284756-0097",
+      "path": "data/librimix_subset5000/train/enrollment/8088-284756-0097.wav"
+    }
+  ],
+  "8095": [
+    {
+      "utt_id": "8095-274346-0005",
+      "path": "data/librimix_subset5000/train/enrollment/8095-274346-0005.wav"
+    },
+    {
+      "utt_id": "8095-274346-0020",
+      "path": "data/librimix_subset5000/train/enrollment/8095-274346-0020.wav"
+    },
+    {
+      "utt_id": "8095-274346-0022",
+      "path": "data/librimix_subset5000/train/enrollment/8095-274346-0022.wav"
+    }
+  ],
+  "8098": [
+    {
+      "utt_id": "8098-275181-0008",
+      "path": "data/librimix_subset5000/train/enrollment/8098-275181-0008.wav"
+    },
+    {
+      "utt_id": "8098-278252-0027",
+      "path": "data/librimix_subset5000/train/enrollment/8098-278252-0027.wav"
+    },
+    {
+      "utt_id": "8098-278252-0000",
+      "path": "data/librimix_subset5000/train/enrollment/8098-278252-0000.wav"
+    }
+  ],
+  "8108": [
+    {
+      "utt_id": "8108-280354-0000",
+      "path": "data/librimix_subset5000/train/enrollment/8108-280354-0000.wav"
+    },
+    {
+      "utt_id": "8108-274318-0040",
+      "path": "data/librimix_subset5000/train/enrollment/8108-274318-0040.wav"
+    },
+    {
+      "utt_id": "8108-274318-0033",
+      "path": "data/librimix_subset5000/train/enrollment/8108-274318-0033.wav"
+    }
+  ],
+  "8123": [
+    {
+      "utt_id": "8123-275193-0016",
+      "path": "data/librimix_subset5000/train/enrollment/8123-275193-0016.wav"
+    },
+    {
+      "utt_id": "8123-275216-0022",
+      "path": "data/librimix_subset5000/train/enrollment/8123-275216-0022.wav"
+    },
+    {
+      "utt_id": "8123-275193-0013",
+      "path": "data/librimix_subset5000/train/enrollment/8123-275193-0013.wav"
+    }
+  ],
+  "8226": [
+    {
+      "utt_id": "8226-274371-0032",
+      "path": "data/librimix_subset5000/train/enrollment/8226-274371-0032.wav"
+    },
+    {
+      "utt_id": "8226-274369-0019",
+      "path": "data/librimix_subset5000/train/enrollment/8226-274369-0019.wav"
+    },
+    {
+      "utt_id": "8226-274371-0024",
+      "path": "data/librimix_subset5000/train/enrollment/8226-274371-0024.wav"
+    }
+  ],
+  "8238": [
+    {
+      "utt_id": "8238-274553-0010",
+      "path": "data/librimix_subset5000/train/enrollment/8238-274553-0010.wav"
+    },
+    {
+      "utt_id": "8238-283452-0039",
+      "path": "data/librimix_subset5000/train/enrollment/8238-283452-0039.wav"
+    },
+    {
+      "utt_id": "8238-274553-0048",
+      "path": "data/librimix_subset5000/train/enrollment/8238-274553-0048.wav"
+    }
+  ],
+  "83": [
+    {
+      "utt_id": "83-11691-0032",
+      "path": "data/librimix_subset5000/train/enrollment/83-11691-0032.wav"
+    },
+    {
+      "utt_id": "83-9960-0034",
+      "path": "data/librimix_subset5000/train/enrollment/83-9960-0034.wav"
+    },
+    {
+      "utt_id": "83-11691-0021",
+      "path": "data/librimix_subset5000/train/enrollment/83-11691-0021.wav"
+    }
+  ],
+  "831": [
+    {
+      "utt_id": "831-130746-0000",
+      "path": "data/librimix_subset5000/train/enrollment/831-130746-0000.wav"
+    },
+    {
+      "utt_id": "831-130746-0060",
+      "path": "data/librimix_subset5000/train/enrollment/831-130746-0060.wav"
+    },
+    {
+      "utt_id": "831-130746-0034",
+      "path": "data/librimix_subset5000/train/enrollment/831-130746-0034.wav"
+    }
+  ],
+  "8312": [
+    {
+      "utt_id": "8312-279791-0019",
+      "path": "data/librimix_subset5000/train/enrollment/8312-279791-0019.wav"
+    },
+    {
+      "utt_id": "8312-279790-0005",
+      "path": "data/librimix_subset5000/train/enrollment/8312-279790-0005.wav"
+    },
+    {
+      "utt_id": "8312-279790-0025",
+      "path": "data/librimix_subset5000/train/enrollment/8312-279790-0025.wav"
+    }
+  ],
+  "8324": [
+    {
+      "utt_id": "8324-286681-0018",
+      "path": "data/librimix_subset5000/train/enrollment/8324-286681-0018.wav"
+    },
+    {
+      "utt_id": "8324-286681-0016",
+      "path": "data/librimix_subset5000/train/enrollment/8324-286681-0016.wav"
+    },
+    {
+      "utt_id": "8324-286682-0020",
+      "path": "data/librimix_subset5000/train/enrollment/8324-286682-0020.wav"
+    }
+  ],
+  "839": [
+    {
+      "utt_id": "839-130898-0082",
+      "path": "data/librimix_subset5000/train/enrollment/839-130898-0082.wav"
+    },
+    {
+      "utt_id": "839-130898-0034",
+      "path": "data/librimix_subset5000/train/enrollment/839-130898-0034.wav"
+    },
+    {
+      "utt_id": "839-130898-0087",
+      "path": "data/librimix_subset5000/train/enrollment/839-130898-0087.wav"
+    }
+  ],
+  "8419": [
+    {
+      "utt_id": "8419-293473-0008",
+      "path": "data/librimix_subset5000/train/enrollment/8419-293473-0008.wav"
+    },
+    {
+      "utt_id": "8419-293469-0006",
+      "path": "data/librimix_subset5000/train/enrollment/8419-293469-0006.wav"
+    },
+    {
+      "utt_id": "8419-293473-0003",
+      "path": "data/librimix_subset5000/train/enrollment/8419-293473-0003.wav"
+    }
+  ],
+  "8425": [
+    {
+      "utt_id": "8425-292520-0019",
+      "path": "data/librimix_subset5000/train/enrollment/8425-292520-0019.wav"
+    },
+    {
+      "utt_id": "8425-246962-0019",
+      "path": "data/librimix_subset5000/train/enrollment/8425-246962-0019.wav"
+    },
+    {
+      "utt_id": "8425-291444-0014",
+      "path": "data/librimix_subset5000/train/enrollment/8425-291444-0014.wav"
+    }
+  ],
+  "8465": [
+    {
+      "utt_id": "8465-246947-0020",
+      "path": "data/librimix_subset5000/train/enrollment/8465-246947-0020.wav"
+    },
+    {
+      "utt_id": "8465-246942-0004",
+      "path": "data/librimix_subset5000/train/enrollment/8465-246942-0004.wav"
+    },
+    {
+      "utt_id": "8465-246942-0007",
+      "path": "data/librimix_subset5000/train/enrollment/8465-246942-0007.wav"
+    }
+  ],
+  "8468": [
+    {
+      "utt_id": "8468-294887-0026",
+      "path": "data/librimix_subset5000/train/enrollment/8468-294887-0026.wav"
+    },
+    {
+      "utt_id": "8468-295198-0005",
+      "path": "data/librimix_subset5000/train/enrollment/8468-295198-0005.wav"
+    },
+    {
+      "utt_id": "8468-286673-0005",
+      "path": "data/librimix_subset5000/train/enrollment/8468-286673-0005.wav"
+    }
+  ],
+  "8580": [
+    {
+      "utt_id": "8580-287363-0014",
+      "path": "data/librimix_subset5000/train/enrollment/8580-287363-0014.wav"
+    },
+    {
+      "utt_id": "8580-287364-0004",
+      "path": "data/librimix_subset5000/train/enrollment/8580-287364-0004.wav"
+    },
+    {
+      "utt_id": "8580-287364-0018",
+      "path": "data/librimix_subset5000/train/enrollment/8580-287364-0018.wav"
+    }
+  ],
+  "8609": [
+    {
+      "utt_id": "8609-283227-0017",
+      "path": "data/librimix_subset5000/train/enrollment/8609-283227-0017.wav"
+    },
+    {
+      "utt_id": "8609-283227-0034",
+      "path": "data/librimix_subset5000/train/enrollment/8609-283227-0034.wav"
+    },
+    {
+      "utt_id": "8609-262281-0001",
+      "path": "data/librimix_subset5000/train/enrollment/8609-262281-0001.wav"
+    }
+  ],
+  "8629": [
+    {
+      "utt_id": "8629-261139-0011",
+      "path": "data/librimix_subset5000/train/enrollment/8629-261139-0011.wav"
+    },
+    {
+      "utt_id": "8629-261139-0065",
+      "path": "data/librimix_subset5000/train/enrollment/8629-261139-0065.wav"
+    },
+    {
+      "utt_id": "8629-261139-0074",
+      "path": "data/librimix_subset5000/train/enrollment/8629-261139-0074.wav"
+    }
+  ],
+  "8630": [
+    {
+      "utt_id": "8630-305212-0038",
+      "path": "data/librimix_subset5000/train/enrollment/8630-305212-0038.wav"
+    },
+    {
+      "utt_id": "8630-305212-0031",
+      "path": "data/librimix_subset5000/train/enrollment/8630-305212-0031.wav"
+    },
+    {
+      "utt_id": "8630-305213-0039",
+      "path": "data/librimix_subset5000/train/enrollment/8630-305213-0039.wav"
+    }
+  ],
+  "87": [
+    {
+      "utt_id": "87-121553-0068",
+      "path": "data/librimix_subset5000/train/enrollment/87-121553-0068.wav"
+    },
+    {
+      "utt_id": "87-121553-0008",
+      "path": "data/librimix_subset5000/train/enrollment/87-121553-0008.wav"
+    },
+    {
+      "utt_id": "87-121553-0093",
+      "path": "data/librimix_subset5000/train/enrollment/87-121553-0093.wav"
+    }
+  ],
+  "8747": [
+    {
+      "utt_id": "8747-293952-0011",
+      "path": "data/librimix_subset5000/train/enrollment/8747-293952-0011.wav"
+    },
+    {
+      "utt_id": "8747-293952-0044",
+      "path": "data/librimix_subset5000/train/enrollment/8747-293952-0044.wav"
+    },
+    {
+      "utt_id": "8747-293952-0058",
+      "path": "data/librimix_subset5000/train/enrollment/8747-293952-0058.wav"
+    }
+  ],
+  "8770": [
+    {
+      "utt_id": "8770-295465-0000",
+      "path": "data/librimix_subset5000/train/enrollment/8770-295465-0000.wav"
+    },
+    {
+      "utt_id": "8770-295465-0002",
+      "path": "data/librimix_subset5000/train/enrollment/8770-295465-0002.wav"
+    },
+    {
+      "utt_id": "8770-295462-0024",
+      "path": "data/librimix_subset5000/train/enrollment/8770-295462-0024.wav"
+    }
+  ],
+  "8797": [
+    {
+      "utt_id": "8797-294123-0023",
+      "path": "data/librimix_subset5000/train/enrollment/8797-294123-0023.wav"
+    },
+    {
+      "utt_id": "8797-294123-0032",
+      "path": "data/librimix_subset5000/train/enrollment/8797-294123-0032.wav"
+    },
+    {
+      "utt_id": "8797-294123-0013",
+      "path": "data/librimix_subset5000/train/enrollment/8797-294123-0013.wav"
+    }
+  ],
+  "8838": [
+    {
+      "utt_id": "8838-298545-0036",
+      "path": "data/librimix_subset5000/train/enrollment/8838-298545-0036.wav"
+    },
+    {
+      "utt_id": "8838-298546-0051",
+      "path": "data/librimix_subset5000/train/enrollment/8838-298546-0051.wav"
+    },
+    {
+      "utt_id": "8838-298545-0023",
+      "path": "data/librimix_subset5000/train/enrollment/8838-298545-0023.wav"
+    }
+  ],
+  "887": [
+    {
+      "utt_id": "887-123291-0042",
+      "path": "data/librimix_subset5000/train/enrollment/887-123291-0042.wav"
+    },
+    {
+      "utt_id": "887-123289-0027",
+      "path": "data/librimix_subset5000/train/enrollment/887-123289-0027.wav"
+    },
+    {
+      "utt_id": "887-123290-0022",
+      "path": "data/librimix_subset5000/train/enrollment/887-123290-0022.wav"
+    }
+  ],
+  "89": [
+    {
+      "utt_id": "89-218-0035",
+      "path": "data/librimix_subset5000/train/enrollment/89-218-0035.wav"
+    },
+    {
+      "utt_id": "89-219-0017",
+      "path": "data/librimix_subset5000/train/enrollment/89-219-0017.wav"
+    },
+    {
+      "utt_id": "89-218-0020",
+      "path": "data/librimix_subset5000/train/enrollment/89-218-0020.wav"
+    }
+  ],
+  "8975": [
+    {
+      "utt_id": "8975-270782-0082",
+      "path": "data/librimix_subset5000/train/enrollment/8975-270782-0082.wav"
+    },
+    {
+      "utt_id": "8975-270782-0058",
+      "path": "data/librimix_subset5000/train/enrollment/8975-270782-0058.wav"
+    },
+    {
+      "utt_id": "8975-270782-0014",
+      "path": "data/librimix_subset5000/train/enrollment/8975-270782-0014.wav"
+    }
+  ],
+  "909": [
+    {
+      "utt_id": "909-131044-0018",
+      "path": "data/librimix_subset5000/train/enrollment/909-131044-0018.wav"
+    },
+    {
+      "utt_id": "909-131041-0007",
+      "path": "data/librimix_subset5000/train/enrollment/909-131041-0007.wav"
+    },
+    {
+      "utt_id": "909-131041-0012",
+      "path": "data/librimix_subset5000/train/enrollment/909-131041-0012.wav"
+    }
+  ],
+  "911": [
+    {
+      "utt_id": "911-128684-0001",
+      "path": "data/librimix_subset5000/train/enrollment/911-128684-0001.wav"
+    },
+    {
+      "utt_id": "911-128684-0029",
+      "path": "data/librimix_subset5000/train/enrollment/911-128684-0029.wav"
+    },
+    {
+      "utt_id": "911-128684-0044",
+      "path": "data/librimix_subset5000/train/enrollment/911-128684-0044.wav"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "scope": "Three worst regressions only; untouched official process_tse_row/Extractor, CPU, same seeded enrollment. No streaming, training policy, CPU-embedding injection, or EC2 use.",
+  "official_function_sha256": "78dfd71a9529100a4926866cbf1ee11e70dd9b7a7daaa2762f8b2ff90e18d395",
+  "script_sha256": "8ac87e946938c3f44aaf8280c1b1eae7436ddfab8a18f823f5c2917f68da7ca5",
+  "trials": [
+    {
+      "trial_id": "dev100_082",
+      "source_transcript_matches_activity_annotations": true,
+      "official_extracted_errors": 98,
+      "our_extracted_errors": 98,
+      "mixture_errors": 16,
+      "reference_words": 103,
+      "official_raw_transcript": "UM YES PERFECTING CERTAIN THINGS AND WE DON'T HAVE TO CONTROL YEAH YEAH",
+      "our_raw_transcript": "UM YES PERFECTING CERTAIN THINGS AND WE DON'T HAVE TO CONTROL YEAH YEAH",
+      "transcripts_identical": true,
+      "pcm16_waveform_max_absolute_difference": 6.103515625e-05,
+      "waveform_snr_db": 82.65178148091648,
+      "output_sha256": "75680c7191a6a61da7d00c06aa02e18c7e342d07f7c85f296c70e3635246f49e",
+      "seconds": 12.924599874997512
+    },
+    {
+      "trial_id": "dev100_093",
+      "source_transcript_matches_activity_annotations": true,
+      "official_extracted_errors": 93,
+      "our_extracted_errors": 93,
+      "mixture_errors": 30,
+      "reference_words": 94,
+      "official_raw_transcript": "I",
+      "our_raw_transcript": "I",
+      "transcripts_identical": true,
+      "pcm16_waveform_max_absolute_difference": 3.0517578125e-05,
+      "waveform_snr_db": 87.61947770844799,
+      "output_sha256": "e81d78abd92393ba882f2edf2abdedbd59d5b3572ff3791c7aca7c3ab733a6c7",
+      "seconds": 11.79717866703868
+    },
+    {
+      "trial_id": "dev100_051",
+      "source_transcript_matches_activity_annotations": true,
+      "official_extracted_errors": 72,
+      "our_extracted_errors": 72,
+      "mixture_errors": 23,
+      "reference_words": 77,
+      "official_raw_transcript": "UM PUT IT INTO A CLOTHED BUT AGAIN",
+      "our_raw_transcript": "UM PUT IT INTO A CLOTHED BUT AGAIN",
+      "transcripts_identical": true,
+      "pcm16_waveform_max_absolute_difference": 3.0517578125e-05,
+      "waveform_snr_db": 90.33403166460263,
+      "output_sha256": "5b87063040219263581c17ffceb153c1e2d8af4f71666ddfc9c9f29805b46db9",
+      "seconds": 7.738827291876078
+    }
+  ]
+}

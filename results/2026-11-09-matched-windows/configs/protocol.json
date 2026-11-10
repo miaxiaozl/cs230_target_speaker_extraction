@@ -1,0 +1,32 @@
+{
+  "id": "matched-windows-20261109-v1",
+  "initial_checkpoint_sha256": {
+    "config.yaml": "80820eb78de6639160f7124d09cbacbc8397e321d8075721e89edb7cec50a0fa",
+    "avg_model.pt": "42b73219eefefcbba4b5da0dcb89dce292359c9f93b1a951c7b6d196da2155b3"
+  },
+  "data_protocol_sha256": "439010b239cef790bc466b0b264727e0046e093e80779c19f0b06f92f67e90af",
+  "updates_per_epoch": 256,
+  "epochs": 2,
+  "total_updates": 512,
+  "validation_mixtures": 500,
+  "validation_seed": 1701,
+  "training_epoch_seed": "4200+epoch",
+  "batch_size_mixtures": 1,
+  "target_examples_per_batch": 2,
+  "train_crop_samples": 48000,
+  "initial_lr": 0.0001,
+  "final_lr": 5e-05,
+  "gradient_clip": 5.0,
+  "loss": "mean negative SI-SDR, available output prefix",
+  "encoder_policy": "frozen parameters and BatchNorm statistics",
+  "only_experiment_variable": "symmetric active analysis/synthesis window:512 vs256; FFT512/hop128 fixed",
+  "retention": "Final resumable checkpoint retained for each arm; intermediate checkpoints copied locally and hash-verified before removing only those new remote intermediates",
+  "test_split_used": false,
+  "real_t_training_used": false,
+  "configs_sha256": {
+    "short16_first.yaml": "317eb1ee255c224c1ea1b7c9191c02543703e8093470d8d26c4926395933eef3",
+    "original32_resume.yaml": "20b255e49d6b0b697cc375f0af66cb00f35fa13cab5dcbd3ee9cd445cae4364a",
+    "original32_first.yaml": "fcc249865ac031fae84d950bfe66f856bcc4284f80ea51044a21f584c93fc14b",
+    "short16_resume.yaml": "881392497ce3c2044532ca4a8def4b8394ba439bbb1913374dea49b6e17aea04"
+  }
+}

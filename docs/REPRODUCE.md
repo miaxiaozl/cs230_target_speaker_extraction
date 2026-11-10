@@ -233,3 +233,52 @@ frontend or distillation is included yet. A warm-started original-window
 training/save/resume smoke check passed on CUDA; full benchmark training is pending.
 Original-window stateful streaming
 is implemented and validated as described in section 6.
+
+## Expanded evaluation and training data
+
+For the frozen 100-mixture evaluation and CPU/CUDA scoring protocol, see
+[DEV100_EVALUATION.md](DEV100_EVALUATION.md). For the larger Libri2Mix subset,
+checksum-verified sources, leakage checks, and the prepared one-GPU fine-tuning
+configuration, see [LIBRIMIX_DATA.md](LIBRIMIX_DATA.md). The data are prepared;
+no larger training run or latency–quality experiment is implied.
+
+## Full multilingual DEV TER
+
+See [FULL_DEV_REPRODUCTION.md](FULL_DEV_REPRODUCTION.md) for all 1,991 official
+DEV pairs, published input hashes, English/Mandarin ASR setup, native extraction,
+continuous corpus-wise RNG, and independent final auditing. The completed
+[November 9 result](../results/2026-11-09-full-dev/README.md) is **0.69984 TER**
+against a published **0.705**, a close approximate reproduction with the
+remaining mismatch explicitly unresolved. This is evaluation of released
+weights, not training reproduction or a latency–quality experiment.
+
+## Matched fixed-FFT window adaptation
+
+[MATCHED_WINDOW_PILOTS.md](MATCHED_WINDOW_PILOTS.md) documents independent active
+window configuration, prefix-aligned full-utterance loss, frontend-aware
+checkpoint restoration/inference and all four pilot launch commands. The
+[completed results](../results/2026-11-09-matched-windows/README.md) compare 512
+matched updates for 32 ms and 16 ms windows, with full validation and trained
+streaming checks. These are preliminary adaptation results; no adapted REAL-T
+WER or converged training is implied.
+
+## Lower learning rate, same original window
+
+[LOWER_LR_PILOT.md](LOWER_LR_PILOT.md) specifies a fresh original-checkpoint
+warm-start with exactly the prior original-window data/seeds/budget and a
+tenfold lower schedule, 1e-5→5e-6. The completed
+[comparison and full audit](../results/2026-11-09-lower-lr/README.md) score
+8.70 dB after 512 updates versus 8.07 dB for the prior schedule and 8.65 dB
+for the unchanged reference. Only the original-window LR was changed.
+
+## Four-checkpoint real-speech comparison
+
+[REAL_T_CHECKPOINT_COMPARISON.md](REAL_T_CHECKPOINT_COMPARISON.md) runs and
+audits the released checkpoint and all three final 512-update adaptations on
+the same frozen 100-mixture English AMI panel. Word-weighted WER is 61.58%,
+63.64%, 57.23% and 60.75% for released32, original32, short16 and lower-LR
+original32 respectively. The short-window gain is concentrated in one meeting
+family; the other three get worse. Every saved output and score passes the
+AWS and local audits. [Results and limitations](../results/2026-11-09-real-t-checkpoints/README.md).
+This is offline-normalized ASR evaluation, not full DEV TER or measured total
+streaming latency. No new training was started for this comparison.

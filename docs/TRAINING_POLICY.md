@@ -48,8 +48,9 @@ separator parameter updates. All five integration assertions passed. Evidence:
 The current tiny-training worker additionally asserts that complete encoder
 state stays unchanged during each training epoch.
 
-The GPU was left stopped. The updated policy has not been rerun through CUDA
-training/save/resume. The completed November 8 CUDA check used the earlier
+The later [matched-window pilots](MATCHED_WINDOW_PILOTS.md) verify this policy
+through 512 CUDA updates per arm and fresh-process checkpoint resume; complete
+encoder state remains unchanged. The completed November 8 CUDA check used the earlier
 parameter-only freeze policy; its original results and hashes remain historical
 evidence rather than being relabeled as results of this change. To reproduce
 that historical run exactly, use commit

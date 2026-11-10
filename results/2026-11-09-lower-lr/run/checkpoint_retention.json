@@ -1,0 +1,18 @@
+{
+  "removed_remote_midpoint": "runs/lower_lr_original32_20261109/models/checkpoint_1.pt",
+  "sha256": "5571932ffa10d73cb70235c1d2d30bbe2d1f4167d609bb074bfa38e33d30b42f",
+  "local_archive": "runs/lower_lr_original32_20261109/models/checkpoint_1.pt",
+  "local_archive_sha256_verified": true,
+  "restore_guard_passed_before_training": true,
+  "resumed_updates_observed_at_cleanup": 64,
+  "explanation": "Exact immutable worker raises before training if any model/Adam/scheduler/scaler/frontend restoration check fails; native TRAIN64 log proves successful guarded restore and64optimizerupdates. Local archived midpoint retained; final resume report will be checked independently.",
+  "final_resume_checks_verified": true,
+  "final_resume_checks": {
+    "model_exact": true,
+    "optimizer_exact": true,
+    "scheduler_exact": true,
+    "scaler_exact": true,
+    "frontend_exact": true
+  },
+  "final_checkpoint_sha256": "5a19781dcfa2805f70fb0bc6cacff00d604d22376de03a5f0a90a9732d77fe43"
+}

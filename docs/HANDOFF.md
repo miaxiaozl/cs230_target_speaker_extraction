@@ -2,15 +2,130 @@
 
 ## Current outcome
 
-The official pretrained causal baseline runs locally on an M2 MacBook Air
-(16 GB RAM). One English REAL-T DEV/AMI trial has been extracted, scored with
-the official English ASR/WER functions, and used in a future-dependency audit.
-Original-window stateful streaming and its validation are now implemented on
-this branch. The AWS T4 environment, GPU inference, and a 64-update
-training/save/resume smoke check also passed. This verifies implementation and
-basic training infrastructure. It is preliminary
-engineering progress, not a new research result or reproduction of the full
-published benchmark.
+The released causal baseline approximately reproduces full-DEV TER
+(0.69984 versus published 0.705). Three 512-update adaptation pilots and
+their validation/save/resume checks are complete. A shorter-window prototype
+reduces measured sample waiting, and the four-checkpoint real-speech comparison
+below now adds preliminary quality evidence. Current reports and final models
+are local and on the shared EC2. Code, configurations and compact reports are
+published in this repository; large data and checkpoints remain outside Git.
+Publication notes inside earlier experiment sections describe their original
+completion state.
+
+## Four-checkpoint REAL-T comparison — latest outcome
+
+On the same frozen 100 English AMI mixtures, word-weighted WER is **61.58%
+released32, 63.64% adapted32, 57.23% adapted16 and 60.75% lower-LR adapted32**.
+Every extracted condition was newly generated and scored; all 400 output
+hashes, edit counts and matched enrollment embeddings pass AWS and local
+auditing. The released control matches the earlier 100 audio files and
+transcripts exactly. Short-window restoration uses the frontend-aware loader.
+
+The short window has lower aggregate WER despite lower synthetic SI-SDR, but
+its gain is concentrated in EN2002: all three other meeting families get worse.
+Mean trial WER gains are smaller than word-weighted gains. This is a bounded,
+single-seed AMI pilot using offline output normalization, not proof of improved
+quality across real conversations or total streaming latency.
+[Report, tables and plot](../results/2026-11-09-real-t-checkpoints/README.md),
+[protocol and commands](REAL_T_CHECKPOINT_COMPARISON.md).
+
+The root disk and filesystem are now expanded to **150 GiB**, with about
+**74 GiB free** after evaluation. The separate 109 GiB instance-store space
+is temporary and erased on stop. No data, models or CUDA installations were
+removed. All GPU jobs are finished; the shared instance remains running and
+idle. Next training experiment: the missing short-window/lower-LR cell.
+Broader prespecified English-corpus and causal-gain evaluations are still needed.
+
+## Lower-LR original-window follow-up — previous synthetic validation test
+
+The original-window model was warm-started again from the released checkpoint
+with the same 512 updates, actual training batches, seeds and all 500 validation
+mixtures, reducing LR from **1e-4→5e-5** to **1e-5→5e-6**. Validation SI-SDR is
+**8.6515→8.6816→8.7033 dB** at updates 0/256/512. The previous fine-tune ended
+at 8.0684 dB. This is +0.6349 dB over the earlier adaptation, but only +0.0518 dB
+over the unchanged checkpoint; treat the latter as a small conditional gain.
+
+All 2,012 paired batches and encoder inputs match; initial scores are identical.
+Source hashes, fixed encoder state, exact fresh-process resume, Adam steps and
+actual tenfold saved-LR ratios pass. This supports using gentler adaptation for
+the original control on this protocol, not an optimal LR or improved real-world
+WER. The short-window lower-LR comparison remains untested.
+[Results/curves](../results/2026-11-09-lower-lr/README.md),
+[protocol and reproduction](LOWER_LR_PILOT.md).
+
+Final checkpoint: `runs/lower_lr_original32_20261109/models/checkpoint_2.pt`,
+local and on EC2. Midpoint archived locally; only the new remote copy was
+removed after verification/guarded resume. At that stage about **1.2 GiB**
+was free; the later storage expansion above resolves that constraint.
+No commits or pushes were made.
+
+## Matched window training — prior pilot
+
+The 16 ms active window is integrated into the project training entry point,
+with FFT512, all pretrained tensor shapes retained, explicit checkpoint frontend
+metadata and a guard against wrong-window resume. Both AWS pilots completed
+**512 updates** on identical batches from 497 distinct training mixtures.
+On all 500 prepared validation mixtures, SI-SDR is **8.65→8.07 dB** for the
+original 32 ms window and **-1.99→4.99 dB** for the 16 ms window. Short-window
+adaptation recovers 6.98 dB but remains 3.07 dB below the equally trained control.
+The original control regresses 0.58 dB; review the recipe before longer training.
+
+All actual batch and encoder-input-feature hashes match across windows. Both
+GPU runs keep encoder parameters/statistics fixed and restore model, Adam,
+scheduler, scaler and frontend exactly in fresh processes. Trained checkpoints
+also pass CPU raw streaming/whole-file parity and future-prefix checks. Sample
+waiting is 24–31.94 versus 8–15.94 ms, excluding compute/audio I/O. This is a
+single-seed synthetic-data pilot, not adapted REAL-T WER or convergence.
+[Full evidence and curves](../results/2026-11-09-matched-windows/README.md),
+[integration and reproduction](MATCHED_WINDOW_PILOTS.md).
+
+Code, documentation and compact results are local and on the shared EC2,
+**not committed or pushed**. Both final full checkpoints are retained at
+`runs/matched_windows_20261109/{original32,short16}/models/checkpoint_2.pt`.
+Midpoints are archived locally; only their verified remote copies were removed
+for space. Prepared data and historical files remain intact. The subsequent
+REAL-T comparison and resolved storage state are documented above. The
+production original-window streamer remains unchanged;
+the fixed-FFT prototype provides the validated short-window scheduler.
+
+## Full-DEV TER — unchanged checkpoint
+
+All **1,991 official DEV pairs** have now been evaluated with the unchanged
+causal checkpoint and native official extraction function. Mean trial TER is
+**0.69984**, versus the paper's **0.705**: close, but not an exact match at the
+reported precision. Both the full official evaluator and independent checks of
+all edit counts/audio hashes pass. The 0.516-percentage-point gap remains
+unexplained; no model improvement is claimed. CHiME6 is the weakest corpus at
+0.8483; full English mean trial WER is 0.7342 and Mandarin CER is 0.6394.
+[Results and evidence](../results/2026-11-09-full-dev/README.md),
+[reproduction protocol](FULL_DEV_REPRODUCTION.md).
+
+The full run uses native GPU enrollment and continuous corpus-wise RNG, unlike
+the fixed per-trial CPU-enrollment pilot. Its predictions can differ; on the
+same prior 100 pairs, token-weighted WER is 62.45% versus 61.58%. Multiple
+runtime choices differ, so the cause is not isolated. Historical pilot scores
+remain preserved. Later shorter-window adaptation is described above.
+
+Current additions and results are available locally and in the shared EC2
+checkout, **not yet committed or pushed**. The full job has finished and the
+GPU is idle. EC2 remains running, with approximately **1.2 GiB** root space
+free; review storage before larger training. The training audio remains intact.
+
+## Fixed-FFT frontend investigation — local only
+
+Keeping the FFT at 512 while shortening the active Hann window preserves all
+257 frequency bins, 32 bands and 948 full-checkpoint state entries. This avoids
+weight resizing/reinitialization; shrinking the FFT itself would change 160
+separator tensor shapes. A separate local prototype tests the framing and
+reuses the original streamer state machine without editing that streamer or
+the vendored model. [Investigation and timing details](FIXED_FFT_FEASIBILITY.md).
+
+For the 16 ms active window with 8 ms input pushes, measured sample waiting is
+8–15.9375 ms, versus 24–31.9375 ms for the original 32 ms window, excluding
+compute and audio I/O. The intermediate 24 ms window has an additional 4 ms
+input-push alignment penalty. These are frontend/streaming feasibility results;
+the subsequent adaptation results are described above. The probe, integration
+and documentation are available locally and on EC2, not committed/pushed.
 
 A prespecified 20-trial English DEV/AMI evaluation is now complete: corpus WER
 58.19% mixture → 56.29% extracted (490 → 474 errors / 842 reference words).
@@ -23,6 +138,37 @@ The original model code, checkpoint weights and supplied checkpoint
 configuration are unchanged. Our additions are environment specifications,
 download/run/scoring/audit scripts, a stateful streaming wrapper, provenance
 records and documentation.
+
+## Expanded evaluation and prepared training data — November 9
+
+The unchanged baseline has now been evaluated on 100 distinct English AMI DEV
+mixtures, retaining the original 20 pairings. Corpus WER was **63.84% → 61.58%**
+(2,939 → 2,835 errors / 4,604 words): 53 improved, 11 tied, 36 worsened.
+All original 20 transcripts and scores matched exactly on the T4. The additional
+80 alone scored 65.10% → 62.76%. This confirms an uneven, modest average benefit;
+it does not fix the failures or establish a latency–quality result. Only four
+meeting families are represented; EN2002 worsens slightly in aggregate.
+[Protocol](DEV100_EVALUATION.md), [scores and breakdowns](../results/2026-11-09-dev100/README.md).
+
+A larger clean Libri2Mix subset is prepared and checked on the shared EC2:
+**5,000 train / 500 dev / 500 reserved test mixtures**, 251/40/40 speakers,
+zero cross-split speaker/source overlap, and enrollment utterances excluded
+from all selected mixture sources. Nine actual loader/collate batches passed
+shape, finiteness and target-sum checks. Training uses random enrollment pools
+and three-second crops; opt-in dev validation uses full utterances and fixed
+enrollment. The new cue files explicitly declare guaranteed audio, as required
+by the upstream collator. All 11 local regression/unit tests pass.
+[Preparation and training instructions](LIBRIMIX_DATA.md),
+[evidence](../results/2026-11-09-librimix-data/README.md).
+
+After preparation, the bounded matched pilots above were completed. These sources may have appeared in
+baseline pretraining/checkpoint selection; the split separation applies to our
+future updates. This is a deterministic subset with a custom enrollment protocol,
+not full published-training reproduction. The dataset audio is on EC2 under
+`/home/ubuntu/cs230_target_speaker_extraction/data/librimix_subset5000`.
+The instance was restarted for this task. After the subsequent full-DEV run,
+about 1.5 GiB of root disk remains after retaining both final pilot checkpoints.
+Review storage before longer training.
 
 ## Measured results
 
@@ -127,7 +273,7 @@ state restoration is verified, but exact RNG/data-loader replay is not.
 - Reliable real-time execution on the tested laptop, physical audio-device
   latency measurement, and optional past-only gain control.
 - An 8 ms frontend or a trained low-delay student.
-- Full Libri2Mix training-data preparation and a benchmark training run.
+- Full Libri2Mix corpus preparation and a benchmark training run; the verified 5,000/500/500 subset is ready.
 - Distillation, asymmetric-window ablations, or a latency–quality curve.
 
 ## Next work, in order
@@ -136,14 +282,13 @@ state restoration is verified, but exact RNG/data-loader replay is not.
    Keep sample availability, processing time, and device buffering separate;
    check deadlines on the intended deployment hardware. The implementation
    and initial state/boundary/future-audio checks are complete.
-2. Reuse the fixed 20-trial English DEV/AMI pilot for controlled comparisons;
-   broaden coverage as appropriate. Keep DEV out of training and reserve final
+2. Reuse the frozen 100-mixture English DEV/AMI evaluation for controlled comparisons. Keep DEV out of training and reserve final
    test splits. Measure the raw/causal-gain streaming path before assuming its
    ASR score matches the offline-normalized baseline.
 3. Prepare valid short-delay frontend candidates. Check reconstruction and
    future dependence before committing GPU time.
-4. Expand training data/storage beyond the verified smoke fixture. Apply the
-   fixed-encoder policy consistently in longer controlled training runs.
+4. Use the prepared Libri2Mix subset for a controlled fine-tuning run after
+   reviewing disk capacity. Apply the fixed-encoder and validation policies consistently.
 5. Train the low-delay control first; then compare distillation, asymmetric
    windows, and both with matched data/training budgets.
 
@@ -158,9 +303,11 @@ On-Demand `g4dn.xlarge` (T4 16 GB) in `us-west-2`; four G/VT vCPUs are required.
 The current upstream trainer explicitly uses CUDA/NCCL and has not been adapted
 for CPU or Apple MPS training.
 
-The user reported stopping EC2 on November 9. The current policy and DEV20
-checks ran locally; the instance was not restarted. Its saved checkout must
-be synced after restart to use the latest project training policy.
+The earlier policy and DEV20 checks ran locally while EC2 was stopped.
+EC2 was subsequently restarted on November 9 for DEV100 and data preparation.
+The current task scripts/policies are staged there; see the update above.
+The remote Git base remains the older checkout plus these transferred files;
+run artifacts record exact script hashes. No Git push/merge was performed.
 
 The causal, one-GPU, batch-size-1, two-worker, prefetch-2 configuration is now
 implemented for the two-epoch smoke check, retaining original window/hop/loss.

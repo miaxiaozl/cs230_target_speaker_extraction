@@ -1,0 +1,18 @@
+{
+  "comparison": "original-window prior pilot",
+  "initialization": "released original checkpoint, not prior fine-tuned checkpoint",
+  "original_lr": [
+    0.0001,
+    5e-05
+  ],
+  "new_lr": [
+    1e-05,
+    5e-06
+  ],
+  "lr_ratio": 0.1,
+  "updates": 512,
+  "validation_mixtures": 500,
+  "matched_config_except_learning_rate_and_run_metadata": true,
+  "first_config_sha256": "0e4b27327cc908d4546480867b2e2e3a64c8092f32e6caf3c7f19e9cb4d1d1f7",
+  "resume_config_sha256": "1f71fe06cd486230655708bfa5249f8aece169ce2224f800e9ba0698fea7b7ee"
+}

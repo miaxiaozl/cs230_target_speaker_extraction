@@ -1,0 +1,10 @@
+cues:
+  audio:
+    type: raw
+    required: true
+    guaranteed: true
+    scope: speaker
+    policy:
+      type: fixed
+      key: mix_spk_id
+      resource: data/librimix_subset5000/dev/fixed_enrollment.json

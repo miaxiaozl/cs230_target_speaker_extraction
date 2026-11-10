@@ -1,0 +1,43 @@
+{
+  "selection": "configs/real_t_dev100_selection.json",
+  "selection_sha256": "b14cf7fa597e685cd98c4e113598b38c495f5f9f56b3e418faef4689a5d2ed4a",
+  "manifest": "data/real_t_dev100/manifest.json",
+  "mixture_reference": "outputs/real_t_dev100_cuda/results.json",
+  "device": "cuda",
+  "threads": 4,
+  "models": [
+    {
+      "label": "released32",
+      "checkpoint_dir": "pretrained/spk_emb_causal_100",
+      "checkpoint_sha256": "42b73219eefefcbba4b5da0dcb89dce292359c9f93b1a951c7b6d196da2155b3",
+      "window_samples": 512,
+      "training_updates": 0,
+      "learning_rate": null
+    },
+    {
+      "label": "original32",
+      "checkpoint_dir": "runs/matched_windows_20261109/original32",
+      "checkpoint_sha256": "11a9451fd59e6cf22d4d311b6a432a743f7f678eaaae42e80b2e0dc3409dbc90",
+      "window_samples": 512,
+      "training_updates": 512,
+      "learning_rate": "1e-4 to 5e-5"
+    },
+    {
+      "label": "short16",
+      "checkpoint_dir": "runs/matched_windows_20261109/short16",
+      "checkpoint_sha256": "50edbfe0113e85764912fecadb2769ef2d3497bc68c7539383002b64d2bdf27a",
+      "window_samples": 256,
+      "training_updates": 512,
+      "learning_rate": "1e-4 to 5e-5"
+    },
+    {
+      "label": "original32_lower_lr",
+      "checkpoint_dir": "runs/lower_lr_original32_20261109",
+      "checkpoint_sha256": "5a19781dcfa2805f70fb0bc6cacff00d604d22376de03a5f0a90a9732d77fe43",
+      "window_samples": 512,
+      "training_updates": 512,
+      "learning_rate": "1e-5 to 5e-6"
+    }
+  ],
+  "scope": "Fixed 100 distinct English REAL-T DEV/AMI mixtures; no DEV training. Whole-file extraction, native peak normalization, PCM16 scoring, CPU enrollment seed42 per trial, FP32 separation and CPU greedy Zipformer ASR. Reuse only verified prior mixture transcripts; regenerate and score all four extracted conditions. Not full DEV TER or a streaming speed benchmark."
+}

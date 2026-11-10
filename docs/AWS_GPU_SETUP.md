@@ -79,3 +79,34 @@ outside Git.
 Optional ESPnet absence, a deprecated torchaudio backend setter and an ONNX
 Runtime DRM-device discovery warning appeared during eager imports. The
 PyTorch CUDA and inference checks passed despite these warnings.
+
+## November 9 evaluation/data update
+
+The instance was restarted and the pinned scoring packages in
+`requirements-scoring.txt` were installed; `pip check` passed. DEV100 completed
+on the T4 with CPU Zipformer ASR. A verified Libri2Mix subset is available under
+`data/librimix_subset5000`; see [LIBRIMIX_DATA.md](LIBRIMIX_DATA.md). The evaluation
+and preparation jobs are finished and no larger training run has begun.
+About 3.3 GiB of root space remains; review storage before extended training.
+The current task scripts/policies are staged over the historical remote checkout;
+no teammate files were dirty before staging and no Git branch was merged.
+A new public address after stop/start may also require updating the SSH rule
+to match the current client public IP.
+
+## November 9 storage expansion
+
+After the training pilots, the 75 GiB root EBS volume had only 1.2 GiB free.
+The user expanded volume `vol-09e507179954f9638` to 150 GiB. After verifying
+its device identity, `sudo growpart /dev/nvme0n1 1` and
+`sudo resize2fs /dev/nvme0n1p1` successfully enlarged the mounted ext4 root
+filesystem without restarting. The immediate verification showed 145 GiB of
+filesystem capacity, 71 GiB used and 74 GiB available (49% used). Earlier
+free-space figures in historical reports describe their original runs.
+
+A separate instance-store NVMe filesystem at `/opt/dlami/nvme` had 109 GiB
+available and was empty at inspection. It is erased on instance stop,
+hibernate or termination; retain valuable data on EBS or a verified backup.
+No project data or checkpoints were removed or migrated, and no CUDA toolkits
+were uninstalled during this expansion. Recheck `df -h /` before new jobs.
+See the [AWS expansion procedure](https://docs.aws.amazon.com/ebs/latest/userguide/recognize-expanded-volume-linux.html)
+and [instance-store lifetime](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-store-lifetime.html).

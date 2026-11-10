@@ -1,0 +1,137 @@
+{
+  "passed": true,
+  "checks": {
+    "original32": {
+      "strict_initial_state": true,
+      "encoder_state_unchanged": true,
+      "fresh_process_resume_exact": true,
+      "optimizer_steps_256_to_512": true,
+      "validation_all_500": true,
+      "validation_inputs_features_fixed": true
+    },
+    "short16": {
+      "strict_initial_state": true,
+      "encoder_state_unchanged": true,
+      "fresh_process_resume_exact": true,
+      "optimizer_steps_256_to_512": true,
+      "validation_all_500": true,
+      "validation_inputs_features_fixed": true
+    },
+    "cross_window": {
+      "configs_only_window_and_directory_differ": true,
+      "all_actual_batches_match": true,
+      "all_encoder_input_features_match": true,
+      "paired_mixture_batches": 2012,
+      "target_examples": 4024
+    }
+  },
+  "summary": {
+    "original32": {
+      "frontend": {
+        "version": 1,
+        "fft_size": 512,
+        "analysis_window": 512,
+        "synthesis_window": 512,
+        "hop_length": 128,
+        "window": "periodic_hann",
+        "center": true,
+        "pad_mode": "reflect"
+      },
+      "updates": 512,
+      "unique_training_mixtures": 497,
+      "train_first64_si_sdr_db": 13.14740371145308,
+      "train_last64_si_sdr_db": 12.747142290696502,
+      "validation_si_sdr_db": {
+        "0": 8.65152915715985,
+        "256": 8.336195194445551,
+        "512": 8.068371133632958
+      },
+      "validation_change_db": -0.5831580235268916,
+      "training_seconds": 357.41517561599994,
+      "validation_seconds": 584.1106864550002,
+      "peak_training_allocated_mib": 4202.2646484375,
+      "checkpoint": {
+        "path": "runs/matched_windows_20261109/original32/models/checkpoint_2.pt",
+        "sha256": "11a9451fd59e6cf22d4d311b6a432a743f7f678eaaae42e80b2e0dc3409dbc90",
+        "bytes": 251874950,
+        "optimizer_steps": {
+          "min": 512,
+          "max": 512,
+          "state_entries": 506
+        },
+        "frontend": [
+          {
+            "version": 1,
+            "fft_size": 512,
+            "analysis_window": 512,
+            "synthesis_window": 512,
+            "hop_length": 128,
+            "window": "periodic_hann",
+            "center": true,
+            "pad_mode": "reflect"
+          }
+        ],
+        "parameter_changed": true
+      }
+    },
+    "short16": {
+      "frontend": {
+        "version": 1,
+        "fft_size": 512,
+        "analysis_window": 256,
+        "synthesis_window": 256,
+        "hop_length": 128,
+        "window": "periodic_hann",
+        "center": true,
+        "pad_mode": "reflect"
+      },
+      "updates": 512,
+      "unique_training_mixtures": 497,
+      "train_first64_si_sdr_db": 4.649502466942067,
+      "train_last64_si_sdr_db": 7.469081313232891,
+      "validation_si_sdr_db": {
+        "0": -1.9907819628869183,
+        "256": 4.6147835451350545,
+        "512": 4.993890292739495
+      },
+      "validation_change_db": 6.984672255626414,
+      "training_seconds": 354.1780375169983,
+      "validation_seconds": 583.1516015310008,
+      "peak_training_allocated_mib": 4202.2646484375,
+      "checkpoint": {
+        "path": "runs/matched_windows_20261109/short16/models/checkpoint_2.pt",
+        "sha256": "50edbfe0113e85764912fecadb2769ef2d3497bc68c7539383002b64d2bdf27a",
+        "bytes": 251874950,
+        "optimizer_steps": {
+          "min": 512,
+          "max": 512,
+          "state_entries": 506
+        },
+        "frontend": [
+          {
+            "version": 1,
+            "fft_size": 512,
+            "analysis_window": 256,
+            "synthesis_window": 256,
+            "hop_length": 128,
+            "window": "periodic_hann",
+            "center": true,
+            "pad_mode": "reflect"
+          }
+        ],
+        "parameter_changed": true
+      }
+    }
+  },
+  "comparison": {
+    "final_short_minus_original_si_sdr_db": -3.0744808408934623,
+    "initial_short_minus_original_si_sdr_db": -10.642311120046768,
+    "paired_mixture_bootstrap_95_percent": [
+      -3.4635473561218357,
+      -2.6862027271468545
+    ],
+    "bootstrap_note": "Resample 500 mixture means, preserving paired targets; conditional on these checkpoints/data, not training-seed uncertainty"
+  },
+  "scope": "Single-seed bounded adaptation pilot on prepared Libri2Mix; no REAL-T WER or reserved-test scoring, no convergence claim",
+  "source_script_sha256": "4b2efa9f64733967c96cdfe2a8dc64d96ca7f550b743de7c477a16a51a8fbfdc"
+}

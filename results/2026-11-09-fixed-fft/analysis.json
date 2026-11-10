@@ -1,0 +1,121 @@
+{
+  "passed": true,
+  "original_failed_checks": [
+    "384_synthetic_availability_bound"
+  ],
+  "resolution": "The final 77-sample synthetic input push arrives before the next complete 128-sample push. It reduces the middle candidate minimum wait from 20 to 16.8125 ms. Independent enumeration of frame support and input receipt counts matches all six original ranges and the four-ms push control. No inference or numerical results were changed.",
+  "remaining_checks_passed": 113,
+  "timing_ranges_independently_verified": [
+    {
+      "window": 512,
+      "case": "real_t",
+      "input_samples": 103040,
+      "push_samples": 128,
+      "expected": {
+        "min": 24.0,
+        "max": 31.9375
+      },
+      "measured": {
+        "min": 24.0,
+        "max": 31.9375
+      },
+      "passed": true
+    },
+    {
+      "window": 512,
+      "case": "synthetic",
+      "input_samples": 48077,
+      "push_samples": 128,
+      "expected": {
+        "min": 24.0,
+        "max": 31.9375
+      },
+      "measured": {
+        "min": 24.0,
+        "max": 31.9375
+      },
+      "passed": true
+    },
+    {
+      "window": 384,
+      "case": "real_t",
+      "input_samples": 103040,
+      "push_samples": 128,
+      "expected": {
+        "min": 20.0,
+        "max": 27.9375
+      },
+      "measured": {
+        "min": 20.0,
+        "max": 27.9375
+      },
+      "passed": true
+    },
+    {
+      "window": 384,
+      "case": "synthetic",
+      "input_samples": 48077,
+      "push_samples": 128,
+      "expected": {
+        "min": 16.8125,
+        "max": 27.9375
+      },
+      "measured": {
+        "min": 16.8125,
+        "max": 27.9375
+      },
+      "passed": true
+    },
+    {
+      "window": 384,
+      "case": "four_ms_push_control",
+      "input_samples": 16384,
+      "push_samples": 64,
+      "expected": {
+        "min": 16.0,
+        "max": 23.9375
+      },
+      "measured": {
+        "min": 16.0,
+        "max": 23.9375
+      },
+      "passed": true
+    },
+    {
+      "window": 256,
+      "case": "real_t",
+      "input_samples": 103040,
+      "push_samples": 128,
+      "expected": {
+        "min": 8.0,
+        "max": 15.9375
+      },
+      "measured": {
+        "min": 8.0,
+        "max": 15.9375
+      },
+      "passed": true
+    },
+    {
+      "window": 256,
+      "case": "synthetic",
+      "input_samples": 48077,
+      "push_samples": 128,
+      "expected": {
+        "min": 8.0,
+        "max": 15.9375
+      },
+      "measured": {
+        "min": 8.0,
+        "max": 15.9375
+      },
+      "passed": true
+    }
+  ],
+  "inference_helpers_unchanged_after_timing_fix": true,
+  "raw_report_sha256": "f60e93cc5e05bf919a28e92c61019025bef314f17a4bcf09eae016c4848f5e28",
+  "executed_probe_sha256": "5bf6d2c7df7e0b12acb67647bd49464faa2d02b9d76391af858dc1468eca5f4b",
+  "current_probe_sha256": "ecff9c0b911c9b7ac44436f10352ef746fefdfbd3575a06a8b8b6eb1da1ee82b",
+  "analysis_script_sha256": "9b4c7724bcec23372a5d8b7f9a30a9398acbd2abd973697da715c91b8314d4af",
+  "scope": "Reanalysis of existing completed model measurements; not a new neural-model run"
+}

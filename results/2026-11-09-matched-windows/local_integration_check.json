@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "checks": {
+    "512_strict_warm_start": true,
+    "512_finite_gradients": true,
+    "512_encoder_unchanged": true,
+    "512_model_restore": true,
+    "512_optimizer_restore": true,
+    "512_scheduler_restore": true,
+    "512_wrong_window_rejected": true,
+    "512_restored_frontend": true,
+    "256_strict_warm_start": true,
+    "256_finite_gradients": true,
+    "256_encoder_unchanged": true,
+    "256_model_restore": true,
+    "256_optimizer_restore": true,
+    "256_scheduler_restore": true,
+    "256_wrong_window_rejected": true,
+    "256_restored_frontend": true
+  },
+  "torch": "2.7.1",
+  "device": "cpu",
+  "scope": "One synthetic optimizer step per window; serialization into a fresh model/optimizer object, not a new OS process or quality result"
+}

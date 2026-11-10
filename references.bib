@@ -46,6 +46,22 @@
 }
 
 % Original corpus for the selected REAL-T AMI development example.
+@misc{cosentino2020librimix,
+  title         = {LibriMix: An Open-Source Dataset for Generalizable Speech Separation},
+  author        = {Joris Cosentino and Manuel Pariente and Samuele Cornell and Antoine Deleforge and Emmanuel Vincent},
+  year          = {2020},
+  eprint        = {2005.11262},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2005.11262}
+}
+
+@misc{librimix_subset_metadata,
+  author = {{LibriMix contributors}},
+  title  = {Official Libri2Mix mixture metadata},
+  url    = {https://github.com/JorisCos/LibriMix/tree/b898ca375c03e4039cdb3dbe3dd485aad58ec7d1/metadata/Libri2Mix},
+  note   = {Pinned metadata used for the 5000/500/500 clean 16 kHz min subset; custom enrollment protocol documented separately}
+}
+
 @article{carletta2007ami,
   title   = {Unleashing the killer corpus: experiences in creating the multi-everything {AMI} Meeting Corpus},
   author  = {Jean Carletta},
@@ -72,4 +88,58 @@
   title  = {{LibriSpeech ASR} training audio on Hugging Face},
   url    = {https://huggingface.co/datasets/openslr/librispeech_asr/tree/71cacbfb7e2354c4226d01e70d77d5fca3d04ba1},
   note   = {Revision 71cacbfb7e2354c4226d01e70d77d5fca3d04ba1; clean train.100 split; CC BY 4.0. Custom mixtures are smoke fixtures, not official LibriMix.}
+}
+
+% Source corpus used in the full REAL-T DEV reproduction.
+@inproceedings{fu21b_interspeech,
+  title     = {{AISHELL-4: An Open Source Dataset for Speech Enhancement, Separation, Recognition and Speaker Diarization in Conference Scenario}},
+  author    = {Yihui Fu and Luyao Cheng and Shubo Lv and Yukai Jv and Yuxiang Kong and Zhuo Chen and Yanxin Hu and Lei Xie and Jian Wu and Hui Bu and Xin Xu and Jun Du and Jingdong Chen},
+  year      = {2021},
+  booktitle = {{Interspeech 2021}},
+  pages     = {3665--3669},
+  doi       = {10.21437/Interspeech.2021-1397},
+  issn      = {2958-1796},
+}
+
+% Source corpus used in the full REAL-T DEV reproduction.
+@inproceedings{Yu2022M2MeT,
+  title     = {M2{M}e{T}: The {ICASSP} 2022 Multi-Channel Multi-Party Meeting Transcription Challenge},
+  author    = {Fan Yu and Shiliang Zhang and Yihui Fu and Lei Xie and Siqi Zheng and Zhihao Du and Weilong Huang and Pengcheng Guo and Zhijie Yan and Bin Ma and Xin Xu and Hui Bu},
+  booktitle = {{ICASSP} 2022 - 2022 {IEEE} International Conference on Acoustics, Speech and Signal Processing ({ICASSP})},
+  year      = {2022},
+  pages     = {6167--6171},
+  doi       = {10.1109/ICASSP43922.2022.9746465},
+  publisher = {{IEEE}},
+}
+
+% Source corpus used in the full REAL-T DEV reproduction.
+@inproceedings{barker18_interspeech,
+  title     = {{The Fifth 'CHiME' Speech Separation and Recognition Challenge: Dataset, Task and Baselines}},
+  author    = {Jon Barker and Shinji Watanabe and Emmanuel Vincent and Jan Trmal},
+  year      = {2018},
+  booktitle = {{Interspeech 2018}},
+  pages     = {1561--1565},
+  doi       = {10.21437/Interspeech.2018-1768},
+  issn      = {2958-1796},
+}
+
+% Source corpus used in the full REAL-T DEV reproduction.
+@inproceedings{watanabe20b_chime,
+  title     = {{CHiME-6 Challenge: Tackling Multispeaker Speech Recognition for Unsegmented Recordings}},
+  author    = {Shinji Watanabe and Michael Mandel and Jon Barker and Emmanuel Vincent and Ashish Arora and Xuankai Chang and Sanjeev Khudanpur and Vimal Manohar and Daniel Povey and Desh Raj and David Snyder and Aswin Shanmugam Subramanian and Jan Trmal and Bar Ben Yair and Christoph Boeddeker and Zhaoheng Ni and Yusuke Fujita and Shota Horiguchi and Naoyuki Kanda and Takuya Yoshioka and Neville Ryant},
+  year      = {2020},
+  booktitle = {{6th International Workshop on Speech Processing in Everyday Environments (CHiME 2020)}},
+  pages     = {1--7},
+  doi       = {10.21437/CHiME.2020-1},
+}
+
+% Source corpus used in the full REAL-T DEV reproduction.
+@inproceedings{segbroeck20_interspeech,
+  title     = {{DiPCo — Dinner Party Corpus}},
+  author    = {Maarten Van Segbroeck and Ahmed Zaid and Ksenia Kutsenko and Cirenia Huerta and Tinh Nguyen and Xuewen Luo and Björn Hoffmeister and Jan Trmal and Maurizio Omologo and Roland Maas},
+  year      = {2020},
+  booktitle = {{Interspeech 2020}},
+  pages     = {434--436},
+  doi       = {10.21437/Interspeech.2020-2800},
+  issn      = {2958-1796},
 }

@@ -1,0 +1,658 @@
+{
+  "all_100_saved_audio_hashes_verified": true,
+  "all_100_edit_counts_recomputed": true,
+  "full": {
+    "trials": 100,
+    "mixture": {
+      "errors": 2939,
+      "reference_words": 4604,
+      "insertions": 1342,
+      "deletions": 589,
+      "substitutions": 1008,
+      "wer": 0.6383579496090356
+    },
+    "extracted": {
+      "errors": 2835,
+      "reference_words": 4604,
+      "insertions": 498,
+      "deletions": 1403,
+      "substitutions": 934,
+      "wer": 0.615768896611642
+    },
+    "improved": 53,
+    "tied": 11,
+    "worse": 36,
+    "improvement_percentage_points": 2.2589052997393555
+  },
+  "retained20": {
+    "trials": 20,
+    "mixture": {
+      "errors": 490,
+      "reference_words": 842,
+      "insertions": 262,
+      "deletions": 59,
+      "substitutions": 169,
+      "wer": 0.5819477434679335
+    },
+    "extracted": {
+      "errors": 474,
+      "reference_words": 842,
+      "insertions": 142,
+      "deletions": 188,
+      "substitutions": 144,
+      "wer": 0.5629453681710214
+    },
+    "improved": 12,
+    "tied": 2,
+    "worse": 6,
+    "improvement_percentage_points": 1.9002375296912177
+  },
+  "additional80": {
+    "trials": 80,
+    "mixture": {
+      "errors": 2449,
+      "reference_words": 3762,
+      "insertions": 1080,
+      "deletions": 530,
+      "substitutions": 839,
+      "wer": 0.650983519404572
+    },
+    "extracted": {
+      "errors": 2361,
+      "reference_words": 3762,
+      "insertions": 356,
+      "deletions": 1215,
+      "substitutions": 790,
+      "wer": 0.6275917065390749
+    },
+    "improved": 41,
+    "tied": 9,
+    "worse": 30,
+    "improvement_percentage_points": 2.3391812865497075
+  },
+  "pilot_comparison": [
+    {
+      "pilot_trial_id": "dev20_01",
+      "expanded_trial_id": "dev100_001",
+      "pairing_identical": true,
+      "transcripts_identical": true,
+      "error_counts_identical": true
+    },
+    {
+      "pilot_trial_id": "dev20_02",
+      "expanded_trial_id": "dev100_002",
+      "pairing_identical": true,
+      "transcripts_identical": true,
+      "error_counts_identical": true
+    },
+    {
+      "pilot_trial_id": "dev20_03",
+      "expanded_trial_id": "dev100_003",
+      "pairing_identical": true,
+      "transcripts_identical": true,
+      "error_counts_identical": true
+    },
+    {
+      "pilot_trial_id": "dev20_04",
+      "expanded_trial_id": "dev100_004",
+      "pairing_identical": true,
+      "transcripts_identical": true,
+      "error_counts_identical": true
+    },
+    {
+      "pilot_trial_id": "dev20_05",
+      "expanded_trial_id": "dev100_005",
+      "pairing_identical": true,
+      "transcripts_identical": true,
+      "error_counts_identical": true
+    },
+    {
+      "pilot_trial_id": "dev20_06",
+      "expanded_trial_id": "dev100_006",
+      "pairing_identical": true,
+      "transcripts_identical": true,
+      "error_counts_identical": true
+    },
+    {
+      "pilot_trial_id": "dev20_07",
+      "expanded_trial_id": "dev100_007",
+      "pairing_identical": true,
+      "transcripts_identical": true,
+      "error_counts_identical": true
+    },
+    {
+      "pilot_trial_id": "dev20_08",
+      "expanded_trial_id": "dev100_008",
+      "pairing_identical": true,
+      "transcripts_identical": true,
+      "error_counts_identical": true
+    },
+    {
+      "pilot_trial_id": "dev20_09",
+      "expanded_trial_id": "dev100_009",
+      "pairing_identical": true,
+      "transcripts_identical": true,
+      "error_counts_identical": true
+    },
+    {
+      "pilot_trial_id": "dev20_10",
+      "expanded_trial_id": "dev100_010",
+      "pairing_identical": true,
+      "transcripts_identical": true,
+      "error_counts_identical": true
+    },
+    {
+      "pilot_trial_id": "dev20_11",
+      "expanded_trial_id": "dev100_011",
+      "pairing_identical": true,
+      "transcripts_identical": true,
+      "error_counts_identical": true
+    },
+    {
+      "pilot_trial_id": "dev20_12",
+      "expanded_trial_id": "dev100_012",
+      "pairing_identical": true,
+      "transcripts_identical": true,
+      "error_counts_identical": true
+    },
+    {
+      "pilot_trial_id": "dev20_13",
+      "expanded_trial_id": "dev100_013",
+      "pairing_identical": true,
+      "transcripts_identical": true,
+      "error_counts_identical": true
+    },
+    {
+      "pilot_trial_id": "dev20_14",
+      "expanded_trial_id": "dev100_014",
+      "pairing_identical": true,
+      "transcripts_identical": true,
+      "error_counts_identical": true
+    },
+    {
+      "pilot_trial_id": "dev20_15",
+      "expanded_trial_id": "dev100_015",
+      "pairing_identical": true,
+      "transcripts_identical": true,
+      "error_counts_identical": true
+    },
+    {
+      "pilot_trial_id": "dev20_16",
+      "expanded_trial_id": "dev100_016",
+      "pairing_identical": true,
+      "transcripts_identical": true,
+      "error_counts_identical": true
+    },
+    {
+      "pilot_trial_id": "dev20_17",
+      "expanded_trial_id": "dev100_017",
+      "pairing_identical": true,
+      "transcripts_identical": true,
+      "error_counts_identical": true
+    },
+    {
+      "pilot_trial_id": "dev20_18",
+      "expanded_trial_id": "dev100_018",
+      "pairing_identical": true,
+      "transcripts_identical": true,
+      "error_counts_identical": true
+    },
+    {
+      "pilot_trial_id": "dev20_19",
+      "expanded_trial_id": "dev100_019",
+      "pairing_identical": true,
+      "transcripts_identical": true,
+      "error_counts_identical": true
+    },
+    {
+      "pilot_trial_id": "dev20_20",
+      "expanded_trial_id": "dev100_020",
+      "pairing_identical": true,
+      "transcripts_identical": true,
+      "error_counts_identical": true
+    }
+  ],
+  "meeting_families": {
+    "EN2002": {
+      "trials": 49,
+      "mixture": {
+        "errors": 1472,
+        "reference_words": 2448,
+        "insertions": 581,
+        "deletions": 365,
+        "substitutions": 526,
+        "wer": 0.6013071895424836
+      },
+      "extracted": {
+        "errors": 1490,
+        "reference_words": 2448,
+        "insertions": 85,
+        "deletions": 1026,
+        "substitutions": 379,
+        "wer": 0.6086601307189542
+      },
+      "improved": 27,
+      "tied": 5,
+      "worse": 17,
+      "improvement_percentage_points": -0.7352941176470562
+    },
+    "ES2004": {
+      "trials": 30,
+      "mixture": {
+        "errors": 999,
+        "reference_words": 1356,
+        "insertions": 476,
+        "deletions": 177,
+        "substitutions": 346,
+        "wer": 0.7367256637168141
+      },
+      "extracted": {
+        "errors": 912,
+        "reference_words": 1356,
+        "insertions": 241,
+        "deletions": 298,
+        "substitutions": 373,
+        "wer": 0.672566371681416
+      },
+      "improved": 14,
+      "tied": 4,
+      "worse": 12,
+      "improvement_percentage_points": 6.415929203539816
+    },
+    "IS1009": {
+      "trials": 9,
+      "mixture": {
+        "errors": 168,
+        "reference_words": 438,
+        "insertions": 105,
+        "deletions": 16,
+        "substitutions": 47,
+        "wer": 0.3835616438356164
+      },
+      "extracted": {
+        "errors": 142,
+        "reference_words": 438,
+        "insertions": 56,
+        "deletions": 35,
+        "substitutions": 51,
+        "wer": 0.3242009132420091
+      },
+      "improved": 6,
+      "tied": 0,
+      "worse": 3,
+      "improvement_percentage_points": 5.93607305936073
+    },
+    "TS3003": {
+      "trials": 12,
+      "mixture": {
+        "errors": 300,
+        "reference_words": 362,
+        "insertions": 180,
+        "deletions": 31,
+        "substitutions": 89,
+        "wer": 0.8287292817679558
+      },
+      "extracted": {
+        "errors": 291,
+        "reference_words": 362,
+        "insertions": 116,
+        "deletions": 44,
+        "substitutions": 131,
+        "wer": 0.8038674033149171
+      },
+      "improved": 6,
+      "tied": 2,
+      "worse": 4,
+      "improvement_percentage_points": 2.4861878453038666
+    }
+  },
+  "recordings": {
+    "EN2002a": {
+      "trials": 13,
+      "mixture": {
+        "errors": 375,
+        "reference_words": 618,
+        "insertions": 168,
+        "deletions": 104,
+        "substitutions": 103,
+        "wer": 0.6067961165048543
+      },
+      "extracted": {
+        "errors": 406,
+        "reference_words": 618,
+        "insertions": 20,
+        "deletions": 268,
+        "substitutions": 118,
+        "wer": 0.656957928802589
+      },
+      "improved": 7,
+      "tied": 1,
+      "worse": 5,
+      "improvement_percentage_points": -5.016181229773464
+    },
+    "EN2002b": {
+      "trials": 12,
+      "mixture": {
+        "errors": 348,
+        "reference_words": 650,
+        "insertions": 110,
+        "deletions": 117,
+        "substitutions": 121,
+        "wer": 0.5353846153846153
+      },
+      "extracted": {
+        "errors": 421,
+        "reference_words": 650,
+        "insertions": 33,
+        "deletions": 294,
+        "substitutions": 94,
+        "wer": 0.6476923076923077
+      },
+      "improved": 6,
+      "tied": 1,
+      "worse": 5,
+      "improvement_percentage_points": -11.230769230769234
+    },
+    "EN2002c": {
+      "trials": 12,
+      "mixture": {
+        "errors": 403,
+        "reference_words": 645,
+        "insertions": 182,
+        "deletions": 58,
+        "substitutions": 163,
+        "wer": 0.6248062015503876
+      },
+      "extracted": {
+        "errors": 322,
+        "reference_words": 645,
+        "insertions": 17,
+        "deletions": 196,
+        "substitutions": 109,
+        "wer": 0.4992248062015504
+      },
+      "improved": 6,
+      "tied": 2,
+      "worse": 4,
+      "improvement_percentage_points": 12.558139534883717
+    },
+    "EN2002d": {
+      "trials": 12,
+      "mixture": {
+        "errors": 346,
+        "reference_words": 535,
+        "insertions": 121,
+        "deletions": 86,
+        "substitutions": 139,
+        "wer": 0.6467289719626168
+      },
+      "extracted": {
+        "errors": 341,
+        "reference_words": 535,
+        "insertions": 15,
+        "deletions": 268,
+        "substitutions": 58,
+        "wer": 0.6373831775700934
+      },
+      "improved": 8,
+      "tied": 1,
+      "worse": 3,
+      "improvement_percentage_points": 0.9345794392523366
+    },
+    "ES2004a": {
+      "trials": 8,
+      "mixture": {
+        "errors": 259,
+        "reference_words": 323,
+        "insertions": 88,
+        "deletions": 73,
+        "substitutions": 98,
+        "wer": 0.8018575851393189
+      },
+      "extracted": {
+        "errors": 247,
+        "reference_words": 323,
+        "insertions": 45,
+        "deletions": 131,
+        "substitutions": 71,
+        "wer": 0.7647058823529411
+      },
+      "improved": 4,
+      "tied": 1,
+      "worse": 3,
+      "improvement_percentage_points": 3.7151702786377805
+    },
+    "ES2004b": {
+      "trials": 4,
+      "mixture": {
+        "errors": 125,
+        "reference_words": 147,
+        "insertions": 87,
+        "deletions": 19,
+        "substitutions": 19,
+        "wer": 0.8503401360544217
+      },
+      "extracted": {
+        "errors": 98,
+        "reference_words": 147,
+        "insertions": 43,
+        "deletions": 28,
+        "substitutions": 27,
+        "wer": 0.6666666666666666
+      },
+      "improved": 1,
+      "tied": 1,
+      "worse": 2,
+      "improvement_percentage_points": 18.36734693877551
+    },
+    "ES2004c": {
+      "trials": 6,
+      "mixture": {
+        "errors": 240,
+        "reference_words": 366,
+        "insertions": 129,
+        "deletions": 34,
+        "substitutions": 77,
+        "wer": 0.6557377049180327
+      },
+      "extracted": {
+        "errors": 229,
+        "reference_words": 366,
+        "insertions": 94,
+        "deletions": 52,
+        "substitutions": 83,
+        "wer": 0.6256830601092896
+      },
+      "improved": 3,
+      "tied": 0,
+      "worse": 3,
+      "improvement_percentage_points": 3.005464480874309
+    },
+    "ES2004d": {
+      "trials": 12,
+      "mixture": {
+        "errors": 375,
+        "reference_words": 520,
+        "insertions": 172,
+        "deletions": 51,
+        "substitutions": 152,
+        "wer": 0.7211538461538461
+      },
+      "extracted": {
+        "errors": 338,
+        "reference_words": 520,
+        "insertions": 59,
+        "deletions": 87,
+        "substitutions": 192,
+        "wer": 0.65
+      },
+      "improved": 6,
+      "tied": 2,
+      "worse": 4,
+      "improvement_percentage_points": 7.115384615384612
+    },
+    "IS1009a": {
+      "trials": 1,
+      "mixture": {
+        "errors": 33,
+        "reference_words": 49,
+        "insertions": 18,
+        "deletions": 1,
+        "substitutions": 14,
+        "wer": 0.673469387755102
+      },
+      "extracted": {
+        "errors": 30,
+        "reference_words": 49,
+        "insertions": 16,
+        "deletions": 4,
+        "substitutions": 10,
+        "wer": 0.6122448979591837
+      },
+      "improved": 1,
+      "tied": 0,
+      "worse": 0,
+      "improvement_percentage_points": 6.122448979591832
+    },
+    "IS1009b": {
+      "trials": 3,
+      "mixture": {
+        "errors": 47,
+        "reference_words": 196,
+        "insertions": 31,
+        "deletions": 9,
+        "substitutions": 7,
+        "wer": 0.23979591836734693
+      },
+      "extracted": {
+        "errors": 53,
+        "reference_words": 196,
+        "insertions": 14,
+        "deletions": 16,
+        "substitutions": 23,
+        "wer": 0.27040816326530615
+      },
+      "improved": 1,
+      "tied": 0,
+      "worse": 2,
+      "improvement_percentage_points": -3.0612244897959218
+    },
+    "IS1009c": {
+      "trials": 1,
+      "mixture": {
+        "errors": 22,
+        "reference_words": 21,
+        "insertions": 11,
+        "deletions": 0,
+        "substitutions": 11,
+        "wer": 1.0476190476190477
+      },
+      "extracted": {
+        "errors": 8,
+        "reference_words": 21,
+        "insertions": 4,
+        "deletions": 1,
+        "substitutions": 3,
+        "wer": 0.38095238095238093
+      },
+      "improved": 1,
+      "tied": 0,
+      "worse": 0,
+      "improvement_percentage_points": 66.66666666666667
+    },
+    "IS1009d": {
+      "trials": 4,
+      "mixture": {
+        "errors": 66,
+        "reference_words": 172,
+        "insertions": 45,
+        "deletions": 6,
+        "substitutions": 15,
+        "wer": 0.38372093023255816
+      },
+      "extracted": {
+        "errors": 51,
+        "reference_words": 172,
+        "insertions": 22,
+        "deletions": 14,
+        "substitutions": 15,
+        "wer": 0.29651162790697677
+      },
+      "improved": 3,
+      "tied": 0,
+      "worse": 1,
+      "improvement_percentage_points": 8.720930232558139
+    },
+    "TS3003b": {
+      "trials": 2,
+      "mixture": {
+        "errors": 62,
+        "reference_words": 78,
+        "insertions": 37,
+        "deletions": 5,
+        "substitutions": 20,
+        "wer": 0.7948717948717948
+      },
+      "extracted": {
+        "errors": 61,
+        "reference_words": 78,
+        "insertions": 27,
+        "deletions": 8,
+        "substitutions": 26,
+        "wer": 0.782051282051282
+      },
+      "improved": 1,
+      "tied": 1,
+      "worse": 0,
+      "improvement_percentage_points": 1.2820512820512775
+    },
+    "TS3003c": {
+      "trials": 3,
+      "mixture": {
+        "errors": 61,
+        "reference_words": 103,
+        "insertions": 33,
+        "deletions": 10,
+        "substitutions": 18,
+        "wer": 0.5922330097087378
+      },
+      "extracted": {
+        "errors": 59,
+        "reference_words": 103,
+        "insertions": 20,
+        "deletions": 12,
+        "substitutions": 27,
+        "wer": 0.5728155339805825
+      },
+      "improved": 2,
+      "tied": 1,
+      "worse": 0,
+      "improvement_percentage_points": 1.9417475728155331
+    },
+    "TS3003d": {
+      "trials": 7,
+      "mixture": {
+        "errors": 177,
+        "reference_words": 181,
+        "insertions": 110,
+        "deletions": 16,
+        "substitutions": 51,
+        "wer": 0.9779005524861878
+      },
+      "extracted": {
+        "errors": 171,
+        "reference_words": 181,
+        "insertions": 69,
+        "deletions": 24,
+        "substitutions": 78,
+        "wer": 0.9447513812154696
+      },
+      "improved": 3,
+      "tied": 0,
+      "worse": 4,
+      "improvement_percentage_points": 3.3149171270718147
+    }
+  },
+  "scope": "Descriptive AMI DEV subset; only four related meeting families, not 100 independent meetings. No confidence interval or significance claim.",
+  "script_sha256": "8a5580155d2fc572b7a19cd75a7a61011646b49a0a91863360aef64e3688ffcb"
+}

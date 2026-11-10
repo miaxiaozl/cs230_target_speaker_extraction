@@ -1,0 +1,195 @@
+{
+  "all_split_and_enrollment_checks_passed": true,
+  "gradient_updates": 0,
+  "splits": {
+    "train": {
+      "mixtures": 5000,
+      "speakers": 251,
+      "loader_batches": [
+        {
+          "mix_shape": [
+            2,
+            1,
+            48000
+          ],
+          "target_shape": [
+            2,
+            1,
+            48000
+          ],
+          "enrollment_shape": [
+            2,
+            1,
+            80000
+          ],
+          "sum_max_error": 3.0517578125e-05
+        },
+        {
+          "mix_shape": [
+            2,
+            1,
+            48000
+          ],
+          "target_shape": [
+            2,
+            1,
+            48000
+          ],
+          "enrollment_shape": [
+            2,
+            1,
+            80000
+          ],
+          "sum_max_error": 3.0517578125e-05
+        },
+        {
+          "mix_shape": [
+            2,
+            1,
+            48000
+          ],
+          "target_shape": [
+            2,
+            1,
+            48000
+          ],
+          "enrollment_shape": [
+            2,
+            1,
+            80000
+          ],
+          "sum_max_error": 3.0517578125e-05
+        }
+      ],
+      "enrollment_source_overlap": 0,
+      "whole_utterance_validation": false
+    },
+    "dev": {
+      "mixtures": 500,
+      "speakers": 40,
+      "loader_batches": [
+        {
+          "mix_shape": [
+            2,
+            1,
+            59760
+          ],
+          "target_shape": [
+            2,
+            1,
+            59760
+          ],
+          "enrollment_shape": [
+            2,
+            1,
+            72240
+          ],
+          "sum_max_error": 3.0517578125e-05
+        },
+        {
+          "mix_shape": [
+            2,
+            1,
+            78720
+          ],
+          "target_shape": [
+            2,
+            1,
+            78720
+          ],
+          "enrollment_shape": [
+            2,
+            1,
+            80000
+          ],
+          "sum_max_error": 3.0517578125e-05
+        },
+        {
+          "mix_shape": [
+            2,
+            1,
+            70480
+          ],
+          "target_shape": [
+            2,
+            1,
+            70480
+          ],
+          "enrollment_shape": [
+            2,
+            1,
+            80000
+          ],
+          "sum_max_error": 3.0517578125e-05
+        }
+      ],
+      "enrollment_source_overlap": 0,
+      "whole_utterance_validation": true
+    },
+    "test": {
+      "mixtures": 500,
+      "speakers": 40,
+      "loader_batches": [
+        {
+          "mix_shape": [
+            2,
+            1,
+            106000
+          ],
+          "target_shape": [
+            2,
+            1,
+            106000
+          ],
+          "enrollment_shape": [
+            2,
+            1,
+            55120
+          ],
+          "sum_max_error": 3.0517578125e-05
+        },
+        {
+          "mix_shape": [
+            2,
+            1,
+            56320
+          ],
+          "target_shape": [
+            2,
+            1,
+            56320
+          ],
+          "enrollment_shape": [
+            2,
+            1,
+            80000
+          ],
+          "sum_max_error": 3.0517578125e-05
+        },
+        {
+          "mix_shape": [
+            2,
+            1,
+            65440
+          ],
+          "target_shape": [
+            2,
+            1,
+            65440
+          ],
+          "enrollment_shape": [
+            2,
+            1,
+            80000
+          ],
+          "sum_max_error": 3.0517578125e-05
+        }
+      ],
+      "enrollment_source_overlap": 0,
+      "whole_utterance_validation": true
+    }
+  },
+  "cross_split_speaker_overlap": 0,
+  "cross_split_source_utterance_overlap": 0,
+  "script_sha256": "3ecb02777dcdff19f593388342031ee2eb4ad85cd17ea1d086f909a71222d6c4"
+}

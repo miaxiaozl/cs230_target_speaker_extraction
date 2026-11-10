@@ -1,0 +1,121 @@
+{
+  "passed": true,
+  "summary": {
+    "prior_lr": {
+      "validation_si_sdr_db": {
+        "0": 8.65152915715985,
+        "256": 8.336195194445551,
+        "512": 8.068371133632958
+      },
+      "change_from_initial_db": -0.5831580235268916,
+      "updates": 512,
+      "distinct_training_mixtures": 497,
+      "checkpoint_actual_lrs": [
+        7.080647128088655e-05,
+        5.006773599460542e-05
+      ],
+      "final_checkpoint": {
+        "path": "runs/matched_windows_20261109/original32/models/checkpoint_2.pt",
+        "sha256": "11a9451fd59e6cf22d4d311b6a432a743f7f678eaaae42e80b2e0dc3409dbc90",
+        "bytes": 251874950,
+        "optimizer_steps": {
+          "min": 512,
+          "max": 512,
+          "state_entries": 506
+        },
+        "frontend": [
+          {
+            "version": 1,
+            "fft_size": 512,
+            "analysis_window": 512,
+            "synthesis_window": 512,
+            "hop_length": 128,
+            "window": "periodic_hann",
+            "center": true,
+            "pad_mode": "reflect"
+          }
+        ],
+        "parameter_changed": true
+      },
+      "training_seconds": 357.41517561599994,
+      "validation_seconds": 584.1106864550002,
+      "peak_training_allocated_mib": 4202.2646484375
+    },
+    "lower_lr": {
+      "validation_si_sdr_db": {
+        "0": 8.65152915715985,
+        "256": 8.681550031132996,
+        "512": 8.703279792157234
+      },
+      "change_from_initial_db": 0.05175063499738464,
+      "updates": 512,
+      "distinct_training_mixtures": 497,
+      "checkpoint_actual_lrs": [
+        7.080647128088656e-06,
+        5.006773599460542e-06
+      ],
+      "final_checkpoint": {
+        "path": "runs/lower_lr_original32_20261109/models/checkpoint_2.pt",
+        "sha256": "5a19781dcfa2805f70fb0bc6cacff00d604d22376de03a5f0a90a9732d77fe43",
+        "bytes": 251874950,
+        "optimizer_steps": {
+          "min": 512,
+          "max": 512,
+          "state_entries": 506
+        },
+        "frontend": [
+          {
+            "version": 1,
+            "fft_size": 512,
+            "analysis_window": 512,
+            "synthesis_window": 512,
+            "hop_length": 128,
+            "window": "periodic_hann",
+            "center": true,
+            "pad_mode": "reflect"
+          }
+        ],
+        "parameter_changed": true
+      },
+      "training_seconds": 355.2575633940014,
+      "validation_seconds": 582.1290873419985,
+      "peak_training_allocated_mib": 4202.2646484375
+    }
+  },
+  "comparisons": {
+    "lower_minus_prior_final": {
+      "mean_db": 0.6349086585242767,
+      "paired_mixture_bootstrap_95_percent": [
+        0.4252956644567836,
+        0.8395573749018657
+      ]
+    },
+    "lower_minus_unchanged": {
+      "mean_db": 0.05175063499738462,
+      "paired_mixture_bootstrap_95_percent": [
+        0.0010308541389473249,
+        0.10171377008043343
+      ]
+    }
+  },
+  "checks": {
+    "configs_only_learning_rate_and_run_metadata_differ": true,
+    "all2012_batches_and_encoder_features_match": true,
+    "fixed_validation_all500": true,
+    "strict_same_initial_weights": true,
+    "encoder_parameters_statistics_unchanged": true,
+    "exact_fresh_process_resume": true,
+    "optimizer_steps_256_to512": true,
+    "actual_checkpoint_lr_ratio_0_1": [
+      0.10000000000000002,
+      0.1
+    ],
+    "initial_per_target_score_max_abs_difference": 0.0
+  },
+  "limitations": [
+    "Single training seed and 512 updates; not convergence or full 5,000-mixture training.",
+    "Synthetic custom-validation protocol, not REAL-T WER or official full Libri2Mix benchmark.",
+    "Mixture-bootstrap intervals condition on fixed models/pool; repeated speakers and training-seed uncertainty are not fully represented."
+  ],
+  "source_script_sha256": "4972e080965ff0c9e456f87844d6bb0145d25c98ab1ab708c36196d069b943be"
+}

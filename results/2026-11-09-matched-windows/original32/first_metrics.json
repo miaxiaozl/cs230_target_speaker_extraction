@@ -1,0 +1,113 @@
+{
+  "stage": "first",
+  "completed": true,
+  "epochs": [
+    {
+      "epoch": 1,
+      "updates": 256,
+      "loss": -12.908422785811126,
+      "seconds": 178.30492673400022,
+      "peak_allocated_mib": 4195.44384765625
+    }
+  ],
+  "validation": [
+    {
+      "phase": "baseline_val",
+      "epoch": 0,
+      "mixtures": 500,
+      "loss": -8.651529170334339,
+      "si_sdr_db": 8.651529170334339,
+      "seconds": 196.47926252100024
+    },
+    {
+      "phase": "val",
+      "epoch": 1,
+      "mixtures": 500,
+      "loss": -8.336195193976163,
+      "si_sdr_db": 8.336195193976163,
+      "seconds": 192.56924621000053
+    }
+  ],
+  "resume_checks": {},
+  "checkpoints": [
+    {
+      "path": "runs/matched_windows_20261109/original32/models/checkpoint_1.pt",
+      "sha256": "6e0cf5af54b3dc0d92358c4340a02bd4651c9dfb87a459764896d951fddd59cb",
+      "bytes": 251874950,
+      "optimizer_steps": {
+        "min": 256,
+        "max": 256,
+        "state_entries": 506
+      },
+      "frontend": [
+        {
+          "version": 1,
+          "fft_size": 512,
+          "analysis_window": 512,
+          "synthesis_window": 512,
+          "hop_length": 128,
+          "window": "periodic_hann",
+          "center": true,
+          "pad_mode": "reflect"
+        }
+      ],
+      "parameter_changed": true
+    }
+  ],
+  "gradient_checks": 256,
+  "frontend": {
+    "version": 1,
+    "fft_size": 512,
+    "analysis_window": 512,
+    "synthesis_window": 512,
+    "hop_length": 128,
+    "window": "periodic_hann",
+    "center": true,
+    "pad_mode": "reflect"
+  },
+  "protocol": {
+    "batch_size_mixtures": 1,
+    "data_protocol_sha256": "439010b239cef790bc466b0b264727e0046e093e80779c19f0b06f92f67e90af",
+    "encoder_policy": "frozen parameters and BatchNorm statistics",
+    "epochs": 2,
+    "final_lr": 5e-05,
+    "gradient_clip": 5.0,
+    "id": "matched-windows-20261109-v1",
+    "initial_checkpoint_sha256": {
+      "avg_model.pt": "42b73219eefefcbba4b5da0dcb89dce292359c9f93b1a951c7b6d196da2155b3",
+      "config.yaml": "80820eb78de6639160f7124d09cbacbc8397e321d8075721e89edb7cec50a0fa"
+    },
+    "initial_lr": 0.0001,
+    "loss": "mean negative SI-SDR, available output prefix",
+    "only_experiment_variable": "symmetric active analysis/synthesis window:512 vs256; FFT512/hop128 fixed",
+    "real_t_training_used": false,
+    "retention": "Final resumable checkpoint retained for each arm; intermediate checkpoints copied locally and hash-verified before removing only those new remote intermediates",
+    "target_examples_per_batch": 2,
+    "test_split_used": false,
+    "total_updates": 512,
+    "train_crop_samples": 48000,
+    "training_epoch_seed": "4200+epoch",
+    "updates_per_epoch": 256,
+    "validation_mixtures": 500,
+    "validation_seed": 1701
+  },
+  "code_sha256": {
+    "matched_training_worker.py": "e7bbf86a6e4de30dcf1cc594cde17fd58fa05e02ea60be042e183c30b71fcde3",
+    "frontend_policy.py": "1e2552629a8edadf2ffe26d83b735617dec8c1233e5e37a4d3e28edb57d5c577",
+    "training_policy.py": "f8ccc74decbc1066577591b29bb51e3fbe1e0eeb34a087830848f8bb752ac92b",
+    "validation_policy.py": "3e96b204ae99229e99bb2a0a3b08979fc0c9fbce5a994349cbde450718779c50",
+    "train_with_frozen_encoder.py": "07af1b811a35f6fb066f9a938dfa4174c05649382aa11dc9853d63616695c375"
+  },
+  "vendor_sha256": {
+    "wesep/bin/train.py": "c59f7d31127ae751c40d271b70113bf5141130ca31ebc831cb6dc5965a7a5bda",
+    "wesep/utils/executor.py": "78ccd3de901b975089e2adf2c2f1b5c6638c3fb1303854e4070f1d28d6008b23",
+    "wesep/modules/feature/speech.py": "f8b009741851cf375fd7999f18a9f3a2360852de74c8b33834caf476b291a4e8",
+    "wesep/modules/separator/bsrnn.py": "db77ef6facb7366909e82211044f4be7c0c60d67b03a5509ae528e379ea1c4f1",
+    "wesep/models/tse_bsrnn_spk.py": "adc95703638ce4ca62637eef95fba832d5469e79d8b0f4cd8d0a26c0b5a07d9d"
+  },
+  "strict_initial_state_equal": true,
+  "encoder_state_unchanged": true,
+  "deliberate_stop_after_first_epoch": true,
+  "elapsed_seconds": 572.279286719001,
+  "trace_sha256": "3c75e68e15079500dca49703d1f107f8d650c8230e946c66426784478b989566"
+}

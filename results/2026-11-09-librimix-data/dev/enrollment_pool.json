@@ -1,0 +1,562 @@
+{
+  "1272": [
+    {
+      "utt_id": "1272-141231-0009",
+      "path": "data/librimix_subset5000/dev/enrollment/1272-141231-0009.wav"
+    },
+    {
+      "utt_id": "1272-141231-0011",
+      "path": "data/librimix_subset5000/dev/enrollment/1272-141231-0011.wav"
+    },
+    {
+      "utt_id": "1272-141231-0001",
+      "path": "data/librimix_subset5000/dev/enrollment/1272-141231-0001.wav"
+    }
+  ],
+  "1462": [
+    {
+      "utt_id": "1462-170138-0007",
+      "path": "data/librimix_subset5000/dev/enrollment/1462-170138-0007.wav"
+    },
+    {
+      "utt_id": "1462-170145-0000",
+      "path": "data/librimix_subset5000/dev/enrollment/1462-170145-0000.wav"
+    },
+    {
+      "utt_id": "1462-170145-0015",
+      "path": "data/librimix_subset5000/dev/enrollment/1462-170145-0015.wav"
+    }
+  ],
+  "1673": [
+    {
+      "utt_id": "1673-143397-0014",
+      "path": "data/librimix_subset5000/dev/enrollment/1673-143397-0014.wav"
+    },
+    {
+      "utt_id": "1673-143396-0011",
+      "path": "data/librimix_subset5000/dev/enrollment/1673-143396-0011.wav"
+    },
+    {
+      "utt_id": "1673-143396-0016",
+      "path": "data/librimix_subset5000/dev/enrollment/1673-143396-0016.wav"
+    }
+  ],
+  "174": [
+    {
+      "utt_id": "174-168635-0000",
+      "path": "data/librimix_subset5000/dev/enrollment/174-168635-0000.wav"
+    },
+    {
+      "utt_id": "174-168635-0021",
+      "path": "data/librimix_subset5000/dev/enrollment/174-168635-0021.wav"
+    },
+    {
+      "utt_id": "174-50561-0015",
+      "path": "data/librimix_subset5000/dev/enrollment/174-50561-0015.wav"
+    }
+  ],
+  "1919": [
+    {
+      "utt_id": "1919-142785-0050",
+      "path": "data/librimix_subset5000/dev/enrollment/1919-142785-0050.wav"
+    },
+    {
+      "utt_id": "1919-142785-0061",
+      "path": "data/librimix_subset5000/dev/enrollment/1919-142785-0061.wav"
+    },
+    {
+      "utt_id": "1919-142785-0042",
+      "path": "data/librimix_subset5000/dev/enrollment/1919-142785-0042.wav"
+    }
+  ],
+  "1988": [
+    {
+      "utt_id": "1988-148538-0011",
+      "path": "data/librimix_subset5000/dev/enrollment/1988-148538-0011.wav"
+    },
+    {
+      "utt_id": "1988-147956-0024",
+      "path": "data/librimix_subset5000/dev/enrollment/1988-147956-0024.wav"
+    },
+    {
+      "utt_id": "1988-147956-0000",
+      "path": "data/librimix_subset5000/dev/enrollment/1988-147956-0000.wav"
+    }
+  ],
+  "1993": [
+    {
+      "utt_id": "1993-147149-0027",
+      "path": "data/librimix_subset5000/dev/enrollment/1993-147149-0027.wav"
+    },
+    {
+      "utt_id": "1993-147149-0008",
+      "path": "data/librimix_subset5000/dev/enrollment/1993-147149-0008.wav"
+    },
+    {
+      "utt_id": "1993-147149-0005",
+      "path": "data/librimix_subset5000/dev/enrollment/1993-147149-0005.wav"
+    }
+  ],
+  "2035": [
+    {
+      "utt_id": "2035-152373-0005",
+      "path": "data/librimix_subset5000/dev/enrollment/2035-152373-0005.wav"
+    },
+    {
+      "utt_id": "2035-147961-0011",
+      "path": "data/librimix_subset5000/dev/enrollment/2035-147961-0011.wav"
+    },
+    {
+      "utt_id": "2035-147961-0039",
+      "path": "data/librimix_subset5000/dev/enrollment/2035-147961-0039.wav"
+    }
+  ],
+  "2078": [
+    {
+      "utt_id": "2078-142845-0010",
+      "path": "data/librimix_subset5000/dev/enrollment/2078-142845-0010.wav"
+    },
+    {
+      "utt_id": "2078-142845-0009",
+      "path": "data/librimix_subset5000/dev/enrollment/2078-142845-0009.wav"
+    },
+    {
+      "utt_id": "2078-142845-0020",
+      "path": "data/librimix_subset5000/dev/enrollment/2078-142845-0020.wav"
+    }
+  ],
+  "2086": [
+    {
+      "utt_id": "2086-149220-0019",
+      "path": "data/librimix_subset5000/dev/enrollment/2086-149220-0019.wav"
+    },
+    {
+      "utt_id": "2086-149220-0001",
+      "path": "data/librimix_subset5000/dev/enrollment/2086-149220-0001.wav"
+    },
+    {
+      "utt_id": "2086-149220-0041",
+      "path": "data/librimix_subset5000/dev/enrollment/2086-149220-0041.wav"
+    }
+  ],
+  "2277": [
+    {
+      "utt_id": "2277-149874-0016",
+      "path": "data/librimix_subset5000/dev/enrollment/2277-149874-0016.wav"
+    },
+    {
+      "utt_id": "2277-149897-0035",
+      "path": "data/librimix_subset5000/dev/enrollment/2277-149897-0035.wav"
+    },
+    {
+      "utt_id": "2277-149897-0005",
+      "path": "data/librimix_subset5000/dev/enrollment/2277-149897-0005.wav"
+    }
+  ],
+  "2412": [
+    {
+      "utt_id": "2412-153954-0013",
+      "path": "data/librimix_subset5000/dev/enrollment/2412-153954-0013.wav"
+    },
+    {
+      "utt_id": "2412-153948-0011",
+      "path": "data/librimix_subset5000/dev/enrollment/2412-153948-0011.wav"
+    },
+    {
+      "utt_id": "2412-153954-0001",
+      "path": "data/librimix_subset5000/dev/enrollment/2412-153954-0001.wav"
+    }
+  ],
+  "2428": [
+    {
+      "utt_id": "2428-83705-0040",
+      "path": "data/librimix_subset5000/dev/enrollment/2428-83705-0040.wav"
+    },
+    {
+      "utt_id": "2428-83705-0034",
+      "path": "data/librimix_subset5000/dev/enrollment/2428-83705-0034.wav"
+    },
+    {
+      "utt_id": "2428-83705-0016",
+      "path": "data/librimix_subset5000/dev/enrollment/2428-83705-0016.wav"
+    }
+  ],
+  "251": [
+    {
+      "utt_id": "251-137823-0018",
+      "path": "data/librimix_subset5000/dev/enrollment/251-137823-0018.wav"
+    },
+    {
+      "utt_id": "251-136532-0005",
+      "path": "data/librimix_subset5000/dev/enrollment/251-136532-0005.wav"
+    },
+    {
+      "utt_id": "251-118436-0001",
+      "path": "data/librimix_subset5000/dev/enrollment/251-118436-0001.wav"
+    }
+  ],
+  "2803": [
+    {
+      "utt_id": "2803-161169-0012",
+      "path": "data/librimix_subset5000/dev/enrollment/2803-161169-0012.wav"
+    },
+    {
+      "utt_id": "2803-154320-0000",
+      "path": "data/librimix_subset5000/dev/enrollment/2803-154320-0000.wav"
+    },
+    {
+      "utt_id": "2803-154328-0022",
+      "path": "data/librimix_subset5000/dev/enrollment/2803-154328-0022.wav"
+    }
+  ],
+  "2902": [
+    {
+      "utt_id": "2902-9008-0007",
+      "path": "data/librimix_subset5000/dev/enrollment/2902-9008-0007.wav"
+    },
+    {
+      "utt_id": "2902-9008-0014",
+      "path": "data/librimix_subset5000/dev/enrollment/2902-9008-0014.wav"
+    },
+    {
+      "utt_id": "2902-9006-0006",
+      "path": "data/librimix_subset5000/dev/enrollment/2902-9006-0006.wav"
+    }
+  ],
+  "3000": [
+    {
+      "utt_id": "3000-15664-0016",
+      "path": "data/librimix_subset5000/dev/enrollment/3000-15664-0016.wav"
+    },
+    {
+      "utt_id": "3000-15664-0037",
+      "path": "data/librimix_subset5000/dev/enrollment/3000-15664-0037.wav"
+    },
+    {
+      "utt_id": "3000-15664-0007",
+      "path": "data/librimix_subset5000/dev/enrollment/3000-15664-0007.wav"
+    }
+  ],
+  "3081": [
+    {
+      "utt_id": "3081-166546-0045",
+      "path": "data/librimix_subset5000/dev/enrollment/3081-166546-0045.wav"
+    },
+    {
+      "utt_id": "3081-166546-0020",
+      "path": "data/librimix_subset5000/dev/enrollment/3081-166546-0020.wav"
+    },
+    {
+      "utt_id": "3081-166546-0086",
+      "path": "data/librimix_subset5000/dev/enrollment/3081-166546-0086.wav"
+    }
+  ],
+  "3170": [
+    {
+      "utt_id": "3170-137482-0021",
+      "path": "data/librimix_subset5000/dev/enrollment/3170-137482-0021.wav"
+    },
+    {
+      "utt_id": "3170-137482-0035",
+      "path": "data/librimix_subset5000/dev/enrollment/3170-137482-0035.wav"
+    },
+    {
+      "utt_id": "3170-137482-0048",
+      "path": "data/librimix_subset5000/dev/enrollment/3170-137482-0048.wav"
+    }
+  ],
+  "3536": [
+    {
+      "utt_id": "3536-23268-0008",
+      "path": "data/librimix_subset5000/dev/enrollment/3536-23268-0008.wav"
+    },
+    {
+      "utt_id": "3536-23268-0019",
+      "path": "data/librimix_subset5000/dev/enrollment/3536-23268-0019.wav"
+    },
+    {
+      "utt_id": "3536-8226-0002",
+      "path": "data/librimix_subset5000/dev/enrollment/3536-8226-0002.wav"
+    }
+  ],
+  "3576": [
+    {
+      "utt_id": "3576-138058-0027",
+      "path": "data/librimix_subset5000/dev/enrollment/3576-138058-0027.wav"
+    },
+    {
+      "utt_id": "3576-138058-0022",
+      "path": "data/librimix_subset5000/dev/enrollment/3576-138058-0022.wav"
+    },
+    {
+      "utt_id": "3576-138058-0017",
+      "path": "data/librimix_subset5000/dev/enrollment/3576-138058-0017.wav"
+    }
+  ],
+  "3752": [
+    {
+      "utt_id": "3752-4943-0021",
+      "path": "data/librimix_subset5000/dev/enrollment/3752-4943-0021.wav"
+    },
+    {
+      "utt_id": "3752-4944-0039",
+      "path": "data/librimix_subset5000/dev/enrollment/3752-4944-0039.wav"
+    },
+    {
+      "utt_id": "3752-4943-0009",
+      "path": "data/librimix_subset5000/dev/enrollment/3752-4943-0009.wav"
+    }
+  ],
+  "3853": [
+    {
+      "utt_id": "3853-163249-0029",
+      "path": "data/librimix_subset5000/dev/enrollment/3853-163249-0029.wav"
+    },
+    {
+      "utt_id": "3853-163249-0005",
+      "path": "data/librimix_subset5000/dev/enrollment/3853-163249-0005.wav"
+    },
+    {
+      "utt_id": "3853-163249-0000",
+      "path": "data/librimix_subset5000/dev/enrollment/3853-163249-0000.wav"
+    }
+  ],
+  "422": [
+    {
+      "utt_id": "422-122949-0021",
+      "path": "data/librimix_subset5000/dev/enrollment/422-122949-0021.wav"
+    },
+    {
+      "utt_id": "422-122949-0034",
+      "path": "data/librimix_subset5000/dev/enrollment/422-122949-0034.wav"
+    },
+    {
+      "utt_id": "422-122949-0013",
+      "path": "data/librimix_subset5000/dev/enrollment/422-122949-0013.wav"
+    }
+  ],
+  "5338": [
+    {
+      "utt_id": "5338-284437-0029",
+      "path": "data/librimix_subset5000/dev/enrollment/5338-284437-0029.wav"
+    },
+    {
+      "utt_id": "5338-24615-0003",
+      "path": "data/librimix_subset5000/dev/enrollment/5338-24615-0003.wav"
+    },
+    {
+      "utt_id": "5338-284437-0004",
+      "path": "data/librimix_subset5000/dev/enrollment/5338-284437-0004.wav"
+    }
+  ],
+  "5536": [
+    {
+      "utt_id": "5536-43359-0007",
+      "path": "data/librimix_subset5000/dev/enrollment/5536-43359-0007.wav"
+    },
+    {
+      "utt_id": "5536-43363-0018",
+      "path": "data/librimix_subset5000/dev/enrollment/5536-43363-0018.wav"
+    },
+    {
+      "utt_id": "5536-43358-0006",
+      "path": "data/librimix_subset5000/dev/enrollment/5536-43358-0006.wav"
+    }
+  ],
+  "5694": [
+    {
+      "utt_id": "5694-64038-0001",
+      "path": "data/librimix_subset5000/dev/enrollment/5694-64038-0001.wav"
+    },
+    {
+      "utt_id": "5694-64029-0007",
+      "path": "data/librimix_subset5000/dev/enrollment/5694-64029-0007.wav"
+    },
+    {
+      "utt_id": "5694-64038-0014",
+      "path": "data/librimix_subset5000/dev/enrollment/5694-64038-0014.wav"
+    }
+  ],
+  "5895": [
+    {
+      "utt_id": "5895-34615-0002",
+      "path": "data/librimix_subset5000/dev/enrollment/5895-34615-0002.wav"
+    },
+    {
+      "utt_id": "5895-34615-0015",
+      "path": "data/librimix_subset5000/dev/enrollment/5895-34615-0015.wav"
+    },
+    {
+      "utt_id": "5895-34629-0022",
+      "path": "data/librimix_subset5000/dev/enrollment/5895-34629-0022.wav"
+    }
+  ],
+  "6241": [
+    {
+      "utt_id": "6241-66616-0024",
+      "path": "data/librimix_subset5000/dev/enrollment/6241-66616-0024.wav"
+    },
+    {
+      "utt_id": "6241-61943-0016",
+      "path": "data/librimix_subset5000/dev/enrollment/6241-61943-0016.wav"
+    },
+    {
+      "utt_id": "6241-61943-0009",
+      "path": "data/librimix_subset5000/dev/enrollment/6241-61943-0009.wav"
+    }
+  ],
+  "6295": [
+    {
+      "utt_id": "6295-64301-0028",
+      "path": "data/librimix_subset5000/dev/enrollment/6295-64301-0028.wav"
+    },
+    {
+      "utt_id": "6295-64301-0017",
+      "path": "data/librimix_subset5000/dev/enrollment/6295-64301-0017.wav"
+    },
+    {
+      "utt_id": "6295-64301-0003",
+      "path": "data/librimix_subset5000/dev/enrollment/6295-64301-0003.wav"
+    }
+  ],
+  "6313": [
+    {
+      "utt_id": "6313-76958-0025",
+      "path": "data/librimix_subset5000/dev/enrollment/6313-76958-0025.wav"
+    },
+    {
+      "utt_id": "6313-66125-0021",
+      "path": "data/librimix_subset5000/dev/enrollment/6313-66125-0021.wav"
+    },
+    {
+      "utt_id": "6313-76958-0017",
+      "path": "data/librimix_subset5000/dev/enrollment/6313-76958-0017.wav"
+    }
+  ],
+  "6319": [
+    {
+      "utt_id": "6319-64726-0006",
+      "path": "data/librimix_subset5000/dev/enrollment/6319-64726-0006.wav"
+    },
+    {
+      "utt_id": "6319-275224-0008",
+      "path": "data/librimix_subset5000/dev/enrollment/6319-275224-0008.wav"
+    },
+    {
+      "utt_id": "6319-275224-0003",
+      "path": "data/librimix_subset5000/dev/enrollment/6319-275224-0003.wav"
+    }
+  ],
+  "6345": [
+    {
+      "utt_id": "6345-64257-0011",
+      "path": "data/librimix_subset5000/dev/enrollment/6345-64257-0011.wav"
+    },
+    {
+      "utt_id": "6345-93302-0029",
+      "path": "data/librimix_subset5000/dev/enrollment/6345-93302-0029.wav"
+    },
+    {
+      "utt_id": "6345-64257-0004",
+      "path": "data/librimix_subset5000/dev/enrollment/6345-64257-0004.wav"
+    }
+  ],
+  "652": [
+    {
+      "utt_id": "652-129742-0018",
+      "path": "data/librimix_subset5000/dev/enrollment/652-129742-0018.wav"
+    },
+    {
+      "utt_id": "652-130726-0016",
+      "path": "data/librimix_subset5000/dev/enrollment/652-130726-0016.wav"
+    },
+    {
+      "utt_id": "652-129742-0017",
+      "path": "data/librimix_subset5000/dev/enrollment/652-129742-0017.wav"
+    }
+  ],
+  "777": [
+    {
+      "utt_id": "777-126732-0076",
+      "path": "data/librimix_subset5000/dev/enrollment/777-126732-0076.wav"
+    },
+    {
+      "utt_id": "777-126732-0013",
+      "path": "data/librimix_subset5000/dev/enrollment/777-126732-0013.wav"
+    },
+    {
+      "utt_id": "777-126732-0006",
+      "path": "data/librimix_subset5000/dev/enrollment/777-126732-0006.wav"
+    }
+  ],
+  "7850": [
+    {
+      "utt_id": "7850-286674-0012",
+      "path": "data/librimix_subset5000/dev/enrollment/7850-286674-0012.wav"
+    },
+    {
+      "utt_id": "7850-73752-0006",
+      "path": "data/librimix_subset5000/dev/enrollment/7850-73752-0006.wav"
+    },
+    {
+      "utt_id": "7850-281318-0004",
+      "path": "data/librimix_subset5000/dev/enrollment/7850-281318-0004.wav"
+    }
+  ],
+  "7976": [
+    {
+      "utt_id": "7976-110124-0010",
+      "path": "data/librimix_subset5000/dev/enrollment/7976-110124-0010.wav"
+    },
+    {
+      "utt_id": "7976-105575-0018",
+      "path": "data/librimix_subset5000/dev/enrollment/7976-105575-0018.wav"
+    },
+    {
+      "utt_id": "7976-110124-0013",
+      "path": "data/librimix_subset5000/dev/enrollment/7976-110124-0013.wav"
+    }
+  ],
+  "8297": [
+    {
+      "utt_id": "8297-275156-0006",
+      "path": "data/librimix_subset5000/dev/enrollment/8297-275156-0006.wav"
+    },
+    {
+      "utt_id": "8297-275156-0007",
+      "path": "data/librimix_subset5000/dev/enrollment/8297-275156-0007.wav"
+    },
+    {
+      "utt_id": "8297-275154-0007",
+      "path": "data/librimix_subset5000/dev/enrollment/8297-275154-0007.wav"
+    }
+  ],
+  "84": [
+    {
+      "utt_id": "84-121550-0011",
+      "path": "data/librimix_subset5000/dev/enrollment/84-121550-0011.wav"
+    },
+    {
+      "utt_id": "84-121550-0022",
+      "path": "data/librimix_subset5000/dev/enrollment/84-121550-0022.wav"
+    },
+    {
+      "utt_id": "84-121550-0002",
+      "path": "data/librimix_subset5000/dev/enrollment/84-121550-0002.wav"
+    }
+  ],
+  "8842": [
+    {
+      "utt_id": "8842-302203-0008",
+      "path": "data/librimix_subset5000/dev/enrollment/8842-302203-0008.wav"
+    },
+    {
+      "utt_id": "8842-302196-0007",
+      "path": "data/librimix_subset5000/dev/enrollment/8842-302196-0007.wav"
+    },
+    {
+      "utt_id": "8842-302201-0012",
+      "path": "data/librimix_subset5000/dev/enrollment/8842-302201-0012.wav"
+    }
+  ]
+}

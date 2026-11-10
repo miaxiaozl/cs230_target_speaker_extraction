@@ -1,0 +1,1937 @@
+{
+  "dataset": "REAL-TSE/REAL-T",
+  "revision": "39ca3b88ffd4ce6078c1d045a3e8711fa2bd2f17",
+  "split": "DEV",
+  "subset": "AMI",
+  "language": "en",
+  "metadata_source": "REAL-T-dev/DEV/AMI_meta.csv",
+  "metadata_sha256": "2ce8edff0c6c1c9efe69ab94f635a31499a11adf43d671887d6b2a27966bc008",
+  "license": "REAL-T CC BY-SA 4.0; underlying AMI CC BY 4.0; attribution in references.bib and dataset card.",
+  "seed": 20261109,
+  "selection_rule": "Retain the original 20 pairings and order exactly. Exclude the original smoke mixture. Use the original 5\u201330 s and >=5 whitespace reference-word eligibility filters. For every remaining unique mixture, choose one enrollment by SHA256 rank dev100:20261109:mixture|enrollment. Append from the least-represented available recording, using SHA256 recording/mix ranks for ties. Freeze before new scoring; never replace trials based on scores.",
+  "eligible_unique_mixtures": 121,
+  "pilot_selection_sha256": "4db83cc6d33c30906f7950590f444300edffee23a3d1116f095ac341ce1dbcea",
+  "retained_pilot_trials": 20,
+  "new_trials": 80,
+  "recording_counts": {
+    "EN2002a": 13,
+    "EN2002b": 12,
+    "EN2002c": 12,
+    "EN2002d": 12,
+    "ES2004a": 8,
+    "ES2004b": 4,
+    "ES2004c": 6,
+    "ES2004d": 12,
+    "IS1009a": 1,
+    "IS1009b": 3,
+    "IS1009c": 1,
+    "IS1009d": 4,
+    "TS3003b": 2,
+    "TS3003c": 3,
+    "TS3003d": 7
+  },
+  "excluded_smoke_mixture": "EN2002d_mixture_590.94_597.38",
+  "trials": [
+    {
+      "trial_id": "dev100_001",
+      "pilot_trial_id": "dev20_01",
+      "row": {
+        "mixture_utterance": "TS3003b_mixture_889.39_906.83",
+        "enrolment_speakers_utterance": "TS3003a_MTD009PM_596.78_607.44",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MTD009PM",
+        "gender": "M",
+        "speaker_ratio": "0.67",
+        "mixture_ratio": "0.33",
+        "enrolment_speakers_duration": "10.66",
+        "mixture_overlap_duration": "5.77",
+        "mixture_duration": "17.44",
+        "ground_truth_transcript": "yeah that is right maybe we can 1st listen to your presentation and then we have a little discussion about the requirements and design"
+      }
+    },
+    {
+      "trial_id": "dev100_002",
+      "pilot_trial_id": "dev20_02",
+      "row": {
+        "mixture_utterance": "ES2004c_mixture_807.97_819.17",
+        "enrolment_speakers_utterance": "ES2004c_FEE013_1912.67_1920.76",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "FEE013",
+        "gender": "F",
+        "speaker_ratio": "0.85",
+        "mixture_ratio": "0.46",
+        "enrolment_speakers_duration": "8.09",
+        "mixture_overlap_duration": "5.17",
+        "mixture_duration": "11.2",
+        "ground_truth_transcript": "can we think about that cause if we are doing the kinetic thing and it is well add it in to think about"
+      }
+    },
+    {
+      "trial_id": "dev100_003",
+      "pilot_trial_id": "dev20_03",
+      "row": {
+        "mixture_utterance": "ES2004d_mixture_1443.76_1457.22",
+        "enrolment_speakers_utterance": "ES2004d_MEO015_1713.26_1725.81",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MEO015",
+        "gender": "M",
+        "speaker_ratio": "0.65",
+        "mixture_ratio": "0.44",
+        "enrolment_speakers_duration": "12.55",
+        "mixture_overlap_duration": "5.95",
+        "mixture_duration": "13.46",
+        "ground_truth_transcript": "what i feel is customers never said anything about the battery it is internal nobody looks into the battery but shape and colors that is something we should not comprimi"
+      }
+    },
+    {
+      "trial_id": "dev100_004",
+      "pilot_trial_id": "dev20_04",
+      "row": {
+        "mixture_utterance": "EN2002b_mixture_536.65_560.10",
+        "enrolment_speakers_utterance": "EN2002b_FEO072_1351.84_1362.32",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEO072",
+        "gender": "F",
+        "speaker_ratio": "0.63",
+        "mixture_ratio": "0.24",
+        "enrolment_speakers_duration": "10.48",
+        "mixture_overlap_duration": "5.52",
+        "mixture_duration": "23.45",
+        "ground_truth_transcript": "we should probably d sorry we should probably do another responsibility of packages as well that is what he hinted that we should also indicate who who is responsible for what from now on well you could put you know yeah i do not know"
+      }
+    },
+    {
+      "trial_id": "dev100_005",
+      "pilot_trial_id": "dev20_05",
+      "row": {
+        "mixture_utterance": "IS1009c_mixture_1687.20_1699.99",
+        "enrolment_speakers_utterance": "IS1009c_FIO087_498.50_507.12",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FIO087",
+        "gender": "F",
+        "speaker_ratio": "0.68",
+        "mixture_ratio": "0.61",
+        "enrolment_speakers_duration": "8.62",
+        "mixture_overlap_duration": "7.8",
+        "mixture_duration": "12.79",
+        "ground_truth_transcript": "and supplements like different types of features buttons like can have a f mute button or a swapping button recogniser yes"
+      }
+    },
+    {
+      "trial_id": "dev100_006",
+      "pilot_trial_id": "dev20_06",
+      "row": {
+        "mixture_utterance": "TS3003c_mixture_971.11_997.73",
+        "enrolment_speakers_utterance": "TS3003d_MTD0010ID_1227.04_1232.99",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "2",
+        "speaker": "MTD0010ID",
+        "gender": "M",
+        "speaker_ratio": "0.74",
+        "mixture_ratio": "0.27",
+        "enrolment_speakers_duration": "5.95",
+        "mixture_overlap_duration": "7.24",
+        "mixture_duration": "26.62",
+        "ground_truth_transcript": "yes w there there are 4 options we could use the basic normal battery a hand dynamo but i do not think that is really an option you do not want to swing before you can watch television solar cells but not every room is very light so it is not a very good option or the kinetic energy"
+      }
+    },
+    {
+      "trial_id": "dev100_007",
+      "pilot_trial_id": "dev20_07",
+      "row": {
+        "mixture_utterance": "IS1009b_mixture_1985.04_2014.63",
+        "enrolment_speakers_utterance": "IS1009c_FIE088_1660.26_1666.48",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FIE088",
+        "gender": "F",
+        "speaker_ratio": "0.75",
+        "mixture_ratio": "0.51",
+        "enrolment_speakers_duration": "6.22",
+        "mixture_overlap_duration": "14.98",
+        "mixture_duration": "29.59",
+        "ground_truth_transcript": "but i think i i think to sum it up the target group is basically everybody if money permits we can address some features for some subgroups within that do we agree do we do we agree on on that in principle like money will tell whether we will be able to do that or not okay so now i understand it is lunch break"
+      }
+    },
+    {
+      "trial_id": "dev100_008",
+      "pilot_trial_id": "dev20_08",
+      "row": {
+        "mixture_utterance": "EN2002d_mixture_1521.63_1537.63",
+        "enrolment_speakers_utterance": "EN2002a_FEO070_1798.18_1809.91",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "FEO070",
+        "gender": "F",
+        "speaker_ratio": "0.79",
+        "mixture_ratio": "0.42",
+        "enrolment_speakers_duration": "11.73",
+        "mixture_overlap_duration": "6.71",
+        "mixture_duration": "16.0",
+        "ground_truth_transcript": "in our timeline we r put in 25th and that is the friday i think yeah i am just that is why i am trying to find his his dates whatever"
+      }
+    },
+    {
+      "trial_id": "dev100_009",
+      "pilot_trial_id": "dev20_09",
+      "row": {
+        "mixture_utterance": "ES2004b_mixture_2248.69_2268.48",
+        "enrolment_speakers_utterance": "ES2004c_FEE013_1912.67_1920.76",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEE013",
+        "gender": "F",
+        "speaker_ratio": "0.8",
+        "mixture_ratio": "0.41",
+        "enrolment_speakers_duration": "8.09",
+        "mixture_overlap_duration": "8.18",
+        "mixture_duration": "19.79",
+        "ground_truth_transcript": "we have got the buttons but i think we will work through that with the design of it yes yes and we have talked about there being an alarm or something a beeping for being lost"
+      }
+    },
+    {
+      "trial_id": "dev100_010",
+      "pilot_trial_id": "dev20_10",
+      "row": {
+        "mixture_utterance": "IS1009a_mixture_663.80_684.01",
+        "enrolment_speakers_utterance": "IS1009d_FIO089_1559.17_1566.91",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FIO089",
+        "gender": "F",
+        "speaker_ratio": "0.71",
+        "mixture_ratio": "0.48",
+        "enrolment_speakers_duration": "7.74",
+        "mixture_overlap_duration": "9.66",
+        "mixture_duration": "20.21",
+        "ground_truth_transcript": "well because you are s because you are silly because people are silly i mean it could be on well i if it were like on top of your bookcase and you usually kept it on the coffee table you know well maybe we have to move along okay"
+      }
+    },
+    {
+      "trial_id": "dev100_011",
+      "pilot_trial_id": "dev20_11",
+      "row": {
+        "mixture_utterance": "ES2004a_mixture_815.22_834.54",
+        "enrolment_speakers_utterance": "ES2004a_FEE013_95.66_115.95",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEE013",
+        "gender": "F",
+        "speaker_ratio": "0.58",
+        "mixture_ratio": "0.54",
+        "enrolment_speakers_duration": "20.29",
+        "mixture_overlap_duration": "10.48",
+        "mixture_duration": "19.32",
+        "ground_truth_transcript": "my grandad can answer his mobile phone but he could not even dream of texting or something like that i do not think they tape things i do not think they use"
+      }
+    },
+    {
+      "trial_id": "dev100_012",
+      "pilot_trial_id": "dev20_12",
+      "row": {
+        "mixture_utterance": "EN2002c_mixture_632.85_654.31",
+        "enrolment_speakers_utterance": "EN2002c_MEE071_1079.14_1090.65",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MEE071",
+        "gender": "M",
+        "speaker_ratio": "0.79",
+        "mixture_ratio": "0.35",
+        "enrolment_speakers_duration": "11.51",
+        "mixture_overlap_duration": "7.57",
+        "mixture_duration": "21.46",
+        "ground_truth_transcript": "what we want yeah i thought the other stuff was more important anyway so i did that 1st no design the gui 1st and cause it it w the problem is if you change the classes it the object is serial numbers change and you can not re load the object so all the processing has to be done over again and i have not quite finished it so"
+      }
+    },
+    {
+      "trial_id": "dev100_013",
+      "pilot_trial_id": "dev20_13",
+      "row": {
+        "mixture_utterance": "TS3003d_mixture_2016.37_2025.42",
+        "enrolment_speakers_utterance": "TS3003a_MTD009PM_50.08_58.14",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MTD009PM",
+        "gender": "M",
+        "speaker_ratio": "0.81",
+        "mixture_ratio": "0.57",
+        "enrolment_speakers_duration": "8.06",
+        "mixture_overlap_duration": "5.14",
+        "mixture_duration": "9.05",
+        "ground_truth_transcript": "no it is because of the finance sheet yeah the room was yeah"
+      }
+    },
+    {
+      "trial_id": "dev100_014",
+      "pilot_trial_id": "dev20_14",
+      "row": {
+        "mixture_utterance": "EN2002a_mixture_2106.03_2125.21",
+        "enrolment_speakers_utterance": "EN2002a_FEO070_2069.57_2074.93",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEO070",
+        "gender": "F",
+        "speaker_ratio": "0.81",
+        "mixture_ratio": "0.61",
+        "enrolment_speakers_duration": "5.36",
+        "mixture_overlap_duration": "11.65",
+        "mixture_duration": "19.18",
+        "ground_truth_transcript": "0 yeah yeah and now we have 7% of the course already done is quite good so if y if you are okay with having 0"
+      }
+    },
+    {
+      "trial_id": "dev100_015",
+      "pilot_trial_id": "dev20_15",
+      "row": {
+        "mixture_utterance": "IS1009d_mixture_1676.40_1702.96",
+        "enrolment_speakers_utterance": "IS1009b_FIO089_875.55_882.70",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "FIO089",
+        "gender": "F",
+        "speaker_ratio": "1.0",
+        "mixture_ratio": "0.24",
+        "enrolment_speakers_duration": "7.15",
+        "mixture_overlap_duration": "6.41",
+        "mixture_duration": "26.56",
+        "ground_truth_transcript": "well then again if we are going to do the speech recognition thing we are gon there going to be some buttons that are going to have to be added for that for the recording of the the speech so that that is where we are going to have to do maybe we can eliminate one of the mute buttons instead of having 2 mute buttons and then maybe we can do something with the"
+      }
+    },
+    {
+      "trial_id": "dev100_016",
+      "pilot_trial_id": "dev20_16",
+      "row": {
+        "mixture_utterance": "TS3003b_mixture_1561.87_1588.17",
+        "enrolment_speakers_utterance": "TS3003c_MTD012ME_401.92_422.35",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MTD012ME",
+        "gender": "M",
+        "speaker_ratio": "0.61",
+        "mixture_ratio": "0.31",
+        "enrolment_speakers_duration": "20.43",
+        "mixture_overlap_duration": "8.16",
+        "mixture_duration": "26.3",
+        "ground_truth_transcript": "i think if you if you only l nah think if you are going to include teletext you do i think many people like to use that cause if you should if you want to switch from channel one to like 35 you do not want to push the next channel button 35 times"
+      }
+    },
+    {
+      "trial_id": "dev100_017",
+      "pilot_trial_id": "dev20_17",
+      "row": {
+        "mixture_utterance": "ES2004c_mixture_1549.26_1575.97",
+        "enrolment_speakers_utterance": "ES2004d_MEO015_1713.26_1725.81",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MEO015",
+        "gender": "M",
+        "speaker_ratio": "0.84",
+        "mixture_ratio": "0.26",
+        "enrolment_speakers_duration": "12.55",
+        "mixture_overlap_duration": "6.86",
+        "mixture_duration": "26.71",
+        "ground_truth_transcript": "okay and 2nd as already discussed with william we are going to have m maybe a g g u i interface in the f in the middle of the flip top and g graphic user interface basically which is what we d do in computer have icons or touch pad or whatever which is like you have on a l icons or something y you have is a good example of g u i graphic user interface"
+      }
+    },
+    {
+      "trial_id": "dev100_018",
+      "pilot_trial_id": "dev20_18",
+      "row": {
+        "mixture_utterance": "ES2004d_mixture_956.00_975.68",
+        "enrolment_speakers_utterance": "ES2004b_MEE014_212.37_218.53",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MEE014",
+        "gender": "M",
+        "speaker_ratio": "0.57",
+        "mixture_ratio": "0.37",
+        "enrolment_speakers_duration": "6.16",
+        "mixture_overlap_duration": "7.26",
+        "mixture_duration": "19.68",
+        "ground_truth_transcript": "i think it would probably be a a stand it would be a stand it would be quite loud so it would be s p yeah yeah yeah one"
+      }
+    },
+    {
+      "trial_id": "dev100_019",
+      "pilot_trial_id": "dev20_19",
+      "row": {
+        "mixture_utterance": "EN2002b_mixture_481.87_497.90",
+        "enrolment_speakers_utterance": "EN2002b_FEO072_1351.84_1362.32",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEO072",
+        "gender": "F",
+        "speaker_ratio": "0.84",
+        "mixture_ratio": "0.5",
+        "enrolment_speakers_duration": "10.48",
+        "mixture_overlap_duration": "8.04",
+        "mixture_duration": "16.03",
+        "ground_truth_transcript": "yeah that is right i i really want to do it i mean it is not it is not going to be difficult if at least have all the information pop up that is already in the meta data file that is going to be no work at all so it is definitely going to be something there"
+      }
+    },
+    {
+      "trial_id": "dev100_020",
+      "pilot_trial_id": "dev20_20",
+      "row": {
+        "mixture_utterance": "TS3003c_mixture_1983.47_2001.10",
+        "enrolment_speakers_utterance": "TS3003b_MTD011UID_708.93_714.91",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "2",
+        "speaker": "MTD011UID",
+        "gender": "M",
+        "speaker_ratio": "1.0",
+        "mixture_ratio": "0.38",
+        "enrolment_speakers_duration": "5.98",
+        "mixture_overlap_duration": "6.67",
+        "mixture_duration": "17.63",
+        "ground_truth_transcript": "yeah we can make it that is the top so this top this down maybe it is possible to make this side like let us see"
+      }
+    },
+    {
+      "trial_id": "dev100_021",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002a_mixture_1600.30_1624.31",
+        "enrolment_speakers_utterance": "EN2002b_MEE073_124.56_131.02",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MEE073",
+        "gender": "M",
+        "speaker_ratio": "1.0",
+        "mixture_ratio": "0.23",
+        "enrolment_speakers_duration": "6.46",
+        "mixture_overlap_duration": "5.61",
+        "mixture_duration": "24.01",
+        "ground_truth_transcript": "search and well sure why not could not be that hard well it will be you know still limited version of you know the next query search but no no will not be the whole thing then like we can just decide sort of things that we do want to do yeah well actually most are just dialog acts and what else was there"
+      }
+    },
+    {
+      "trial_id": "dev100_022",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002c_mixture_2808.19_2818.27",
+        "enrolment_speakers_utterance": "EN2002b_MEE073_1471.66_1498.32",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MEE073",
+        "gender": "M",
+        "speaker_ratio": "0.95",
+        "mixture_ratio": "0.71",
+        "enrolment_speakers_duration": "26.66",
+        "mixture_overlap_duration": "7.14",
+        "mixture_duration": "10.08",
+        "ground_truth_transcript": "well right now it is not doing anything so i don i do not know i do not know what what it is doing but yeah well i thou yeah yeah i think so yeah"
+      }
+    },
+    {
+      "trial_id": "dev100_023",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004b_mixture_807.25_820.83",
+        "enrolment_speakers_utterance": "ES2004d_FEE016_671.90_679.52",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "FEE016",
+        "gender": "F",
+        "speaker_ratio": "0.92",
+        "mixture_ratio": "0.42",
+        "enrolment_speakers_duration": "7.62",
+        "mixture_overlap_duration": "5.74",
+        "mixture_duration": "13.58",
+        "ground_truth_transcript": "i will have t i will have to move it will not i whoops will it manage bit more 0 dear"
+      }
+    },
+    {
+      "trial_id": "dev100_024",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "IS1009d_mixture_1776.11_1793.11",
+        "enrolment_speakers_utterance": "IS1009b_FIE088_1709.84_1721.18",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FIE088",
+        "gender": "F",
+        "speaker_ratio": "0.75",
+        "mixture_ratio": "0.4",
+        "enrolment_speakers_duration": "11.34",
+        "mixture_overlap_duration": "6.81",
+        "mixture_duration": "17.0",
+        "ground_truth_transcript": "and then the next question is are we happy with the leadership of this project and i think team work i think was very very good i think we really yeah"
+      }
+    },
+    {
+      "trial_id": "dev100_025",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "TS3003d_mixture_1061.60_1076.19",
+        "enrolment_speakers_utterance": "TS3003d_MTD0010ID_1227.04_1232.99",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MTD0010ID",
+        "gender": "M",
+        "speaker_ratio": "0.63",
+        "mixture_ratio": "0.42",
+        "enrolment_speakers_duration": "5.95",
+        "mixture_overlap_duration": "6.08",
+        "mixture_duration": "14.59",
+        "ground_truth_transcript": "what if you have to scroll to page 88888 yeah okay"
+      }
+    },
+    {
+      "trial_id": "dev100_026",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "IS1009b_mixture_1904.37_1927.28",
+        "enrolment_speakers_utterance": "IS1009a_FIE088_259.98_272.57",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FIE088",
+        "gender": "F",
+        "speaker_ratio": "0.84",
+        "mixture_ratio": "0.28",
+        "enrolment_speakers_duration": "12.59",
+        "mixture_overlap_duration": "6.51",
+        "mixture_duration": "22.91",
+        "ground_truth_transcript": "you know yes that is right and but like if if then everybody is is is tired of the fluorescent blue and of the striped or whatever they have as another one in the package then they can go to the store and for a few francs or euros whatever they can buy an alternate package with another 2 colors in it you know for example you know"
+      }
+    },
+    {
+      "trial_id": "dev100_027",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002d_mixture_362.67_390.69",
+        "enrolment_speakers_utterance": "EN2002c_MEE071_690.62_699.34",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MEE071",
+        "gender": "M",
+        "speaker_ratio": "0.64",
+        "mixture_ratio": "0.34",
+        "enrolment_speakers_duration": "8.72",
+        "mixture_overlap_duration": "9.49",
+        "mixture_duration": "28.02",
+        "ground_truth_transcript": "no looked alright the only the only thing is the it is not the start up screen is not too pretty but the the s it does not matter too much no it is not it is not it is not a it is not the top priority is it yeah i think it would look better on windows as well actually cause it java uses the native windows does not it so"
+      }
+    },
+    {
+      "trial_id": "dev100_028",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004a_mixture_563.10_588.02",
+        "enrolment_speakers_utterance": "ES2004b_FEE013_161.17_166.91",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEE013",
+        "gender": "F",
+        "speaker_ratio": "0.67",
+        "mixture_ratio": "0.3",
+        "enrolment_speakers_duration": "5.74",
+        "mixture_overlap_duration": "7.53",
+        "mixture_duration": "24.92",
+        "ground_truth_transcript": "that was fun right finance wise we have got a selling price at \u20ac25 which i do not actually know what that is in pounds at all any ideas d 1517 okay that is expensive"
+      }
+    },
+    {
+      "trial_id": "dev100_029",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "TS3003c_mixture_1488.78_1500.98",
+        "enrolment_speakers_utterance": "TS3003a_MTD009PM_596.78_607.44",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "2",
+        "speaker": "MTD009PM",
+        "gender": "M",
+        "speaker_ratio": "0.79",
+        "mixture_ratio": "0.41",
+        "enrolment_speakers_duration": "10.66",
+        "mixture_overlap_duration": "5.04",
+        "mixture_duration": "12.2",
+        "ground_truth_transcript": "on which you can apply yeah remote controls on which you can apply different case covers for example"
+      }
+    },
+    {
+      "trial_id": "dev100_030",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002a_mixture_1550.35_1574.99",
+        "enrolment_speakers_utterance": "EN2002b_MEE073_124.56_131.02",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MEE073",
+        "gender": "M",
+        "speaker_ratio": "0.67",
+        "mixture_ratio": "0.59",
+        "enrolment_speakers_duration": "6.46",
+        "mixture_overlap_duration": "14.53",
+        "mixture_duration": "24.64",
+        "ground_truth_transcript": "alright yeah fine yeah i will be happy when this week is over yeah well i do not know is that about it then or anything else we need to discuss"
+      }
+    },
+    {
+      "trial_id": "dev100_031",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002c_mixture_2484.54_2495.51",
+        "enrolment_speakers_utterance": "EN2002c_MEE071_1079.14_1090.65",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MEE071",
+        "gender": "M",
+        "speaker_ratio": "0.72",
+        "mixture_ratio": "0.61",
+        "enrolment_speakers_duration": "11.51",
+        "mixture_overlap_duration": "6.71",
+        "mixture_duration": "10.97",
+        "ground_truth_transcript": "friday morning 30 clock i do not know maybe i do i am not sure what i am doing this weekend"
+      }
+    },
+    {
+      "trial_id": "dev100_032",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004c_mixture_1284.93_1311.92",
+        "enrolment_speakers_utterance": "ES2004d_MEE014_392.32_398.24",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MEE014",
+        "gender": "M",
+        "speaker_ratio": "0.81",
+        "mixture_ratio": "0.28",
+        "enrolment_speakers_duration": "5.92",
+        "mixture_overlap_duration": "7.53",
+        "mixture_duration": "26.99",
+        "ground_truth_transcript": "w also with the yeah you could have a flat screen inside yeah but i am just wondering whether we want an l c d screen inside it would not be like full color it would just be black and white but there would be touch touch buttons so you would not be pressing down on em w or we could have rubber buttons which are made of this material which is anti r s i"
+      }
+    },
+    {
+      "trial_id": "dev100_033",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002b_mixture_1452.70_1471.06",
+        "enrolment_speakers_utterance": "EN2002c_MEE071_414.29_419.82",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "2",
+        "speaker": "MEE071",
+        "gender": "M",
+        "speaker_ratio": "0.9",
+        "mixture_ratio": "0.29",
+        "enrolment_speakers_duration": "5.53",
+        "mixture_overlap_duration": "5.41",
+        "mixture_duration": "18.36",
+        "ground_truth_transcript": "so if we can do it with nite stuff do it with nite stuff i think otherwise you are going to be s java trying to do s it was just so complicated it was ridiculous do not believe it you have to d start defining object models like the nite thing and getting all bizarre w weird things it was mad"
+      }
+    },
+    {
+      "trial_id": "dev100_034",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004b_mixture_2202.30_2226.21",
+        "enrolment_speakers_utterance": "ES2004b_FEE013_144.78_159.50",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "FEE013",
+        "gender": "F",
+        "speaker_ratio": "0.79",
+        "mixture_ratio": "0.22",
+        "enrolment_speakers_duration": "14.72",
+        "mixture_overlap_duration": "5.21",
+        "mixture_duration": "23.91",
+        "ground_truth_transcript": "it is kinda takes the place of having a button to press for the date and having the button to press for the channel things like that it could be it c it yes it could be adv advertisement feature rather than design feature you know drawing attention to that"
+      }
+    },
+    {
+      "trial_id": "dev100_035",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "IS1009d_mixture_687.30_703.94",
+        "enrolment_speakers_utterance": "IS1009b_FIO089_875.55_882.70",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "FIO089",
+        "gender": "F",
+        "speaker_ratio": "0.86",
+        "mixture_ratio": "0.52",
+        "enrolment_speakers_duration": "7.15",
+        "mixture_overlap_duration": "8.7",
+        "mixture_duration": "16.64",
+        "ground_truth_transcript": "and these on both sides they are mute so you can push either one okay and this brings the menu up on the screen this brings the menu up on the screen and the orange ones are"
+      }
+    },
+    {
+      "trial_id": "dev100_036",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "TS3003d_mixture_604.34_629.24",
+        "enrolment_speakers_utterance": "TS3003c_MTD011UID_593.37_609.73",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MTD011UID",
+        "gender": "M",
+        "speaker_ratio": "0.57",
+        "mixture_ratio": "0.22",
+        "enrolment_speakers_duration": "16.36",
+        "mixture_overlap_duration": "5.42",
+        "mixture_duration": "24.9",
+        "ground_truth_transcript": "yeah there were 2 for one big button but they are more expensive than the small ones yeah so it is just a"
+      }
+    },
+    {
+      "trial_id": "dev100_037",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "IS1009b_mixture_1945.47_1970.66",
+        "enrolment_speakers_utterance": "IS1009a_FIE088_107.86_118.21",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FIE088",
+        "gender": "F",
+        "speaker_ratio": "1.0",
+        "mixture_ratio": "0.25",
+        "enrolment_speakers_duration": "10.35",
+        "mixture_overlap_duration": "6.42",
+        "mixture_duration": "25.19",
+        "ground_truth_transcript": "well i think i think the idea here is to to to d design one remote and what the only change is going to be the funct d t yeah the functional functional cosmetics if you want to put it that way having maybe larger buttons or buttons that light up or buttons that are slightly differently shaped for people either for children"
+      }
+    },
+    {
+      "trial_id": "dev100_038",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002d_mixture_1766.92_1784.56",
+        "enrolment_speakers_utterance": "EN2002a_FEO072_816.53_822.42",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "2",
+        "speaker": "FEO072",
+        "gender": "F",
+        "speaker_ratio": "0.85",
+        "mixture_ratio": "0.35",
+        "enrolment_speakers_duration": "5.89",
+        "mixture_overlap_duration": "6.21",
+        "mixture_duration": "17.64",
+        "ground_truth_transcript": "well y y this this is the icon by the way yeah maybe you want to do left handed yeah one left click highlights the the result in whatever you have got open"
+      }
+    },
+    {
+      "trial_id": "dev100_039",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004a_mixture_390.41_406.30",
+        "enrolment_speakers_utterance": "ES2004d_MEE014_392.32_398.24",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MEE014",
+        "gender": "M",
+        "speaker_ratio": "1.0",
+        "mixture_ratio": "0.42",
+        "enrolment_speakers_duration": "5.92",
+        "mixture_overlap_duration": "6.68",
+        "mixture_duration": "15.89",
+        "ground_truth_transcript": "yeah it can be a crocodile it can be a crocodile well it was it was an at 1st firstly it was an attempt at a t rex and then it sort of changed into a pelican but it can be a crocodile now actually"
+      }
+    },
+    {
+      "trial_id": "dev100_040",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004d_mixture_1402.78_1424.03",
+        "enrolment_speakers_utterance": "ES2004b_MEE014_1406.91_1423.79",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MEE014",
+        "gender": "M",
+        "speaker_ratio": "0.78",
+        "mixture_ratio": "0.35",
+        "enrolment_speakers_duration": "16.88",
+        "mixture_overlap_duration": "7.43",
+        "mixture_duration": "21.25",
+        "ground_truth_transcript": "c it might you might you might be assuming that that is in euros it could be in dollars and then it would be fine because the exchange range would make it about 12 no"
+      }
+    },
+    {
+      "trial_id": "dev100_041",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002a_mixture_1810.16_1834.76",
+        "enrolment_speakers_utterance": "EN2002b_MEE073_124.56_131.02",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MEE073",
+        "gender": "M",
+        "speaker_ratio": "0.84",
+        "mixture_ratio": "0.47",
+        "enrolment_speakers_duration": "6.46",
+        "mixture_overlap_duration": "11.57",
+        "mixture_duration": "24.6",
+        "ground_truth_transcript": "0 just like the basic so like no sorry yeah just like all the and seeing the code and just sort of how just see the basics of what you have done like just get a a quick look over and just the basics yeah or like like you know the class paths all that sort of thing like just just say okay well here is you know everything is basic in set up and then just yeah just jump right in yeah"
+      }
+    },
+    {
+      "trial_id": "dev100_042",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002c_mixture_2544.06_2568.34",
+        "enrolment_speakers_utterance": "EN2002d_FEO072_836.02_841.64",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "FEO072",
+        "gender": "F",
+        "speaker_ratio": "0.89",
+        "mixture_ratio": "0.66",
+        "enrolment_speakers_duration": "5.62",
+        "mixture_overlap_duration": "15.93",
+        "mixture_duration": "24.28",
+        "ground_truth_transcript": "right i will write i will write this meeting up and i will send it to pernilla as well no because she is not here i collect meeting summaries yeah no we should probably do that at end depending on"
+      }
+    },
+    {
+      "trial_id": "dev100_043",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004c_mixture_1448.49_1466.90",
+        "enrolment_speakers_utterance": "ES2004d_FEE016_671.90_679.52",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "FEE016",
+        "gender": "F",
+        "speaker_ratio": "0.74",
+        "mixture_ratio": "0.4",
+        "enrolment_speakers_duration": "7.62",
+        "mixture_overlap_duration": "7.44",
+        "mixture_duration": "18.41",
+        "ground_truth_transcript": "yeah i know what you mean it is with us using the ideas for a mobile ph it is with us using the ideas for mobile phones i kinda got sidetracked onto that i think okay trying to think of other features we can build in that would not cost too much but maybe we will leave that one on the side"
+      }
+    },
+    {
+      "trial_id": "dev100_044",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002b_mixture_1122.11_1145.18",
+        "enrolment_speakers_utterance": "EN2002d_FEO072_836.02_841.64",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "FEO072",
+        "gender": "F",
+        "speaker_ratio": "0.79",
+        "mixture_ratio": "0.23",
+        "enrolment_speakers_duration": "5.62",
+        "mixture_overlap_duration": "5.39",
+        "mixture_duration": "23.07",
+        "ground_truth_transcript": "no but i know what it is called and that comes with a whole load of highlighting extras as well as i said you know if you if you left click on something for example it highlights automatically so maybe it comes with something clever as well yeah no i am sure it has not got pane in it nite"
+      }
+    },
+    {
+      "trial_id": "dev100_045",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004b_mixture_1496.05_1519.96",
+        "enrolment_speakers_utterance": "ES2004b_MEE014_212.37_218.53",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MEE014",
+        "gender": "M",
+        "speaker_ratio": "0.63",
+        "mixture_ratio": "0.32",
+        "enrolment_speakers_duration": "6.16",
+        "mixture_overlap_duration": "7.77",
+        "mixture_duration": "23.91",
+        "ground_truth_transcript": "yeah i yeah i was just thinking about how you could combat that cause without without doing something where you have to move your arm around to change the channel and it becomes yeah yeah speech recognition but yeah"
+      }
+    },
+    {
+      "trial_id": "dev100_046",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "IS1009d_mixture_1847.17_1871.57",
+        "enrolment_speakers_utterance": "IS1009c_FIE088_1660.26_1666.48",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FIE088",
+        "gender": "F",
+        "speaker_ratio": "0.79",
+        "mixture_ratio": "0.37",
+        "enrolment_speakers_duration": "6.22",
+        "mixture_overlap_duration": "9.06",
+        "mixture_duration": "24.4",
+        "ground_truth_transcript": "are the costs within budget yes yes is the project evaluated yes then celebration so i i thank you all very much i think this was very good and"
+      }
+    },
+    {
+      "trial_id": "dev100_047",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "TS3003d_mixture_383.36_402.53",
+        "enrolment_speakers_utterance": "TS3003b_MTD0010ID_944.10_959.90",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MTD0010ID",
+        "gender": "M",
+        "speaker_ratio": "0.84",
+        "mixture_ratio": "0.26",
+        "enrolment_speakers_duration": "15.8",
+        "mixture_overlap_duration": "5.05",
+        "mixture_duration": "19.17",
+        "ground_truth_transcript": "yeah they are it is rather hard to draw on the white board but they are supposed to be equal sized round with a with a little logo on it for the for the volume the the triangle and stuff just for recognition"
+      }
+    },
+    {
+      "trial_id": "dev100_048",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002d_mixture_871.57_892.53",
+        "enrolment_speakers_utterance": "EN2002d_FEO070_1014.30_1027.91",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEO070",
+        "gender": "F",
+        "speaker_ratio": "0.99",
+        "mixture_ratio": "0.71",
+        "enrolment_speakers_duration": "13.61",
+        "mixture_overlap_duration": "14.84",
+        "mixture_duration": "20.96",
+        "ground_truth_transcript": "we have the g big yellow one maybe no huh yeah yeah that would be good ah no"
+      }
+    },
+    {
+      "trial_id": "dev100_049",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004a_mixture_948.28_959.39",
+        "enrolment_speakers_utterance": "ES2004c_MEO015_1598.70_1607.84",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MEO015",
+        "gender": "M",
+        "speaker_ratio": "0.86",
+        "mixture_ratio": "0.61",
+        "enrolment_speakers_duration": "9.14",
+        "mixture_overlap_duration": "6.73",
+        "mixture_duration": "11.11",
+        "ground_truth_transcript": "s it might it might save a b bit of space it is i instead of looking bulky it might look small but it might have its cost implications"
+      }
+    },
+    {
+      "trial_id": "dev100_050",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004d_mixture_1689.06_1712.41",
+        "enrolment_speakers_utterance": "ES2004a_FEE016_474.38_479.47",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEE016",
+        "gender": "F",
+        "speaker_ratio": "0.68",
+        "mixture_ratio": "0.28",
+        "enrolment_speakers_duration": "5.09",
+        "mixture_overlap_duration": "6.52",
+        "mixture_duration": "23.35",
+        "ground_truth_transcript": "although we had our separate tasks there was so much interaction so much that we needed to bounce off each other and i have certainly felt heard listened to in that in relevant areas we have been able to you know give and take and adjust our remit where necessary"
+      }
+    },
+    {
+      "trial_id": "dev100_051",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002a_mixture_1083.41_1105.23",
+        "enrolment_speakers_utterance": "EN2002c_MEE071_1079.14_1090.65",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MEE071",
+        "gender": "M",
+        "speaker_ratio": "0.95",
+        "mixture_ratio": "0.4",
+        "enrolment_speakers_duration": "11.51",
+        "mixture_overlap_duration": "8.76",
+        "mixture_duration": "21.82",
+        "ground_truth_transcript": "i have been trying to g write something to read the x m l and get rid of it and i can get rid of it but i am having trouble putting it anywhere else so it will come up on the screen for the moment i have not managed to put it into a vector or whatever in java to play with it but i guess it is not very difficult yeah in java yeah yeah"
+      }
+    },
+    {
+      "trial_id": "dev100_052",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002c_mixture_2298.14_2314.91",
+        "enrolment_speakers_utterance": "EN2002b_FEO072_1351.84_1362.32",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "FEO072",
+        "gender": "F",
+        "speaker_ratio": "1.0",
+        "mixture_ratio": "0.51",
+        "enrolment_speakers_duration": "10.48",
+        "mixture_overlap_duration": "8.54",
+        "mixture_duration": "16.77",
+        "ground_truth_transcript": "yeah it would just be nice to have some basic information on on each of the meetings yeah i am thinking that that updates depending on what you have got highlighted yeah maybe that is the best idea then so you have got a drop down menu a search a search button not search go button"
+      }
+    },
+    {
+      "trial_id": "dev100_053",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004c_mixture_1151.91_1181.09",
+        "enrolment_speakers_utterance": "ES2004c_FEE016_290.88_306.43",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEE016",
+        "gender": "F",
+        "speaker_ratio": "0.68",
+        "mixture_ratio": "0.42",
+        "enrolment_speakers_duration": "15.55",
+        "mixture_overlap_duration": "12.2",
+        "mixture_duration": "29.18",
+        "ground_truth_transcript": "it does mark quite easily too if you let it fall i have got a mobile phone myself which is titanium and it does mark very easily if you drop it i was just wondering if we make the basic mold out of plastic but have like a rubber cover that goes over that would give the spongy feel that also allows us to kind of have different fasciae for the phone like a rubber sleeve almost yeah"
+      }
+    },
+    {
+      "trial_id": "dev100_054",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002b_mixture_229.82_251.33",
+        "enrolment_speakers_utterance": "EN2002a_FEO070_2069.57_2074.93",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEO070",
+        "gender": "F",
+        "speaker_ratio": "0.94",
+        "mixture_ratio": "0.77",
+        "enrolment_speakers_duration": "5.36",
+        "mixture_overlap_duration": "16.51",
+        "mixture_duration": "21.51",
+        "ground_truth_transcript": "she never said that and i am being like i do not know not a native speaker of english i think is but what whatever"
+      }
+    },
+    {
+      "trial_id": "dev100_055",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "TS3003d_mixture_1475.54_1498.93",
+        "enrolment_speakers_utterance": "TS3003d_MTD009PM_1133.04_1140.78",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MTD009PM",
+        "gender": "M",
+        "speaker_ratio": "0.68",
+        "mixture_ratio": "0.28",
+        "enrolment_speakers_duration": "7.74",
+        "mixture_overlap_duration": "6.5",
+        "mixture_duration": "23.39",
+        "ground_truth_transcript": "no but i think i think the most that is right we can let l we can stick it out a bit like a old old buttons maybe that is recognizable for them as well yeah that is a good one"
+      }
+    },
+    {
+      "trial_id": "dev100_056",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002d_mixture_1161.02_1190.63",
+        "enrolment_speakers_utterance": "EN2002b_MEE073_959.57_965.89",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "2",
+        "speaker": "MEE073",
+        "gender": "M",
+        "speaker_ratio": "0.86",
+        "mixture_ratio": "0.24",
+        "enrolment_speakers_duration": "6.32",
+        "mixture_overlap_duration": "7.1",
+        "mixture_duration": "29.61",
+        "ground_truth_transcript": "so i do not know do we want to set an actual hard deadline for like did when exactly were we going to start the evaluation kay well we yeah i guess well we can still come up with like test cases or whatever for for the people and just yeah come up with scenarios that sort of thing i mean that is that is fairly straight forward and could actually be fun yeah exactly that is true just brain storm yeah yeah"
+      }
+    },
+    {
+      "trial_id": "dev100_057",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004a_mixture_884.29_912.41",
+        "enrolment_speakers_utterance": "ES2004d_MEE014_392.32_398.24",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MEE014",
+        "gender": "M",
+        "speaker_ratio": "0.51",
+        "mixture_ratio": "0.19",
+        "enrolment_speakers_duration": "5.92",
+        "mixture_overlap_duration": "5.28",
+        "mixture_duration": "28.12",
+        "ground_truth_transcript": "yeah i do not i do not know how for 20 fi or \u20ac12 50 how much of a excellent screen you could get you would you would have to sort of keep it down to a black and white l c d thing anyway i would assume"
+      }
+    },
+    {
+      "trial_id": "dev100_058",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004d_mixture_1546.86_1564.68",
+        "enrolment_speakers_utterance": "ES2004b_FEE013_161.17_166.91",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "FEE013",
+        "gender": "F",
+        "speaker_ratio": "0.97",
+        "mixture_ratio": "0.49",
+        "enrolment_speakers_duration": "5.74",
+        "mixture_overlap_duration": "8.69",
+        "mixture_duration": "17.82",
+        "ground_truth_transcript": "make the price fit and then say if we would had our budget we would have had this because it also sets it apart from the crowd they like their gadgets they like something that is completely different it is s something completely different associated with your company right okay so"
+      }
+    },
+    {
+      "trial_id": "dev100_059",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002a_mixture_469.39_494.00",
+        "enrolment_speakers_utterance": "EN2002b_MEE073_124.56_131.02",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MEE073",
+        "gender": "M",
+        "speaker_ratio": "0.48",
+        "mixture_ratio": "0.37",
+        "enrolment_speakers_duration": "6.46",
+        "mixture_overlap_duration": "9.12",
+        "mixture_duration": "24.61",
+        "ground_truth_transcript": "like we have the the right click menu you will have the menu right click it but instead of like have a default double click so if there is a de so it will be a choice from the menu but yeah exactly yeah yeah"
+      }
+    },
+    {
+      "trial_id": "dev100_060",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002c_mixture_2050.15_2079.43",
+        "enrolment_speakers_utterance": "EN2002d_MEE073_1441.44_1446.46",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MEE073",
+        "gender": "M",
+        "speaker_ratio": "0.67",
+        "mixture_ratio": "0.23",
+        "enrolment_speakers_duration": "5.02",
+        "mixture_overlap_duration": "6.79",
+        "mixture_duration": "29.28",
+        "ground_truth_transcript": "no no that is not what i am suggesting no i am just saying like these are just like a lot of programs well kind of lame programs do have that sort of thing 1st just cause they do not want people to have to go through all the menus and search themselves and just like do commonly used tasks or just exit and just let me use the program you know as well so"
+      }
+    },
+    {
+      "trial_id": "dev100_061",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004c_mixture_1627.01_1652.47",
+        "enrolment_speakers_utterance": "ES2004b_FEE013_161.17_166.91",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEE013",
+        "gender": "F",
+        "speaker_ratio": "0.71",
+        "mixture_ratio": "0.31",
+        "enrolment_speakers_duration": "5.74",
+        "mixture_overlap_duration": "7.95",
+        "mixture_duration": "25.46",
+        "ground_truth_transcript": "yeah that is what i was just saying and then have the and then have the l c d at the top and then be able to touch that for the other controls so have the the volume and the program things like that on the lower side okay"
+      }
+    },
+    {
+      "trial_id": "dev100_062",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002b_mixture_567.90_580.77",
+        "enrolment_speakers_utterance": "EN2002a_FEO070_1798.18_1809.91",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "2",
+        "speaker": "FEO070",
+        "gender": "F",
+        "speaker_ratio": "1.0",
+        "mixture_ratio": "0.42",
+        "enrolment_speakers_duration": "11.73",
+        "mixture_overlap_duration": "5.4",
+        "mixture_duration": "12.87",
+        "ground_truth_transcript": "yeah should we i do not know do you think mike about our things that we had together should we i mean now yeah i mean we have it now like inverted and you have the other but what about the m"
+      }
+    },
+    {
+      "trial_id": "dev100_063",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "TS3003d_mixture_2564.19_2579.77",
+        "enrolment_speakers_utterance": "TS3003a_MTD009PM_50.08_58.14",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MTD009PM",
+        "gender": "M",
+        "speaker_ratio": "0.69",
+        "mixture_ratio": "0.36",
+        "enrolment_speakers_duration": "8.06",
+        "mixture_overlap_duration": "5.58",
+        "mixture_duration": "15.58",
+        "ground_truth_transcript": "yeah questionnaire i think you all get a questionnaire in in your room and then i will meet you in i think about 10 minutes or something okay thank you"
+      }
+    },
+    {
+      "trial_id": "dev100_064",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002d_mixture_2016.66_2029.80",
+        "enrolment_speakers_utterance": "EN2002a_FEO072_816.53_822.42",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "FEO072",
+        "gender": "F",
+        "speaker_ratio": "0.72",
+        "mixture_ratio": "0.46",
+        "enrolment_speakers_duration": "5.89",
+        "mixture_overlap_duration": "6.05",
+        "mixture_duration": "13.14",
+        "ground_truth_transcript": "just just take that away the the local check box because yeah because in the start up screen you can not have a"
+      }
+    },
+    {
+      "trial_id": "dev100_065",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004a_mixture_519.74_536.80",
+        "enrolment_speakers_utterance": "ES2004a_FEE016_474.38_479.47",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "FEE016",
+        "gender": "F",
+        "speaker_ratio": "0.97",
+        "mixture_ratio": "0.33",
+        "enrolment_speakers_duration": "5.09",
+        "mixture_overlap_duration": "5.65",
+        "mixture_duration": "17.06",
+        "ground_truth_transcript": "indepen independent right did you say they are good at golf are they 00 right okay i am not good at golf i would say they are quite free spirited flying around everywhere doing their own thing"
+      }
+    },
+    {
+      "trial_id": "dev100_066",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004d_mixture_90.84_111.03",
+        "enrolment_speakers_utterance": "ES2004c_MEE014_1220.69_1249.62",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MEE014",
+        "gender": "M",
+        "speaker_ratio": "0.68",
+        "mixture_ratio": "0.36",
+        "enrolment_speakers_duration": "28.93",
+        "mixture_overlap_duration": "7.24",
+        "mixture_duration": "20.19",
+        "ground_truth_transcript": "is that for us okay yeah shall i show i will show though do you do you want to do you want to sh do you want to hold it and i will i will show you the presentation can i just nick your"
+      }
+    },
+    {
+      "trial_id": "dev100_067",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002a_mixture_1196.48_1210.46",
+        "enrolment_speakers_utterance": "EN2002a_MEE071_1119.34_1130.62",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MEE071",
+        "gender": "M",
+        "speaker_ratio": "0.91",
+        "mixture_ratio": "0.69",
+        "enrolment_speakers_duration": "11.28",
+        "mixture_overlap_duration": "9.64",
+        "mixture_duration": "13.98",
+        "ground_truth_transcript": "more diffi it was it was not marked but it was i had to sit there and think about it for a bit which is a bit irritating yeah but s p n l p yeah"
+      }
+    },
+    {
+      "trial_id": "dev100_068",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002c_mixture_1584.61_1606.11",
+        "enrolment_speakers_utterance": "EN2002a_FEO072_68.77_84.81",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "FEO072",
+        "gender": "F",
+        "speaker_ratio": "0.66",
+        "mixture_ratio": "0.4",
+        "enrolment_speakers_duration": "16.04",
+        "mixture_overlap_duration": "8.58",
+        "mixture_duration": "21.5",
+        "ground_truth_transcript": "yeah that is what i am thinking too yeah well do we want to do we want to sort of but then the main idea was more like to to speed it up speed the search up because n x t over the over the whole of the corpus was just not feasible but it would be"
+      }
+    },
+    {
+      "trial_id": "dev100_069",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002b_mixture_581.98_599.27",
+        "enrolment_speakers_utterance": "EN2002b_MEE073_124.56_131.02",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "2",
+        "speaker": "MEE073",
+        "gender": "M",
+        "speaker_ratio": "0.83",
+        "mixture_ratio": "0.59",
+        "enrolment_speakers_duration": "6.46",
+        "mixture_overlap_duration": "10.21",
+        "mixture_duration": "17.29",
+        "ground_truth_transcript": "0 well if we are skipping the audio one and then things got easier yeah yeah have you taken any more of a look at it have you taken any more of a look at it at the disfluenc okay yeah okay we could probably"
+      }
+    },
+    {
+      "trial_id": "dev100_070",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "TS3003d_mixture_1700.90_1722.18",
+        "enrolment_speakers_utterance": "TS3003b_MTD009PM_187.79_198.19",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MTD009PM",
+        "gender": "M",
+        "speaker_ratio": "0.7",
+        "mixture_ratio": "0.44",
+        "enrolment_speakers_duration": "10.4",
+        "mixture_overlap_duration": "9.28",
+        "mixture_duration": "21.28",
+        "ground_truth_transcript": "very subtitles buttons yeah 7 yeah so we have got \u00a220 for our docking station huh yeah that is right"
+      }
+    },
+    {
+      "trial_id": "dev100_071",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002d_mixture_65.86_86.54",
+        "enrolment_speakers_utterance": "EN2002d_FEO070_1014.30_1027.91",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEO070",
+        "gender": "F",
+        "speaker_ratio": "1.0",
+        "mixture_ratio": "0.29",
+        "enrolment_speakers_duration": "13.61",
+        "mixture_overlap_duration": "5.9",
+        "mixture_duration": "20.68",
+        "ground_truth_transcript": "okay keep an eye if i am dropping this cause just seem ah as i said it does not seem very s perhaps sweater or maybe if i set it here on the this brand thing are they on yeah on"
+      }
+    },
+    {
+      "trial_id": "dev100_072",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004a_mixture_492.88_518.75",
+        "enrolment_speakers_utterance": "ES2004d_FEE016_671.90_679.52",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEE016",
+        "gender": "F",
+        "speaker_ratio": "1.0",
+        "mixture_ratio": "0.31",
+        "enrolment_speakers_duration": "7.62",
+        "mixture_overlap_duration": "7.91",
+        "mixture_duration": "25.87",
+        "ground_truth_transcript": "and somewhere there is a body behind that is my dreadful that is the worst yet that is it is meant to be an eagle you can tell it is a flying animal could have been a seagull i never thought of a seagull an eagle again i am thinking on my feet goodness i suppose they are all so independent i would put that one down again da dum"
+      }
+    },
+    {
+      "trial_id": "dev100_073",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004d_mixture_925.22_945.41",
+        "enrolment_speakers_utterance": "ES2004d_FEE016_671.90_679.52",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "FEE016",
+        "gender": "F",
+        "speaker_ratio": "0.89",
+        "mixture_ratio": "0.44",
+        "enrolment_speakers_duration": "7.62",
+        "mixture_overlap_duration": "8.87",
+        "mixture_duration": "20.19",
+        "ground_truth_transcript": "and finally last but not least easy to locate now we talked about voice recognition we talked about a beeper have we really have the designers come to any dec real decision on that it was the i am here thing yep and are we happy with the costs on that that is going to be feasible cost wise"
+      }
+    },
+    {
+      "trial_id": "dev100_074",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002a_mixture_25.34_45.73",
+        "enrolment_speakers_utterance": "EN2002a_FEO070_1059.79_1077.82",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEO070",
+        "gender": "F",
+        "speaker_ratio": "0.62",
+        "mixture_ratio": "0.37",
+        "enrolment_speakers_duration": "18.03",
+        "mixture_overlap_duration": "7.49",
+        "mixture_duration": "20.39",
+        "ground_truth_transcript": "yeah yeah good start 0 i do not mind as well this was not a good start"
+      }
+    },
+    {
+      "trial_id": "dev100_075",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002c_mixture_1607.28_1627.59",
+        "enrolment_speakers_utterance": "EN2002a_FEO072_68.77_84.81",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "FEO072",
+        "gender": "F",
+        "speaker_ratio": "0.81",
+        "mixture_ratio": "0.63",
+        "enrolment_speakers_duration": "16.04",
+        "mixture_overlap_duration": "12.72",
+        "mixture_duration": "20.31",
+        "ground_truth_transcript": "no but the general inverted file 0 yeah yeah yeah yeah that would just be a nice extra yeah i i was not sure if it was or not true it is true so what it is only interim"
+      }
+    },
+    {
+      "trial_id": "dev100_076",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002b_mixture_307.62_330.78",
+        "enrolment_speakers_utterance": "EN2002b_MEE073_124.56_131.02",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MEE073",
+        "gender": "M",
+        "speaker_ratio": "0.75",
+        "mixture_ratio": "0.49",
+        "enrolment_speakers_duration": "6.46",
+        "mixture_overlap_duration": "11.34",
+        "mixture_duration": "23.16",
+        "ground_truth_transcript": "yep okay right actually d yeah was there anything else we wanted to add to the time line i mean essentially it was what like f you can not see it right there here i will s here is the old one well that is that is the orig this the original one yeah yeah which just copied straight out"
+      }
+    },
+    {
+      "trial_id": "dev100_077",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002d_mixture_113.25_124.54",
+        "enrolment_speakers_utterance": "EN2002a_FEO070_2069.57_2074.93",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEO070",
+        "gender": "F",
+        "speaker_ratio": "0.89",
+        "mixture_ratio": "0.75",
+        "enrolment_speakers_duration": "5.36",
+        "mixture_overlap_duration": "8.46",
+        "mixture_duration": "11.29",
+        "ground_truth_transcript": "what was that a answer well okay i was just about to"
+      }
+    },
+    {
+      "trial_id": "dev100_078",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004a_mixture_356.08_368.08",
+        "enrolment_speakers_utterance": "ES2004b_MEE014_212.37_218.53",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MEE014",
+        "gender": "M",
+        "speaker_ratio": "0.77",
+        "mixture_ratio": "0.64",
+        "enrolment_speakers_duration": "6.16",
+        "mixture_overlap_duration": "7.67",
+        "mixture_duration": "12.0",
+        "ground_truth_transcript": "thanks alright okay well since you guys have chosen the ones i wanted to do i will have to have to go for something a bit random"
+      }
+    },
+    {
+      "trial_id": "dev100_079",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004d_mixture_2039.71_2056.66",
+        "enrolment_speakers_utterance": "ES2004b_FEE013_161.17_166.91",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "2",
+        "speaker": "FEE013",
+        "gender": "F",
+        "speaker_ratio": "0.88",
+        "mixture_ratio": "0.39",
+        "enrolment_speakers_duration": "5.74",
+        "mixture_overlap_duration": "6.64",
+        "mixture_duration": "16.95",
+        "ground_truth_transcript": "well it is innovation for money is sake the the people have to keep buying yeah and you can not get you have got your handset that works fine but you can not get the battery anymore for that type of phone because the phones have moved on things like that yes"
+      }
+    },
+    {
+      "trial_id": "dev100_080",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002a_mixture_1306.94_1330.19",
+        "enrolment_speakers_utterance": "EN2002b_FEO072_1351.84_1362.32",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEO072",
+        "gender": "F",
+        "speaker_ratio": "0.63",
+        "mixture_ratio": "0.24",
+        "enrolment_speakers_duration": "10.48",
+        "mixture_overlap_duration": "5.64",
+        "mixture_duration": "23.25",
+        "ground_truth_transcript": "yeah yeah so i do not know if you have looked at the search query s language but it is like a dollar a text say yeah and then yeah because every every of all of these"
+      }
+    },
+    {
+      "trial_id": "dev100_081",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002c_mixture_1842.40_1871.59",
+        "enrolment_speakers_utterance": "EN2002d_FEO072_836.02_841.64",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "FEO072",
+        "gender": "F",
+        "speaker_ratio": "1.0",
+        "mixture_ratio": "0.24",
+        "enrolment_speakers_duration": "5.62",
+        "mixture_overlap_duration": "7.01",
+        "mixture_duration": "29.19",
+        "ground_truth_transcript": "so to come back to the start up screen i am i am i am i am very unsure about what that should look like i mean we want to for the part where you can choose choose the the meeting what kind of information do you want to have about the meeting i mean the u the the longer name obviously if there is one cause they do not all have a longer name what the users that spoke the users that took part but then that is probably pretty much the same for the same group"
+      }
+    },
+    {
+      "trial_id": "dev100_082",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002b_mixture_1032.62_1060.19",
+        "enrolment_speakers_utterance": "EN2002b_MEE073_124.56_131.02",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "2",
+        "speaker": "MEE073",
+        "gender": "M",
+        "speaker_ratio": "0.95",
+        "mixture_ratio": "0.18",
+        "enrolment_speakers_duration": "6.46",
+        "mixture_overlap_duration": "5.09",
+        "mixture_duration": "27.57",
+        "ground_truth_transcript": "yeah yeah it is just like from past experience i have there is goofy little things that happen and it just does not let you save certain things and it is just kinda trying to to do a different kind of to go to a different window so if you want to go to the actual highlight the transcript or highlight the topic or highlight the summary at that point that is sorta where it starts getting a little bit tricky cause you are working with an event handler within the one panel or list box or whatever it is and"
+      }
+    },
+    {
+      "trial_id": "dev100_083",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002d_mixture_392.78_410.94",
+        "enrolment_speakers_utterance": "EN2002b_MEE073_959.57_965.89",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MEE073",
+        "gender": "M",
+        "speaker_ratio": "0.62",
+        "mixture_ratio": "0.45",
+        "enrolment_speakers_duration": "6.32",
+        "mixture_overlap_duration": "8.16",
+        "mixture_duration": "18.16",
+        "ground_truth_transcript": "yeah actually can we run it on windows 0 yeah okay were you using like a gui builder or just all from code okay and that is"
+      }
+    },
+    {
+      "trial_id": "dev100_084",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004d_mixture_1806.75_1825.53",
+        "enrolment_speakers_utterance": "ES2004c_FEE016_290.88_306.43",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEE016",
+        "gender": "F",
+        "speaker_ratio": "0.72",
+        "mixture_ratio": "0.29",
+        "enrolment_speakers_duration": "15.55",
+        "mixture_overlap_duration": "5.37",
+        "mixture_duration": "18.78",
+        "ground_truth_transcript": "maybe we should think of branching out into children is toys and fake mobile phones as a side line and fake r c s how do we evaluate the materials we had for communicating and sharing information"
+      }
+    },
+    {
+      "trial_id": "dev100_085",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002a_mixture_291.74_319.85",
+        "enrolment_speakers_utterance": "EN2002d_MEE073_1441.44_1446.46",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MEE073",
+        "gender": "M",
+        "speaker_ratio": "0.66",
+        "mixture_ratio": "0.3",
+        "enrolment_speakers_duration": "5.02",
+        "mixture_overlap_duration": "8.33",
+        "mixture_duration": "28.11",
+        "ground_truth_transcript": "yeah actually yeah but maybe tie that in with dialog acts or something as well i mean speaker characterisation tied into i do not know di just some way to sort of leverage that information like we have it we are doing it but what how does it help the browsing or what can it give us in the browsing yeah yeah"
+      }
+    },
+    {
+      "trial_id": "dev100_086",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002c_mixture_603.47_622.38",
+        "enrolment_speakers_utterance": "EN2002a_FEO072_816.53_822.42",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "2",
+        "speaker": "FEO072",
+        "gender": "F",
+        "speaker_ratio": "0.84",
+        "mixture_ratio": "0.35",
+        "enrolment_speakers_duration": "5.89",
+        "mixture_overlap_duration": "6.64",
+        "mixture_duration": "18.91",
+        "ground_truth_transcript": "so how how would you d how would you calculate that would you do the summarisation as you populate it you know just yeah for the global 0 right so 0 so that that is all sta stored together 0 right okay okay"
+      }
+    },
+    {
+      "trial_id": "dev100_087",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002b_mixture_1146.34_1164.32",
+        "enrolment_speakers_utterance": "EN2002c_MEE071_1079.14_1090.65",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MEE071",
+        "gender": "M",
+        "speaker_ratio": "0.79",
+        "mixture_ratio": "0.62",
+        "enrolment_speakers_duration": "11.51",
+        "mixture_overlap_duration": "11.21",
+        "mixture_duration": "17.98",
+        "ground_truth_transcript": "text area or something something like that yeah nom text yeah mostly things are called nom yeah nite object model i think nite object model i think that is what"
+      }
+    },
+    {
+      "trial_id": "dev100_088",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002d_mixture_1138.46_1159.36",
+        "enrolment_speakers_utterance": "EN2002d_MEE073_1441.44_1446.46",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MEE073",
+        "gender": "M",
+        "speaker_ratio": "0.98",
+        "mixture_ratio": "0.44",
+        "enrolment_speakers_duration": "5.02",
+        "mixture_overlap_duration": "9.29",
+        "mixture_duration": "20.9",
+        "ground_truth_transcript": "so c did we have a date for when we actually want the system done i thought i thought we said th i thought we ch yeah i thought we change it to the 10th or something cause the thing is i mean we can keep working on little things f you know and sh 0 well we should do this or do this should we"
+      }
+    },
+    {
+      "trial_id": "dev100_089",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004d_mixture_398.69_422.08",
+        "enrolment_speakers_utterance": "ES2004d_MEE014_392.32_398.24",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MEE014",
+        "gender": "M",
+        "speaker_ratio": "0.75",
+        "mixture_ratio": "0.41",
+        "enrolment_speakers_duration": "5.92",
+        "mixture_overlap_duration": "9.53",
+        "mixture_duration": "23.39",
+        "ground_truth_transcript": "no d not not actually no not interfering with l the whole look of the the product when it is on the thing and finally that is how we put the fashion back into electronics as that is that is the company logo"
+      }
+    },
+    {
+      "trial_id": "dev100_090",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002a_mixture_1436.27_1447.18",
+        "enrolment_speakers_utterance": "EN2002c_MEE071_1079.14_1090.65",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "MEE071",
+        "gender": "M",
+        "speaker_ratio": "1.0",
+        "mixture_ratio": "0.49",
+        "enrolment_speakers_duration": "11.51",
+        "mixture_overlap_duration": "5.36",
+        "mixture_duration": "10.91",
+        "ground_truth_transcript": "commen commenting it out one bit at a time and running it does it work yeah okay get rid of that next good fun aye"
+      }
+    },
+    {
+      "trial_id": "dev100_091",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002c_mixture_1872.56_1891.52",
+        "enrolment_speakers_utterance": "EN2002b_MEE073_124.56_131.02",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MEE073",
+        "gender": "M",
+        "speaker_ratio": "0.68",
+        "mixture_ratio": "0.31",
+        "enrolment_speakers_duration": "6.46",
+        "mixture_overlap_duration": "5.86",
+        "mixture_duration": "18.96",
+        "ground_truth_transcript": "p probably for the most part i mean there will be a set of people that do and then a sub set for each meeting probably search for stuff or start working or no or or browse okay like search browse"
+      }
+    },
+    {
+      "trial_id": "dev100_092",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002b_mixture_642.13_668.18",
+        "enrolment_speakers_utterance": "EN2002b_MEE073_959.57_965.89",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MEE073",
+        "gender": "M",
+        "speaker_ratio": "0.75",
+        "mixture_ratio": "0.48",
+        "enrolment_speakers_duration": "6.32",
+        "mixture_overlap_duration": "12.58",
+        "mixture_duration": "26.05",
+        "ground_truth_transcript": "well w well well it does not really matter i mean you could write the sentences 1st as well i mean with the intention that this is done i mean and also some sometimes it is a bit of a motivating factor too i mean you write down the words and the ideas as 0 okay well i will do this i will do that you know it just all falls together"
+      }
+    },
+    {
+      "trial_id": "dev100_093",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002d_mixture_739.44_767.49",
+        "enrolment_speakers_utterance": "EN2002c_MEE071_1079.14_1090.65",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MEE071",
+        "gender": "M",
+        "speaker_ratio": "0.89",
+        "mixture_ratio": "0.37",
+        "enrolment_speakers_duration": "11.51",
+        "mixture_overlap_duration": "10.31",
+        "mixture_duration": "28.05",
+        "ground_truth_transcript": "and statement which is boring and also the other thing that they have is if somebody quotes something so if i quote a joke to you they separate that so they put they put the the dialog act and then they put a double a colon and they put that aside just ignored anyth any quoted material cause it has got nothing to do with i just scrapped it yeah yeah yeah somebody else is joke so yeah you have to be original about your material otherwise we do not credit it to you"
+      }
+    },
+    {
+      "trial_id": "dev100_094",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004d_mixture_330.78_358.20",
+        "enrolment_speakers_utterance": "ES2004d_MEE014_392.32_398.24",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "MEE014",
+        "gender": "M",
+        "speaker_ratio": "0.8",
+        "mixture_ratio": "0.39",
+        "enrolment_speakers_duration": "5.92",
+        "mixture_overlap_duration": "10.69",
+        "mixture_duration": "27.42",
+        "ground_truth_transcript": "yeah yeah something like that yeah on the front on the front side of that yeah so when you have actually got it open it would be facing the t v and then finally on to the interface the top screen as we said is would be an inset black and white l c d s touch screen which yeah would"
+      }
+    },
+    {
+      "trial_id": "dev100_095",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002a_mixture_502.31_530.59",
+        "enrolment_speakers_utterance": "EN2002b_FEO072_1351.84_1362.32",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEO072",
+        "gender": "F",
+        "speaker_ratio": "0.93",
+        "mixture_ratio": "0.71",
+        "enrolment_speakers_duration": "10.48",
+        "mixture_overlap_duration": "20.01",
+        "mixture_duration": "28.28",
+        "ground_truth_transcript": "yeah maybe especially if you have a touch pad it just goes 0 well i will i will check what it does on on double click at the moment cause i think it might do something but but yeah but i do not i do not i d really do not see anything obvious that that would"
+      }
+    },
+    {
+      "trial_id": "dev100_096",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002c_mixture_748.74_771.06",
+        "enrolment_speakers_utterance": "EN2002b_MEE073_1471.66_1498.32",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "2",
+        "speaker": "MEE073",
+        "gender": "M",
+        "speaker_ratio": "0.85",
+        "mixture_ratio": "0.43",
+        "enrolment_speakers_duration": "26.66",
+        "mixture_overlap_duration": "9.49",
+        "mixture_duration": "22.32",
+        "ground_truth_transcript": "i have a copy yes i am yeah but i will yeah i was going to update that one just cause yeah it just makes sense that then you then you can test out yeah right right yeah and then update yep yeah yeah i have not i have not made any changes to it yet so yeah yeah i will just make that one and i will let you know"
+      }
+    },
+    {
+      "trial_id": "dev100_097",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002b_mixture_330.98_355.97",
+        "enrolment_speakers_utterance": "EN2002b_FEO070_1277.14_1284.60",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEO070",
+        "gender": "F",
+        "speaker_ratio": "0.8",
+        "mixture_ratio": "0.25",
+        "enrolment_speakers_duration": "7.46",
+        "mixture_overlap_duration": "6.17",
+        "mixture_duration": "24.99",
+        "ground_truth_transcript": "probably want to think about if we want to change our goals and stuff i think it one thing that we could probably skip totally is the removing things from the audio files that is no i do not th that is that is too big yeah no"
+      }
+    },
+    {
+      "trial_id": "dev100_098",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002d_mixture_1618.96_1645.29",
+        "enrolment_speakers_utterance": "EN2002a_FEO070_2069.57_2074.93",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "3",
+        "speaker": "FEO070",
+        "gender": "F",
+        "speaker_ratio": "0.64",
+        "mixture_ratio": "0.37",
+        "enrolment_speakers_duration": "5.36",
+        "mixture_overlap_duration": "9.68",
+        "mixture_duration": "26.33",
+        "ground_truth_transcript": "i mean how long we are this 12 yeah cause this i mean we have interim report of 7 pages and that is we can y yeah we could p probably just expand that"
+      }
+    },
+    {
+      "trial_id": "dev100_099",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "ES2004d_mixture_1194.72_1204.38",
+        "enrolment_speakers_utterance": "ES2004a_FEE016_474.38_479.47",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEE016",
+        "gender": "F",
+        "speaker_ratio": "0.74",
+        "mixture_ratio": "0.6",
+        "enrolment_speakers_duration": "5.09",
+        "mixture_overlap_duration": "5.83",
+        "mixture_duration": "9.66",
+        "ground_truth_transcript": "but it has a slightly flattened bottom so it can sit so it can rest it would just be a flat bottom with one curve like a domed thing"
+      }
+    },
+    {
+      "trial_id": "dev100_100",
+      "pilot_trial_id": null,
+      "row": {
+        "mixture_utterance": "EN2002a_mixture_1756.67_1779.67",
+        "enrolment_speakers_utterance": "EN2002b_FEO072_1351.84_1362.32",
+        "source": "AMI",
+        "language": "en",
+        "total_number_of_speaker": "4",
+        "speaker": "FEO072",
+        "gender": "F",
+        "speaker_ratio": "0.89",
+        "mixture_ratio": "0.37",
+        "enrolment_speakers_duration": "10.48",
+        "mixture_overlap_duration": "8.56",
+        "mixture_duration": "23.0",
+        "ground_truth_transcript": "it is just so much fun it is going to be a little difficult more difficult yeah i mean i was going to but you know the whole drop down menus and stuff what we want to search for is not quite agreed on we never agreed on what we want to be able to search for so"
+      }
+    }
+  ],
+  "scope": "100 distinct short English AMI DEV mixtures, one target/enrollment per mixture; not full REAL-T English evaluation. Related meetings/speakers are not independent. No DEV training."
+}

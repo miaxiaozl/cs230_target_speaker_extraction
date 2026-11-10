@@ -1,0 +1,817 @@
+{
+  "all_1991_audio_hashes_verified": true,
+  "all_1991_edit_counts_recomputed": true,
+  "primary_macro_ter": 0.6998409059799721,
+  "published_target": 0.705,
+  "primary_difference": -0.005159094020027899,
+  "matches_published_rounded3": false,
+  "diagnostic_equal_corpus_mean": 0.683382948831106,
+  "diagnostic_equal_language_mean": 0.6867715895376995,
+  "diagnostic_token_weighted_total": 0.6016121549524472,
+  "diagnostic_note": "Primary is the official unweighted trial mean. Other aggregations are diagnostics, not alternative criteria for declaring reproduction. Mixed-language token counts combine English words and Mandarin characters.",
+  "prior_100_pair_comparison": [
+    {
+      "pilot_trial_id": "dev100_001",
+      "full_trial_id": "AMI_0542",
+      "pilot_errors": 28,
+      "full_errors": 28,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_002",
+      "full_trial_id": "AMI_0427",
+      "pilot_errors": 20,
+      "full_errors": 19,
+      "errors_changed": -1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_003",
+      "full_trial_id": "AMI_0441",
+      "pilot_errors": 14,
+      "full_errors": 14,
+      "errors_changed": 0,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_004",
+      "full_trial_id": "AMI_0159",
+      "pilot_errors": 34,
+      "full_errors": 34,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_005",
+      "full_trial_id": "AMI_0509",
+      "pilot_errors": 8,
+      "full_errors": 8,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_006",
+      "full_trial_id": "AMI_0557",
+      "pilot_errors": 23,
+      "full_errors": 27,
+      "errors_changed": 4,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_007",
+      "full_trial_id": "AMI_0505",
+      "pilot_errors": 31,
+      "full_errors": 31,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_008",
+      "full_trial_id": "AMI_0285",
+      "pilot_errors": 15,
+      "full_errors": 14,
+      "errors_changed": -1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_009",
+      "full_trial_id": "AMI_0392",
+      "pilot_errors": 31,
+      "full_errors": 31,
+      "errors_changed": 0,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_010",
+      "full_trial_id": "AMI_0488",
+      "pilot_errors": 30,
+      "full_errors": 30,
+      "errors_changed": 0,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_011",
+      "full_trial_id": "AMI_0365",
+      "pilot_errors": 22,
+      "full_errors": 22,
+      "errors_changed": 0,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_012",
+      "full_trial_id": "AMI_0252",
+      "pilot_errors": 46,
+      "full_errors": 46,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_013",
+      "full_trial_id": "AMI_0574",
+      "pilot_errors": 10,
+      "full_errors": 8,
+      "errors_changed": -2,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_014",
+      "full_trial_id": "AMI_0081",
+      "pilot_errors": 18,
+      "full_errors": 18,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_015",
+      "full_trial_id": "AMI_0514",
+      "pilot_errors": 15,
+      "full_errors": 14,
+      "errors_changed": -1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_016",
+      "full_trial_id": "AMI_0534",
+      "pilot_errors": 33,
+      "full_errors": 33,
+      "errors_changed": 0,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_017",
+      "full_trial_id": "AMI_0416",
+      "pilot_errors": 37,
+      "full_errors": 38,
+      "errors_changed": 1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_018",
+      "full_trial_id": "AMI_0486",
+      "pilot_errors": 35,
+      "full_errors": 34,
+      "errors_changed": -1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_019",
+      "full_trial_id": "AMI_0154",
+      "pilot_errors": 9,
+      "full_errors": 9,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_020",
+      "full_trial_id": "AMI_0550",
+      "pilot_errors": 15,
+      "full_errors": 15,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_021",
+      "full_trial_id": "AMI_0045",
+      "pilot_errors": 42,
+      "full_errors": 50,
+      "errors_changed": 8,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_022",
+      "full_trial_id": "AMI_0231",
+      "pilot_errors": 26,
+      "full_errors": 28,
+      "errors_changed": 2,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_023",
+      "full_trial_id": "AMI_0396",
+      "pilot_errors": 18,
+      "full_errors": 21,
+      "errors_changed": 3,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_024",
+      "full_trial_id": "AMI_0522",
+      "pilot_errors": 13,
+      "full_errors": 13,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_025",
+      "full_trial_id": "AMI_0562",
+      "pilot_errors": 21,
+      "full_errors": 18,
+      "errors_changed": -3,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_026",
+      "full_trial_id": "AMI_0494",
+      "pilot_errors": 14,
+      "full_errors": 14,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_027",
+      "full_trial_id": "AMI_0308",
+      "pilot_errors": 69,
+      "full_errors": 73,
+      "errors_changed": 4,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_028",
+      "full_trial_id": "AMI_0359",
+      "pilot_errors": 21,
+      "full_errors": 21,
+      "errors_changed": 0,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_029",
+      "full_trial_id": "AMI_0547",
+      "pilot_errors": 21,
+      "full_errors": 20,
+      "errors_changed": -1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_030",
+      "full_trial_id": "AMI_0040",
+      "pilot_errors": 14,
+      "full_errors": 14,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_031",
+      "full_trial_id": "AMI_0215",
+      "pilot_errors": 17,
+      "full_errors": 17,
+      "errors_changed": 0,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_032",
+      "full_trial_id": "AMI_0404",
+      "pilot_errors": 19,
+      "full_errors": 18,
+      "errors_changed": -1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_033",
+      "full_trial_id": "AMI_0135",
+      "pilot_errors": 61,
+      "full_errors": 60,
+      "errors_changed": -1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_034",
+      "full_trial_id": "AMI_0386",
+      "pilot_errors": 32,
+      "full_errors": 33,
+      "errors_changed": 1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_035",
+      "full_trial_id": "AMI_0529",
+      "pilot_errors": 17,
+      "full_errors": 17,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_036",
+      "full_trial_id": "AMI_0588",
+      "pilot_errors": 27,
+      "full_errors": 25,
+      "errors_changed": -2,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_037",
+      "full_trial_id": "AMI_0498",
+      "pilot_errors": 8,
+      "full_errors": 8,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_038",
+      "full_trial_id": "AMI_0299",
+      "pilot_errors": 8,
+      "full_errors": 8,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_039",
+      "full_trial_id": "AMI_0344",
+      "pilot_errors": 32,
+      "full_errors": 32,
+      "errors_changed": 0,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_040",
+      "full_trial_id": "AMI_0437",
+      "pilot_errors": 22,
+      "full_errors": 26,
+      "errors_changed": 4,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_041",
+      "full_trial_id": "AMI_0060",
+      "pilot_errors": 54,
+      "full_errors": 57,
+      "errors_changed": 3,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_042",
+      "full_trial_id": "AMI_0224",
+      "pilot_errors": 24,
+      "full_errors": 23,
+      "errors_changed": -1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_043",
+      "full_trial_id": "AMI_0411",
+      "pilot_errors": 48,
+      "full_errors": 48,
+      "errors_changed": 0,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_044",
+      "full_trial_id": "AMI_0127",
+      "pilot_errors": 15,
+      "full_errors": 15,
+      "errors_changed": 0,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_045",
+      "full_trial_id": "AMI_0381",
+      "pilot_errors": 17,
+      "full_errors": 21,
+      "errors_changed": 4,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_046",
+      "full_trial_id": "AMI_0525",
+      "pilot_errors": 6,
+      "full_errors": 6,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_047",
+      "full_trial_id": "AMI_0583",
+      "pilot_errors": 30,
+      "full_errors": 30,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_048",
+      "full_trial_id": "AMI_0334",
+      "pilot_errors": 15,
+      "full_errors": 15,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_049",
+      "full_trial_id": "AMI_0373",
+      "pilot_errors": 20,
+      "full_errors": 20,
+      "errors_changed": 0,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_050",
+      "full_trial_id": "AMI_0450",
+      "pilot_errors": 15,
+      "full_errors": 17,
+      "errors_changed": 2,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_051",
+      "full_trial_id": "AMI_0006",
+      "pilot_errors": 72,
+      "full_errors": 72,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_052",
+      "full_trial_id": "AMI_0209",
+      "pilot_errors": 24,
+      "full_errors": 24,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_053",
+      "full_trial_id": "AMI_0398",
+      "pilot_errors": 59,
+      "full_errors": 59,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_054",
+      "full_trial_id": "AMI_0141",
+      "pilot_errors": 23,
+      "full_errors": 20,
+      "errors_changed": -3,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_055",
+      "full_trial_id": "AMI_0563",
+      "pilot_errors": 34,
+      "full_errors": 33,
+      "errors_changed": -1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_056",
+      "full_trial_id": "AMI_0276",
+      "pilot_errors": 27,
+      "full_errors": 26,
+      "errors_changed": -1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_057",
+      "full_trial_id": "AMI_0369",
+      "pilot_errors": 55,
+      "full_errors": 56,
+      "errors_changed": 1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_058",
+      "full_trial_id": "AMI_0444",
+      "pilot_errors": 20,
+      "full_errors": 19,
+      "errors_changed": -1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_059",
+      "full_trial_id": "AMI_0094",
+      "pilot_errors": 43,
+      "full_errors": 41,
+      "errors_changed": -2,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_060",
+      "full_trial_id": "AMI_0206",
+      "pilot_errors": 17,
+      "full_errors": 16,
+      "errors_changed": -1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_061",
+      "full_trial_id": "AMI_0419",
+      "pilot_errors": 46,
+      "full_errors": 46,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_062",
+      "full_trial_id": "AMI_0164",
+      "pilot_errors": 27,
+      "full_errors": 28,
+      "errors_changed": 1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_063",
+      "full_trial_id": "AMI_0579",
+      "pilot_errors": 21,
+      "full_errors": 20,
+      "errors_changed": -1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_064",
+      "full_trial_id": "AMI_0304",
+      "pilot_errors": 8,
+      "full_errors": 8,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_065",
+      "full_trial_id": "AMI_0355",
+      "pilot_errors": 25,
+      "full_errors": 26,
+      "errors_changed": 1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_066",
+      "full_trial_id": "AMI_0475",
+      "pilot_errors": 39,
+      "full_errors": 38,
+      "errors_changed": -1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_067",
+      "full_trial_id": "AMI_0011",
+      "pilot_errors": 21,
+      "full_errors": 21,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_068",
+      "full_trial_id": "AMI_0186",
+      "pilot_errors": 41,
+      "full_errors": 41,
+      "errors_changed": 0,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_069",
+      "full_trial_id": "AMI_0169",
+      "pilot_errors": 35,
+      "full_errors": 41,
+      "errors_changed": 6,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_070",
+      "full_trial_id": "AMI_0570",
+      "pilot_errors": 28,
+      "full_errors": 28,
+      "errors_changed": 0,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_071",
+      "full_trial_id": "AMI_0320",
+      "pilot_errors": 38,
+      "full_errors": 38,
+      "errors_changed": 0,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_072",
+      "full_trial_id": "AMI_0351",
+      "pilot_errors": 46,
+      "full_errors": 53,
+      "errors_changed": 7,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_073",
+      "full_trial_id": "AMI_0481",
+      "pilot_errors": 48,
+      "full_errors": 47,
+      "errors_changed": -1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_074",
+      "full_trial_id": "AMI_0087",
+      "pilot_errors": 14,
+      "full_errors": 15,
+      "errors_changed": 1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_075",
+      "full_trial_id": "AMI_0191",
+      "pilot_errors": 22,
+      "full_errors": 22,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_076",
+      "full_trial_id": "AMI_0144",
+      "pilot_errors": 35,
+      "full_errors": 37,
+      "errors_changed": 2,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_077",
+      "full_trial_id": "AMI_0267",
+      "pilot_errors": 10,
+      "full_errors": 10,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_078",
+      "full_trial_id": "AMI_0341",
+      "pilot_errors": 26,
+      "full_errors": 26,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_079",
+      "full_trial_id": "AMI_0459",
+      "pilot_errors": 32,
+      "full_errors": 30,
+      "errors_changed": -2,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_080",
+      "full_trial_id": "AMI_0013",
+      "pilot_errors": 9,
+      "full_errors": 9,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_081",
+      "full_trial_id": "AMI_0195",
+      "pilot_errors": 22,
+      "full_errors": 23,
+      "errors_changed": 1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_082",
+      "full_trial_id": "AMI_0121",
+      "pilot_errors": 98,
+      "full_errors": 97,
+      "errors_changed": -1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_083",
+      "full_trial_id": "AMI_0310",
+      "pilot_errors": 10,
+      "full_errors": 9,
+      "errors_changed": -1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_084",
+      "full_trial_id": "AMI_0453",
+      "pilot_errors": 23,
+      "full_errors": 25,
+      "errors_changed": 2,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_085",
+      "full_trial_id": "AMI_0091",
+      "pilot_errors": 52,
+      "full_errors": 46,
+      "errors_changed": -6,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_086",
+      "full_trial_id": "AMI_0250",
+      "pilot_errors": 12,
+      "full_errors": 12,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_087",
+      "full_trial_id": "AMI_0132",
+      "pilot_errors": 22,
+      "full_errors": 23,
+      "errors_changed": 1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_088",
+      "full_trial_id": "AMI_0272",
+      "pilot_errors": 28,
+      "full_errors": 28,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_089",
+      "full_trial_id": "AMI_0469",
+      "pilot_errors": 35,
+      "full_errors": 31,
+      "errors_changed": -4,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_090",
+      "full_trial_id": "AMI_0024",
+      "pilot_errors": 24,
+      "full_errors": 24,
+      "errors_changed": 0,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_091",
+      "full_trial_id": "AMI_0199",
+      "pilot_errors": 28,
+      "full_errors": 31,
+      "errors_changed": 3,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_092",
+      "full_trial_id": "AMI_0175",
+      "pilot_errors": 21,
+      "full_errors": 26,
+      "errors_changed": 5,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_093",
+      "full_trial_id": "AMI_0325",
+      "pilot_errors": 93,
+      "full_errors": 94,
+      "errors_changed": 1,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_094",
+      "full_trial_id": "AMI_0464",
+      "pilot_errors": 32,
+      "full_errors": 38,
+      "errors_changed": 6,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_095",
+      "full_trial_id": "AMI_0099",
+      "pilot_errors": 29,
+      "full_errors": 29,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_096",
+      "full_trial_id": "AMI_0263",
+      "pilot_errors": 43,
+      "full_errors": 43,
+      "errors_changed": 0,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_097",
+      "full_trial_id": "AMI_0153",
+      "pilot_errors": 41,
+      "full_errors": 50,
+      "errors_changed": 9,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_098",
+      "full_trial_id": "AMI_0292",
+      "pilot_errors": 20,
+      "full_errors": 20,
+      "errors_changed": 0,
+      "transcript_identical": true
+    },
+    {
+      "pilot_trial_id": "dev100_099",
+      "full_trial_id": "AMI_0430",
+      "pilot_errors": 23,
+      "full_errors": 21,
+      "errors_changed": -2,
+      "transcript_identical": false
+    },
+    {
+      "pilot_trial_id": "dev100_100",
+      "full_trial_id": "AMI_0050",
+      "pilot_errors": 14,
+      "full_errors": 14,
+      "errors_changed": 0,
+      "transcript_identical": true
+    }
+  ],
+  "prior_100_comparison_note": "Full reproduction uses native GPU enrollment, continuous corpus-wise RNG, deterministic inference flags and two ASR threads; the pilot fixed a CPU embedding draw per trial and used four ASR threads. This comparison does not isolate a single cause. Differences do not change the preserved pilot results.",
+  "full_runtime_report_sha256": "14e87346c3f363c8c31986f011c0333f4106dcaab68db25c8cc45bbed1a7ac57",
+  "summary_script_sha256": "473059b8e72de5259ef34f63aa96bb7b2cfae43515fd7ac2a60ad1da0a50ffa4"
+}

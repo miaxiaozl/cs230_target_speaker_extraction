@@ -1,0 +1,343 @@
+{
+  "passed": true,
+  "complete": true,
+  "trials": 100,
+  "mixture": {
+    "errors": 2939,
+    "reference_words": 4604,
+    "substitutions": 1008,
+    "deletions": 589,
+    "insertions": 1342,
+    "corpus_wer": 0.6383579496090356,
+    "mean_trial_wer": 0.7264963877753954
+  },
+  "models": {
+    "released32": {
+      "model": {
+        "label": "released32",
+        "checkpoint_dir": "pretrained/spk_emb_causal_100",
+        "checkpoint_sha256": "42b73219eefefcbba4b5da0dcb89dce292359c9f93b1a951c7b6d196da2155b3",
+        "window_samples": 512,
+        "training_updates": 0,
+        "learning_rate": null
+      },
+      "errors": 2835,
+      "reference_words": 4604,
+      "substitutions": 934,
+      "deletions": 1403,
+      "insertions": 498,
+      "corpus_wer": 0.615768896611642,
+      "mean_trial_wer": 0.6581029067467642,
+      "versus_released": {
+        "improved": 0,
+        "tied": 100,
+        "worse": 0,
+        "net_additional_errors": 0
+      },
+      "versus_mixture": {
+        "improved": 53,
+        "tied": 11,
+        "worse": 36
+      },
+      "meeting_families": {
+        "EN2002": {
+          "errors": 1490,
+          "reference_words": 2448,
+          "substitutions": 379,
+          "deletions": 1026,
+          "insertions": 85,
+          "corpus_wer": 0.6086601307189542,
+          "mean_trial_wer": 0.6183610407507534
+        },
+        "ES2004": {
+          "errors": 912,
+          "reference_words": 1356,
+          "substitutions": 373,
+          "deletions": 298,
+          "insertions": 241,
+          "corpus_wer": 0.672566371681416,
+          "mean_trial_wer": 0.7010508843102222
+        },
+        "IS1009": {
+          "errors": 142,
+          "reference_words": 438,
+          "substitutions": 51,
+          "deletions": 35,
+          "insertions": 56,
+          "corpus_wer": 0.3242009132420091,
+          "mean_trial_wer": 0.3431886317392467
+        },
+        "TS3003": {
+          "errors": 291,
+          "reference_words": 362,
+          "substitutions": 131,
+          "deletions": 44,
+          "insertions": 116,
+          "corpus_wer": 0.8038674033149171,
+          "mean_trial_wer": 0.9491979552441346
+        }
+      },
+      "additional80": {
+        "errors": 2361,
+        "reference_words": 3762,
+        "substitutions": 790,
+        "deletions": 1215,
+        "insertions": 356,
+        "corpus_wer": 0.6275917065390749,
+        "mean_trial_wer": 0.6662571982869737
+      }
+    },
+    "original32": {
+      "model": {
+        "label": "original32",
+        "checkpoint_dir": "runs/matched_windows_20261109/original32",
+        "checkpoint_sha256": "11a9451fd59e6cf22d4d311b6a432a743f7f678eaaae42e80b2e0dc3409dbc90",
+        "window_samples": 512,
+        "training_updates": 512,
+        "learning_rate": "1e-4 to 5e-5"
+      },
+      "errors": 2930,
+      "reference_words": 4604,
+      "substitutions": 974,
+      "deletions": 1368,
+      "insertions": 588,
+      "corpus_wer": 0.6364031277150304,
+      "mean_trial_wer": 0.680557899131247,
+      "versus_released": {
+        "improved": 43,
+        "tied": 11,
+        "worse": 46,
+        "net_additional_errors": 95
+      },
+      "versus_mixture": {
+        "improved": 53,
+        "tied": 7,
+        "worse": 40
+      },
+      "meeting_families": {
+        "EN2002": {
+          "errors": 1545,
+          "reference_words": 2448,
+          "substitutions": 474,
+          "deletions": 970,
+          "insertions": 101,
+          "corpus_wer": 0.6311274509803921,
+          "mean_trial_wer": 0.6341290257931623
+        },
+        "ES2004": {
+          "errors": 913,
+          "reference_words": 1356,
+          "substitutions": 309,
+          "deletions": 287,
+          "insertions": 317,
+          "corpus_wer": 0.6733038348082596,
+          "mean_trial_wer": 0.7083677725268681
+        },
+        "IS1009": {
+          "errors": 140,
+          "reference_words": 438,
+          "substitutions": 61,
+          "deletions": 40,
+          "insertions": 39,
+          "corpus_wer": 0.319634703196347,
+          "mean_trial_wer": 0.34077699531733424
+        },
+        "TS3003": {
+          "errors": 332,
+          "reference_words": 362,
+          "substitutions": 130,
+          "deletions": 71,
+          "insertions": 131,
+          "corpus_wer": 0.9171270718232044,
+          "mean_trial_wer": 1.0554534596331397
+        }
+      },
+      "additional80": {
+        "errors": 2480,
+        "reference_words": 3762,
+        "substitutions": 821,
+        "deletions": 1208,
+        "insertions": 451,
+        "corpus_wer": 0.6592238171185539,
+        "mean_trial_wer": 0.6974411862593201
+      }
+    },
+    "short16": {
+      "model": {
+        "label": "short16",
+        "checkpoint_dir": "runs/matched_windows_20261109/short16",
+        "checkpoint_sha256": "50edbfe0113e85764912fecadb2769ef2d3497bc68c7539383002b64d2bdf27a",
+        "window_samples": 256,
+        "training_updates": 512,
+        "learning_rate": "1e-4 to 5e-5"
+      },
+      "errors": 2635,
+      "reference_words": 4604,
+      "substitutions": 872,
+      "deletions": 1028,
+      "insertions": 735,
+      "corpus_wer": 0.5723284100781929,
+      "mean_trial_wer": 0.6410861633034188,
+      "versus_released": {
+        "improved": 48,
+        "tied": 12,
+        "worse": 40,
+        "net_additional_errors": -200
+      },
+      "versus_mixture": {
+        "improved": 59,
+        "tied": 8,
+        "worse": 33
+      },
+      "meeting_families": {
+        "EN2002": {
+          "errors": 1235,
+          "reference_words": 2448,
+          "substitutions": 421,
+          "deletions": 647,
+          "insertions": 167,
+          "corpus_wer": 0.5044934640522876,
+          "mean_trial_wer": 0.5478362225887701
+        },
+        "ES2004": {
+          "errors": 941,
+          "reference_words": 1356,
+          "substitutions": 298,
+          "deletions": 304,
+          "insertions": 339,
+          "corpus_wer": 0.693952802359882,
+          "mean_trial_wer": 0.7335302736540694
+        },
+        "IS1009": {
+          "errors": 162,
+          "reference_words": 438,
+          "substitutions": 54,
+          "deletions": 33,
+          "insertions": 75,
+          "corpus_wer": 0.3698630136986301,
+          "mean_trial_wer": 0.4192689595310622
+        },
+        "TS3003": {
+          "errors": 297,
+          "reference_words": 362,
+          "substitutions": 99,
+          "deletions": 44,
+          "insertions": 154,
+          "corpus_wer": 0.8204419889502762,
+          "mean_trial_wer": 0.9571093815075454
+        }
+      },
+      "additional80": {
+        "errors": 2211,
+        "reference_words": 3762,
+        "substitutions": 731,
+        "deletions": 914,
+        "insertions": 566,
+        "corpus_wer": 0.5877192982456141,
+        "mean_trial_wer": 0.6512390705532719
+      }
+    },
+    "original32_lower_lr": {
+      "model": {
+        "label": "original32_lower_lr",
+        "checkpoint_dir": "runs/lower_lr_original32_20261109",
+        "checkpoint_sha256": "5a19781dcfa2805f70fb0bc6cacff00d604d22376de03a5f0a90a9732d77fe43",
+        "window_samples": 512,
+        "training_updates": 512,
+        "learning_rate": "1e-5 to 5e-6"
+      },
+      "errors": 2797,
+      "reference_words": 4604,
+      "substitutions": 913,
+      "deletions": 1297,
+      "insertions": 587,
+      "corpus_wer": 0.6075152041702867,
+      "mean_trial_wer": 0.6575181589668236,
+      "versus_released": {
+        "improved": 42,
+        "tied": 30,
+        "worse": 28,
+        "net_additional_errors": -38
+      },
+      "versus_mixture": {
+        "improved": 56,
+        "tied": 7,
+        "worse": 37
+      },
+      "meeting_families": {
+        "EN2002": {
+          "errors": 1446,
+          "reference_words": 2448,
+          "substitutions": 410,
+          "deletions": 928,
+          "insertions": 108,
+          "corpus_wer": 0.5906862745098039,
+          "mean_trial_wer": 0.6060100408684795
+        },
+        "ES2004": {
+          "errors": 916,
+          "reference_words": 1356,
+          "substitutions": 338,
+          "deletions": 285,
+          "insertions": 293,
+          "corpus_wer": 0.6755162241887905,
+          "mean_trial_wer": 0.7065750617860062
+        },
+        "IS1009": {
+          "errors": 136,
+          "reference_words": 438,
+          "substitutions": 47,
+          "deletions": 33,
+          "insertions": 56,
+          "corpus_wer": 0.3105022831050228,
+          "mean_trial_wer": 0.33474704004006717
+        },
+        "TS3003": {
+          "errors": 299,
+          "reference_words": 362,
+          "substitutions": 118,
+          "deletions": 51,
+          "insertions": 130,
+          "corpus_wer": 0.8259668508287292,
+          "mean_trial_wer": 0.9872790566821723
+        }
+      },
+      "additional80": {
+        "errors": 2338,
+        "reference_words": 3762,
+        "substitutions": 759,
+        "deletions": 1130,
+        "insertions": 449,
+        "corpus_wer": 0.621477937267411,
+        "mean_trial_wer": 0.6687295258864229
+      }
+    }
+  },
+  "prior_baseline_parity": {
+    "trials": 100,
+    "identical_audio": 100,
+    "identical_transcripts": 100,
+    "identical_errors": 100
+  },
+  "checks": {
+    "all_audio_hashes": true,
+    "all_edit_counts": true,
+    "identical_pairings": true,
+    "identical_embeddings": true,
+    "identical_asr_settings": true,
+    "correct_active_windows": true,
+    "frozen_encoder_parameters_and_statistics": true
+  },
+  "protocol_sha256": "e6cafa801b81d02392ff2e0d6313a616871aa84dfcbc1093886bc330118fb06a",
+  "code_sha256": {
+    "compare_real_t_checkpoints.py": "b147d6a0d57e2a2e9518b05e57b7c2cbc0748bdee0a1a5eafd6d718e0c089a4f",
+    "evaluate_real_t.py": "9b42080f92ec9d1010c809edfe7bdff7cdd04141feb157cda0774b6f2bf08831",
+    "frontend_policy.py": "1e2552629a8edadf2ffe26d83b735617dec8c1233e5e37a4d3e28edb57d5c577"
+  },
+  "limitations": [
+    "100 AMI DEV mixtures from four meeting families with shared speakers, not full DEV or test.",
+    "One seed and 512-update adaptation; not converged or matched lower-LR short-window training.",
+    "Whole-file normalized audio scoring, not a measurement of streaming system latency.",
+    "Mixture ASR reused from the verified prior report; every extracted condition regenerated and rescored."
+  ]
+}
