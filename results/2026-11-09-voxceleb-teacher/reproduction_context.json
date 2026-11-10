@@ -1,0 +1,16 @@
+{
+  "base_commit": "f07cd5f17b9c5435388952f57c3e98807c907a40",
+  "new_work_committed": false,
+  "new_work_pushed": false,
+  "student_checkpoint_sha256": "50edbfe0113e85764912fecadb2769ef2d3497bc68c7539383002b64d2bdf27a",
+  "raw_evidence": "outputs/voxceleb_teacher_20261109",
+  "raw_evidence_local_and_persistent_ec2": true,
+  "local_and_aws_analysis_identical": true,
+  "supporting_files_sha256": {
+    "docs/VOXCELEB_TEACHER_COMPARISON.md": "b8a1552beebd7313443c767daf611d44899d3329b3d46974a1c6068f9b049b9c",
+    "scripts/frontend_policy.py": "1e2552629a8edadf2ffe26d83b735617dec8c1233e5e37a4d3e28edb57d5c577",
+    "scripts/validation_policy.py": "3e96b204ae99229e99bb2a0a3b08979fc0c9fbce5a994349cbde450718779c50",
+    "scripts/score_local_example.py": "50210c880e35e4fc7343c032b7995650d6e99801208c3e7885da2f901e33f4ef",
+    "vendor/wesep-real-tse/wesep/modules/speaker/encoder.py": "97ef5c84f7464fe317dfbbb921a4d3168c900b8b27619c38df8dad161cdb3f13"
+  }
+}

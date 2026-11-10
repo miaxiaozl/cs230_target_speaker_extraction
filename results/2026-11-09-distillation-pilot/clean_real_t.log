@@ -1,0 +1,131 @@
+[0;93m2026-11-10 08:45:57.563703849 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+/home/ubuntu/cs230_target_speaker_extraction/.venv/lib/python3.10/site-packages/s3prl/upstream/byol_s/byol_a/common.py:20: UserWarning: torchaudio._backend.set_audio_backend has been deprecated. With dispatcher enabled, this function is no-op. You can remove the function call.
+  torchaudio.set_audio_backend("sox_io")
+ESPnet is not installed, cannot use espnet_hubert upstream
+dev100_001 WER 1.1667 -> 0.8333
+dev100_002 WER 0.913 -> 0.6957
+dev100_003 WER 1.0333 -> 0.5667
+dev100_004 WER 0.6444 -> 0.8889
+dev100_005 WER 1.0476 -> 0.5238
+dev100_006 WER 0.4068 -> 0.3898
+dev100_007 WER 0.3385 -> 0.5692
+dev100_008 WER 0.5484 -> 0.5806
+dev100_009 WER 0.8611 -> 0.8333
+dev100_010 WER 0.6735 -> 0.4694
+dev100_011 WER 0.8125 -> 0.5625
+dev100_012 WER 0.4493 -> 0.5652
+dev100_013 WER 0.9231 -> 1.0769
+dev100_014 WER 0.6538 -> 0.7692
+dev100_015 WER 0.08 -> 0.1733
+dev100_016 WER 0.6296 -> 0.6296
+dev100_017 WER 0.4026 -> 0.3636
+dev100_018 WER 1.4138 -> 1.2069
+dev100_019 WER 0.3103 -> 0.1552
+dev100_020 WER 0.6154 -> 0.6154
+dev100_021 WER 0.4375 -> 0.4844
+dev100_022 WER 0.6857 -> 0.6857
+dev100_023 WER 0.8095 -> 1.0
+dev100_024 WER 0.4516 -> 0.3548
+dev100_025 WER 1.8182 -> 1.8182
+dev100_026 WER 0.2647 -> 0.3529
+dev100_027 WER 0.7945 -> 0.9452
+dev100_028 WER 0.5429 -> 0.8
+dev100_029 WER 1.1667 -> 0.9444
+dev100_030 WER 0.5806 -> 0.6452
+dev100_031 WER 0.619 -> 0.4762
+dev100_032 WER 0.5395 -> 0.3026
+dev100_033 WER 0.4516 -> 0.9194
+dev100_034 WER 0.5098 -> 0.451
+dev100_035 WER 0.7568 -> 0.7297
+dev100_036 WER 1.9565 -> 1.6522
+dev100_037 WER 0.1111 -> 0.3651
+dev100_038 WER 0.5758 -> 0.3939
+dev100_039 WER 0.5111 -> 0.8444
+dev100_040 WER 1.1714 -> 0.9143
+dev100_041 WER 0.3614 -> 0.506
+dev100_042 WER 0.975 -> 0.525
+dev100_043 WER 0.746 -> 0.6667
+dev100_044 WER 0.35 -> 0.4
+dev100_045 WER 1.3077 -> 0.7179
+dev100_046 WER 0.6207 -> 0.4828
+dev100_047 WER 0.5349 -> 0.5349
+dev100_048 WER 0.8333 -> 0.8333
+dev100_049 WER 0.7586 -> 0.6552
+dev100_050 WER 0.46 -> 0.36
+dev100_051 WER 0.2987 -> 0.8831
+dev100_052 WER 0.4643 -> 0.5179
+dev100_053 WER 0.6667 -> 0.8846
+dev100_054 WER 0.92 -> 0.84
+dev100_055 WER 1.0244 -> 0.9268
+dev100_056 WER 0.4337 -> 0.3494
+dev100_057 WER 1.3958 -> 1.375
+dev100_058 WER 0.3922 -> 0.6667
+dev100_059 WER 1.4222 -> 1.0667
+dev100_060 WER 0.64 -> 0.44
+dev100_061 WER 0.9796 -> 0.8163
+dev100_062 WER 0.6667 -> 0.619
+dev100_063 WER 0.4333 -> 0.8333
+dev100_064 WER 0.6957 -> 0.3478
+dev100_065 WER 0.6757 -> 0.8649
+dev100_066 WER 1.1136 -> 0.8636
+dev100_067 WER 0.6389 -> 0.6389
+dev100_068 WER 0.9298 -> 0.6667
+dev100_069 WER 0.5556 -> 0.5111
+dev100_070 WER 1.1 -> 1.1
+dev100_071 WER 0.9512 -> 0.878
+dev100_072 WER 0.7429 -> 0.7429
+dev100_073 WER 0.6949 -> 0.8644
+dev100_074 WER 1.1765 -> 0.9412
+dev100_075 WER 1.1282 -> 0.5641
+dev100_076 WER 0.75 -> 0.5333
+dev100_077 WER 0.9167 -> 1.0
+dev100_078 WER 0.9259 -> 0.963
+dev100_079 WER 0.5192 -> 0.6346
+dev100_080 WER 0.973 -> 0.3784
+dev100_081 WER 0.1837 -> 0.2959
+dev100_082 WER 0.1553 -> 0.7087
+dev100_083 WER 1.3704 -> 0.3704
+dev100_084 WER 0.6216 -> 0.6757
+dev100_085 WER 0.8387 -> 0.6129
+dev100_086 WER 0.8372 -> 0.4884
+dev100_087 WER 0.7667 -> 0.8667
+dev100_088 WER 0.3636 -> 0.4545
+dev100_089 WER 0.6047 -> 0.6744
+dev100_090 WER 0.48 -> 0.92
+dev100_091 WER 0.6829 -> 0.6585
+dev100_092 WER 0.7222 -> 0.3889
+dev100_093 WER 0.3191 -> 0.8723
+dev100_094 WER 0.5574 -> 0.4918
+dev100_095 WER 0.5789 -> 0.4912
+dev100_096 WER 0.6056 -> 0.3803
+dev100_097 WER 0.8333 -> 0.875
+dev100_098 WER 1.2941 -> 0.6765
+dev100_099 WER 0.6552 -> 0.7241
+dev100_100 WER 0.3276 -> 0.1897
+{
+  "aggregate": {
+    "mixture": {
+      "errors": 2939,
+      "reference_words": 4604,
+      "substitutions": 1008,
+      "deletions": 589,
+      "insertions": 1342,
+      "corpus_wer": 0.6383579496090356,
+      "mean_trial_wer": 0.726496387775395,
+      "median_trial_wer": 0.6666666666666666
+    },
+    "extracted": {
+      "errors": 2883,
+      "reference_words": 4604,
+      "substitutions": 939,
+      "deletions": 1363,
+      "insertions": 581,
+      "corpus_wer": 0.6261946133796699,
+      "mean_trial_wer": 0.6775784569685882,
+      "median_trial_wer": 0.6568544995794785
+    }
+  },
+  "improved": 53,
+  "tied": 9,
+  "worse": 38
+}

@@ -1,0 +1,14 @@
+{
+  "base_commit": "f07cd5f17b9c5435388952f57c3e98807c907a40",
+  "new_work_committed": false,
+  "new_work_pushed": false,
+  "raw_cache_and_final_models_archived_locally_and_persistent_ec2": true,
+  "initial_student_checkpoint_sha256": "50edbfe0113e85764912fecadb2769ef2d3497bc68c7539383002b64d2bdf27a",
+  "canonical_protocol": "configs/distillation_pilot/protocol.json",
+  "runtime_allocator": "expandable_segments:True",
+  "prose_protocol_sha256": "cdac711c9503ded8db21bdddc791d11532ae43ac4d608ee7a5ce9e85c0d9cc15",
+  "raw_batches_per_arm": 512,
+  "raw_final_validation_batches_per_arm": 500,
+  "raw_real_t_wavs_per_arm": 100,
+  "selection": "fixed final update512; retain unchanged initial student as current REAL-T reference based on reported DEV results"
+}

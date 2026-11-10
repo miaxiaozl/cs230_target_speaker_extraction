@@ -1,0 +1,14 @@
+Starting teacher_targets
+Starting clean_probe_first
+Starting clean_probe_resume
+Starting distilled_probe_first
+Starting distilled_probe_resume
+Starting clean_first
+Traceback (most recent call last):
+  File "/home/ubuntu/cs230_target_speaker_extraction/scripts/run_distillation_pilot.py", line 85, in <module>
+    if __name__=='__main__':main()
+  File "/home/ubuntu/cs230_target_speaker_extraction/scripts/run_distillation_pilot.py", line 72, in main
+    execute(arm+'_'+stage,['-m','torch.distributed.run','--standalone','--nproc_per_node=1',
+  File "/home/ubuntu/cs230_target_speaker_extraction/scripts/run_distillation_pilot.py", line 34, in execute
+    if result.returncode:raise RuntimeError(label+' failed; inspect the preserved log')
+RuntimeError: clean_first failed; inspect the preserved log

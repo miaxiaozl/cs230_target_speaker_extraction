@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "primary_metrics_and_all_other_checks_identical": true,
+  "only_roundoff_field": "teacher_cache.independent_numpy_max_abs_difference",
+  "local_teacher_training_score_roundoff": 1.4210854715202004e-14,
+  "aws_teacher_training_score_roundoff": 1.0658141036401503e-14,
+  "cross_platform_roundoff_difference": 3.552713678800501e-15,
+  "roundoff_tolerance": 1e-12,
+  "local_analysis_sha256": "a6672b740ec1892692ec71f0354a0570d69e2faf9373981c4550791ad87e6554",
+  "aws_analysis_sha256": "548ea389078657bc595aac25722fa280b128d1de90c02bfff09b854187a57034"
+}

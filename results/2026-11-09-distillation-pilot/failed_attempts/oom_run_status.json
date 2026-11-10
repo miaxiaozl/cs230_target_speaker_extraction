@@ -1,0 +1,37 @@
+{
+  "started_utc": "2026-11-10T07:59:40.126882+00:00",
+  "complete": false,
+  "stages": [
+    {
+      "stage": "teacher_targets",
+      "returncode": 0,
+      "finished_utc": "2026-11-10T08:04:05.445957+00:00"
+    },
+    {
+      "stage": "clean_probe_first",
+      "returncode": 0,
+      "finished_utc": "2026-11-10T08:04:38.395558+00:00"
+    },
+    {
+      "stage": "clean_probe_resume",
+      "returncode": 0,
+      "finished_utc": "2026-11-10T08:05:11.820875+00:00"
+    },
+    {
+      "stage": "distilled_probe_first",
+      "returncode": 0,
+      "finished_utc": "2026-11-10T08:05:46.866155+00:00"
+    },
+    {
+      "stage": "distilled_probe_resume",
+      "returncode": 0,
+      "finished_utc": "2026-11-10T08:06:19.848771+00:00"
+    },
+    {
+      "stage": "clean_first",
+      "returncode": 1,
+      "finished_utc": "2026-11-10T08:11:47.600514+00:00"
+    }
+  ],
+  "protocol_sha256": "bf528547563aa4aa0fa874ce4ac572fb6db11e7af04abeb594fed08e0e4aa84b"
+}

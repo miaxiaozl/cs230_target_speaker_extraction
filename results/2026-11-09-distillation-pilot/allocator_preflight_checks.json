@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "updates_per_arm": 4,
+  "allocator": "expandable_segments:True",
+  "student_objective_and_data_unchanged": true,
+  "exact_resume": true
+}

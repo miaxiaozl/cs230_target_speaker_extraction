@@ -1,0 +1,128 @@
+{
+  "stage": "resume",
+  "completed": true,
+  "epochs": [
+    {
+      "epoch": 2,
+      "updates": 256,
+      "loss": -11.451100590173155,
+      "seconds": 178.80591275900042,
+      "peak_allocated_mib": 4192.04345703125
+    }
+  ],
+  "validation": [
+    {
+      "phase": "val",
+      "epoch": 2,
+      "mixtures": 500,
+      "loss": -5.108185628533364,
+      "si_sdr_db": 5.108185628533364,
+      "seconds": 209.4062042959995
+    }
+  ],
+  "resume_checks": {
+    "model_exact": true,
+    "optimizer_exact": true,
+    "scheduler_exact": true,
+    "scaler_exact": true,
+    "frontend_exact": true,
+    "distillation_exact": true
+  },
+  "checkpoints": [
+    {
+      "path": "runs/distillation_pilot_20261109/distilled/models/checkpoint_2.pt",
+      "sha256": "f210e522d91f908a18049e23ffdad222517acd8d8701da2359fadef6d8c4aa58",
+      "bytes": 251839897,
+      "optimizer_steps": {
+        "min": 512,
+        "max": 512,
+        "state_entries": 506
+      },
+      "frontend": [
+        {
+          "version": 1,
+          "fft_size": 512,
+          "analysis_window": 256,
+          "synthesis_window": 256,
+          "hop_length": 128,
+          "window": "periodic_hann",
+          "center": true,
+          "pad_mode": "reflect"
+        }
+      ],
+      "parameter_changed": true
+    }
+  ],
+  "gradient_checks": 256,
+  "frontend": {
+    "version": 1,
+    "fft_size": 512,
+    "analysis_window": 256,
+    "synthesis_window": 256,
+    "hop_length": 128,
+    "window": "periodic_hann",
+    "center": true,
+    "pad_mode": "reflect"
+  },
+  "protocol": {
+    "id": "matched-distillation-20261109-v1",
+    "batch_size_mixtures": 1,
+    "target_examples_per_batch": 2,
+    "epochs": 2,
+    "updates_per_epoch": 256,
+    "total_updates": 512,
+    "initial_lr": 1e-05,
+    "final_lr": 5e-06,
+    "train_crop_samples": 48000,
+    "training_epoch_seed": "4200+epoch",
+    "validation_seed": 1701,
+    "validation_mixtures": 500,
+    "encoder_policy": "frozen parameters and BatchNorm statistics",
+    "gradient_clip": 5.0,
+    "initial_checkpoint_sha256": {
+      "avg_model.pt": "50edbfe0113e85764912fecadb2769ef2d3497bc68c7539383002b64d2bdf27a"
+    },
+    "initial_student": "existing 512-update short16 final; both arms fresh Adam",
+    "teacher_checkpoint_sha256": "3d0502171eab31b7cf25835f35d1969b415bb95f2ac52e2c5e2a743ebd8f90e5",
+    "loss": "negative SI-SDR(student,clean) + alpha * negative SI-SDR(student,frozen_teacher)",
+    "only_experiment_variable": "teacher-loss alpha:0 vs0.25; fixed before scoring",
+    "teacher_context": "entire exact three-second training crop; bidirectional context within crop",
+    "teacher_preprocessing": "exact cached training-aligned student encoder-input fbank features; teacher own encoder",
+    "teacher_cache": "outputs/distillation_pilot_20261109",
+    "test_split_used": false,
+    "real_t_training_used": false,
+    "validation_uses_teacher_loss": false,
+    "checkpoint_selection": "fixed final update512; no best-on-dev selection",
+    "retention": "retain midpoint and final resumable checkpoints, locally and persistent EC2"
+  },
+  "code_sha256": {
+    "distillation_training_worker.py": "c15a7549330c22f81ffc4f0dbe77709fd3567b83b0d6141fe9ba1fa4b0696586",
+    "frontend_policy.py": "1e2552629a8edadf2ffe26d83b735617dec8c1233e5e37a4d3e28edb57d5c577",
+    "training_policy.py": "f8ccc74decbc1066577591b29bb51e3fbe1e0eeb34a087830848f8bb752ac92b",
+    "validation_policy.py": "3e96b204ae99229e99bb2a0a3b08979fc0c9fbce5a994349cbde450718779c50",
+    "train_with_frozen_encoder.py": "07af1b811a35f6fb066f9a938dfa4174c05649382aa11dc9853d63616695c375"
+  },
+  "vendor_sha256": {
+    "wesep/bin/train.py": "c59f7d31127ae751c40d271b70113bf5141130ca31ebc831cb6dc5965a7a5bda",
+    "wesep/utils/executor.py": "78ccd3de901b975089e2adf2c2f1b5c6638c3fb1303854e4070f1d28d6008b23",
+    "wesep/modules/feature/speech.py": "f8b009741851cf375fd7999f18a9f3a2360852de74c8b33834caf476b291a4e8",
+    "wesep/modules/separator/bsrnn.py": "db77ef6facb7366909e82211044f4be7c0c60d67b03a5509ae528e379ea1c4f1",
+    "wesep/models/tse_bsrnn_spk.py": "adc95703638ce4ca62637eef95fba832d5469e79d8b0f4cd8d0a26c0b5a07d9d"
+  },
+  "teacher_targets_report_sha256": "b09db4595a2afc37b7134cb0559a74caa11fb6f97c9ecc2aca552338b0174d8f",
+  "distillation": {
+    "alpha": 0.25,
+    "teacher_checkpoint_sha256": "3d0502171eab31b7cf25835f35d1969b415bb95f2ac52e2c5e2a743ebd8f90e5",
+    "cache_dir": "outputs/distillation_pilot_20261109",
+    "objective": "negative SI-SDR(student,clean) + alpha * negative SI-SDR(student,frozen_teacher)",
+    "training_only": true
+  },
+  "restored_optimizer_steps": {
+    "min": 256,
+    "max": 256,
+    "state_entries": 506
+  },
+  "encoder_state_unchanged": true,
+  "elapsed_seconds": 393.97587970399945,
+  "trace_sha256": "acf238cd1b22d6c67dc4f147a16be753f3444c36ac5568801743169f17cbbfbb"
+}

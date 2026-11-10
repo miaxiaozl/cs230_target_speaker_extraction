@@ -1,0 +1,27 @@
+[0;93m2026-11-10 07:59:46.369746049 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+/home/ubuntu/cs230_target_speaker_extraction/.venv/lib/python3.10/site-packages/s3prl/upstream/byol_s/byol_a/common.py:20: UserWarning: torchaudio._backend.set_audio_backend has been deprecated. With dispatcher enabled, this function is no-op. You can remove the function call.
+  torchaudio.set_audio_backend("sox_io")
+ESPnet is not installed, cannot use espnet_hubert upstream
+Cached teacher targets 1 64
+Cached teacher targets 1 128
+Cached teacher targets 1 192
+Cached teacher targets 1 256
+Cached teacher targets 2 64
+Cached teacher targets 2 128
+Cached teacher targets 2 192
+Cached teacher targets 2 256
+{
+  "complete": true,
+  "batches": 512,
+  "inputs_report_sha256": "4451d7c235f50448ad029d0f5321bbdb5a17cd9a4e10083d18986840f41e93c0",
+  "teacher_checkpoint_sha256": "3d0502171eab31b7cf25835f35d1969b415bb95f2ac52e2c5e2a743ebd8f90e5",
+  "teacher_mean_si_sdr_db": 16.471439411989465,
+  "initial_student_mean_si_sdr_db": 8.76078304725467,
+  "teacher_weights_unchanged": true,
+  "teacher_gradients_absent": true,
+  "teacher_updates": 0,
+  "source_commit": "4c899c49c300a83f9cfd0d06a4acde7894abae0c",
+  "source_sha256": "e2c7f1e853debaffcb8f375c7cc433e5965cf5ff93428b1f761495109448165c",
+  "scope": "Training crops only; these training scores are not validation results. Teacher sees the full exact three-second crop.",
+  "seconds": 261.3245391820001
+}

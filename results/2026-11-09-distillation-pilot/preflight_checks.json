@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "updates_per_arm": 4,
+  "identical_batches_features_targets_and_lr": true,
+  "identical_first_step_clean_losses": true,
+  "exact_fresh_process_resume": true,
+  "scope": "Excluded preflight; full pilots restart from original student with fresh Adam."
+}

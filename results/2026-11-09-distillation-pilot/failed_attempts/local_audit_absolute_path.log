@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/Users/miaxiao/Documents/ChatGPT/CS230 project/scripts/summarize_distillation_pilot.py", line 250, in <module>
+    if __name__=='__main__':main()
+  File "/Users/miaxiao/Documents/ChatGPT/CS230 project/scripts/summarize_distillation_pilot.py", line 77, in main
+    assert sha(ROOT/old_real['output_dir']/'audio'/(trial['trial_id']+'.wav'))==trial['output_sha256']
+  File "/Users/miaxiao/Documents/ChatGPT/CS230 project/scripts/summarize_distillation_pilot.py", line 21, in sha
+    def sha(path):return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+  File "/Users/miaxiao/Documents/ChatGPT/CS230 project/.venv/lib/python3.10/pathlib.py", line 1126, in read_bytes
+    with self.open(mode='rb') as f:
+  File "/Users/miaxiao/Documents/ChatGPT/CS230 project/.venv/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: '/home/ubuntu/cs230_target_speaker_extraction/outputs/real_t_checkpoint_comparison_20261109/short16/audio/dev100_001.wav'

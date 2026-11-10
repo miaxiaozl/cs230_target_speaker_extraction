@@ -1,0 +1,175 @@
+[0;93m2026-11-10 06:47:41.575994443 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+/home/ubuntu/cs230_target_speaker_extraction/.venv/lib/python3.10/site-packages/s3prl/upstream/byol_s/byol_a/common.py:20: UserWarning: torchaudio._backend.set_audio_backend has been deprecated. With dispatcher enabled, this function is no-op. You can remove the function call.
+  torchaudio.set_audio_backend("sox_io")
+ESPnet is not installed, cannot use espnet_hubert upstream
+dev100_001 student 1.125 teacher 1.0833
+dev100_002 student 0.7391 teacher 0.5652
+dev100_003 student 0.4 teacher 0.8
+dev100_004 student 0.5111 teacher 0.4222
+dev100_005 student 0.5238 teacher 0.381
+dev100_006 student 0.3729 teacher 0.339
+dev100_007 student 0.3692 teacher 0.1846
+dev100_008 student 0.6452 teacher 0.4839
+dev100_009 student 0.8611 teacher 0.8611
+dev100_010 student 0.6122 teacher 0.7959
+dev100_011 student 0.6562 teacher 0.5
+dev100_012 student 0.3623 teacher 0.2899
+dev100_013 student 1.0 teacher 0.6154
+dev100_014 student 0.6923 teacher 0.5769
+dev100_015 student 0.1467 teacher 0.0667
+dev100_016 student 0.6296 teacher 0.4074
+dev100_017 student 0.2857 teacher 0.4416
+dev100_018 student 1.3448 teacher 0.3103
+dev100_019 student 0.1552 teacher 0.2241
+dev100_020 student 0.5769 teacher 0.5385
+dev100_021 student 0.4375 teacher 0.3906
+dev100_022 student 0.6571 teacher 0.4286
+dev100_023 student 1.0 teacher 0.8571
+dev100_024 student 0.2581 teacher 0.4194
+dev100_025 student 1.7273 teacher 2.2727
+dev100_026 student 0.3235 teacher 0.2353
+dev100_027 student 0.6164 teacher 0.411
+dev100_028 student 0.7143 teacher 0.4857
+dev100_029 student 1.1111 teacher 1.1111
+dev100_030 student 0.5484 teacher 0.4194
+dev100_031 student 0.5238 teacher 0.619
+dev100_032 student 0.25 teacher 0.5526
+dev100_033 student 0.7258 teacher 0.4194
+dev100_034 student 0.4902 teacher 0.4902
+dev100_035 student 0.8108 teacher 0.0541
+dev100_036 student 1.6957 teacher 1.8696
+dev100_037 student 0.1429 teacher 0.1111
+dev100_038 student 0.2727 teacher 0.2727
+dev100_039 student 0.8 teacher 0.4444
+dev100_040 student 1.0571 teacher 0.3143
+dev100_041 student 0.3735 teacher 0.2892
+dev100_042 student 0.575 teacher 0.45
+dev100_043 student 0.7778 teacher 0.7143
+dev100_044 student 0.2833 teacher 0.1667
+dev100_045 student 0.9744 teacher 0.3333
+dev100_046 student 0.5862 teacher 0.6207
+dev100_047 student 0.5814 teacher 0.3023
+dev100_048 student 0.8333 teacher 0.8333
+dev100_049 student 0.6552 teacher 0.2414
+dev100_050 student 0.34 teacher 0.46
+dev100_051 student 0.6753 teacher 0.1688
+dev100_052 student 0.4464 teacher 0.2679
+dev100_053 student 0.7564 teacher 0.5
+dev100_054 student 0.84 teacher 0.88
+dev100_055 student 1.0488 teacher 0.8293
+dev100_056 student 0.3373 teacher 0.2651
+dev100_057 student 1.4167 teacher 0.4375
+dev100_058 student 0.3922 teacher 0.1569
+dev100_059 student 1.0444 teacher 0.8889
+dev100_060 student 0.5333 teacher 0.16
+dev100_061 student 0.8163 teacher 0.8571
+dev100_062 student 0.5714 teacher 0.5
+dev100_063 student 0.7667 teacher 0.5667
+dev100_064 student 0.2609 teacher 0.2174
+dev100_065 student 0.8378 teacher 0.6216
+dev100_066 student 0.8864 teacher 0.8636
+dev100_067 student 0.6389 teacher 0.5556
+dev100_068 student 0.5614 teacher 0.4035
+dev100_069 student 0.3778 teacher 0.3778
+dev100_070 student 0.85 teacher 1.2
+dev100_071 student 0.878 teacher 0.8537
+dev100_072 student 0.7429 teacher 0.6286
+dev100_073 student 0.7627 teacher 0.7797
+dev100_074 student 0.9412 teacher 1.0
+dev100_075 student 0.5897 teacher 0.4103
+dev100_076 student 0.5 teacher 0.4833
+dev100_077 student 1.0 teacher 1.0
+dev100_078 student 0.963 teacher 0.963
+dev100_079 student 0.5577 teacher 0.4038
+dev100_080 student 0.3784 teacher 0.6216
+dev100_081 student 0.2755 teacher 0.1735
+dev100_082 student 0.3107 teacher 0.1262
+dev100_083 student 0.4444 teacher 0.2222
+dev100_084 student 0.8108 teacher 0.5405
+dev100_085 student 0.5161 teacher 0.2742
+dev100_086 student 0.2558 teacher 0.2093
+dev100_087 student 0.8 teacher 0.8333
+dev100_088 student 0.3788 teacher 0.3636
+dev100_089 student 0.6047 teacher 0.186
+dev100_090 student 0.84 teacher 0.56
+dev100_091 student 0.6098 teacher 0.3415
+dev100_092 student 0.3611 teacher 0.2917
+dev100_093 student 0.6596 teacher 0.3085
+dev100_094 student 0.4918 teacher 0.5246
+dev100_095 student 0.5088 teacher 0.386
+dev100_096 student 0.3803 teacher 0.2676
+dev100_097 student 0.9792 teacher 0.8333
+dev100_098 student 0.5294 teacher 0.7941
+dev100_099 student 0.6207 teacher 0.4828
+dev100_100 student 0.2069 teacher 0.2586
+{
+  "complete": true,
+  "settings": {
+    "student_report_sha256": "5f224a14df5fdf292e38846f7ae9d24fe621db26cfc2a232ce2c2f5cebedfa99",
+    "checkpoint_sha256": "3d0502171eab31b7cf25835f35d1969b415bb95f2ac52e2c5e2a743ebd8f90e5",
+    "selection_sha256": "b14cf7fa597e685cd98c4e113598b38c495f5f9f56b3e418faef4689a5d2ed4a",
+    "asr_model_files": {
+      "encoder-epoch-30-avg-1.onnx": "a43b4e5e83805a9e783d1f56c273a8658ac2ccae469ae39346fb7606f5f2029a",
+      "decoder-epoch-30-avg-1.onnx": "852b65653e65ec5436b61ab8cea819847666c1dd4c5821a94989788f85adbe76",
+      "joiner-epoch-30-avg-1.onnx": "4cfc9594c182ec1bfaf7327585a2991c0c6083010fd3eb91cfd03d82c72b3643",
+      "tokens.txt": "0ef7d736bf4de3ef947292e4b119ef13f6808cd5f3aec225a843a7135ac1c2ce"
+    },
+    "asr": "zipformer-en",
+    "decoding": "greedy_search",
+    "threads": 4,
+    "asr_device": "cpu",
+    "device": "cuda",
+    "precision": "fp32",
+    "enrollment_device": "cpu",
+    "seed_per_trial": 42,
+    "tf32": false,
+    "output_normalization": true,
+    "normalization_peak": 0.9,
+    "vad": false,
+    "enrollment_preprocessing": "training-aligned: scale32768, fbank80/25ms/10ms/dither1, mean normalization",
+    "fbank_source_sha256": "97ef5c84f7464fe317dfbbb921a4d3168c900b8b27619c38df8dad161cdb3f13",
+    "script_sha256": "7ee8ea2e918c075c19dcd1d2919e396d6556c8842261b21f41adc69017c62409",
+    "legacy_source_sha256": "c1a8496e45e6815094cc3115f3b6dec7e7af68eb13ac8e9da1ac0229edd2451d"
+  },
+  "signature": "889e80ab9af7a4be13a29efd800c016ef6050499f81a52b59bc1d5a3e880124d",
+  "aggregate": {
+    "mixture": {
+      "errors": 2939,
+      "reference_words": 4604,
+      "substitutions": 1008,
+      "deletions": 589,
+      "insertions": 1342,
+      "corpus_wer": 0.6383579496090356,
+      "mean_trial_wer": 0.726496387775395
+    },
+    "student": {
+      "errors": 2635,
+      "reference_words": 4604,
+      "substitutions": 872,
+      "deletions": 1028,
+      "insertions": 735,
+      "corpus_wer": 0.5723284100781929,
+      "mean_trial_wer": 0.6410861633034192
+    },
+    "teacher": {
+      "errors": 2050,
+      "reference_words": 4604,
+      "substitutions": 710,
+      "deletions": 702,
+      "insertions": 638,
+      "corpus_wer": 0.44526498696785405,
+      "mean_trial_wer": 0.523154769993894
+    }
+  },
+  "seconds": 315.6097862450001,
+  "scope": "Same frozen 100 English AMI DEV trials; teacher inputs use its training-aligned fbank and shared CPU enrollment policy. Student outputs are checksum-verified archived results. Teacher waveform cropped to identical available prefix and peak-normalized to 0.9 before PCM16 ASR scoring. No DEV training.",
+  "checkpoint_sha256": "3d0502171eab31b7cf25835f35d1969b415bb95f2ac52e2c5e2a743ebd8f90e5",
+  "config_sha256": "3bd99d6029a837f9db4a6e57e2cd7bf2f9af226dc3be95ae9862d34af628530d",
+  "legacy_source_commit": "4c899c49c300a83f9cfd0d06a4acde7894abae0c",
+  "source_sha256": "7ee8ea2e918c075c19dcd1d2919e396d6556c8842261b21f41adc69017c62409",
+  "strict_state_entries": 751,
+  "parameters": 27617800,
+  "noncausal": true,
+  "torch": "2.7.1+cu126",
+  "gradient_updates": 0
+}

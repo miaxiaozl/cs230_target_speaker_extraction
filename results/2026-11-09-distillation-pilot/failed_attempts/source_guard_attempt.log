@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/home/ubuntu/cs230_target_speaker_extraction/scripts/run_distillation_pilot.py", line 85, in <module>
+    if __name__=='__main__':main()
+  File "/home/ubuntu/cs230_target_speaker_extraction/scripts/run_distillation_pilot.py", line 24, in main
+    for name,digest in protocol['executed_sources_sha256'].items():assert sha(ROOT/name)==digest,name
+AssertionError: scripts/tiny_training_worker.py

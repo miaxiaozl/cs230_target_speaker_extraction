@@ -1,0 +1,44 @@
+[0;93m2026-11-10 06:40:49.573506957 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+/home/ubuntu/cs230_target_speaker_extraction/.venv/lib/python3.10/site-packages/s3prl/upstream/byol_s/byol_a/common.py:20: UserWarning: torchaudio._backend.set_audio_backend has been deprecated. With dispatcher enabled, this function is no-op. You can remove the function call.
+  torchaudio.set_audio_backend("sox_io")
+ESPnet is not installed, cannot use espnet_hubert upstream
+Teacher validation 25 / 500
+Teacher validation 50 / 500
+Teacher validation 75 / 500
+Teacher validation 100 / 500
+Teacher validation 125 / 500
+Teacher validation 150 / 500
+Teacher validation 175 / 500
+Teacher validation 200 / 500
+Teacher validation 225 / 500
+Teacher validation 250 / 500
+Teacher validation 275 / 500
+Teacher validation 300 / 500
+Teacher validation 325 / 500
+Teacher validation 350 / 500
+Teacher validation 375 / 500
+Teacher validation 400 / 500
+Teacher validation 425 / 500
+Teacher validation 450 / 500
+Teacher validation 475 / 500
+Teacher validation 500 / 500
+{
+  "complete": true,
+  "mixtures": 500,
+  "targets": 1000,
+  "student_mean_si_sdr_db": 4.993890292739495,
+  "teacher_mean_si_sdr_db": 16.83623908421397,
+  "teacher_full_length_mean_si_sdr_db": 16.834958900555968,
+  "student_report_sha256": "f5b138e8f411342cb513058556091970ae9390e373d6859ce63db8985b0dc6a8",
+  "seconds": 401.1262272619997,
+  "scope": "Same actual 500 validation mixtures, 1000 targets, enrollments and fbank features as the reproduced student; raw output, common available prefix, no training or test-set scoring.",
+  "checkpoint_sha256": "3d0502171eab31b7cf25835f35d1969b415bb95f2ac52e2c5e2a743ebd8f90e5",
+  "config_sha256": "3bd99d6029a837f9db4a6e57e2cd7bf2f9af226dc3be95ae9862d34af628530d",
+  "legacy_source_commit": "4c899c49c300a83f9cfd0d06a4acde7894abae0c",
+  "source_sha256": "7ee8ea2e918c075c19dcd1d2919e396d6556c8842261b21f41adc69017c62409",
+  "strict_state_entries": 751,
+  "parameters": 27617800,
+  "noncausal": true,
+  "torch": "2.7.1+cu126",
+  "gradient_updates": 0
+}

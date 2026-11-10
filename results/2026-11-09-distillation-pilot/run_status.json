@@ -1,0 +1,81 @@
+{
+  "started_utc": "2026-11-10T07:59:40.126882+00:00",
+  "complete": true,
+  "stages": [
+    {
+      "stage": "teacher_targets",
+      "returncode": 0,
+      "finished_utc": "2026-11-10T08:04:05.445957+00:00"
+    },
+    {
+      "stage": "clean_probe_first",
+      "returncode": 0,
+      "finished_utc": "2026-11-10T08:04:38.395558+00:00"
+    },
+    {
+      "stage": "clean_probe_resume",
+      "returncode": 0,
+      "finished_utc": "2026-11-10T08:05:11.820875+00:00"
+    },
+    {
+      "stage": "distilled_probe_first",
+      "returncode": 0,
+      "finished_utc": "2026-11-10T08:05:46.866155+00:00"
+    },
+    {
+      "stage": "distilled_probe_resume",
+      "returncode": 0,
+      "finished_utc": "2026-11-10T08:06:19.848771+00:00"
+    },
+    {
+      "stage": "clean_first",
+      "returncode": 0,
+      "finished_utc": "2026-11-10T08:34:51.323087+00:00"
+    },
+    {
+      "stage": "clean_resume",
+      "returncode": 0,
+      "finished_utc": "2026-11-10T08:45:51.482877+00:00"
+    },
+    {
+      "stage": "clean_real_t",
+      "returncode": 0,
+      "finished_utc": "2026-11-10T08:49:16.052167+00:00"
+    },
+    {
+      "stage": "distilled_first",
+      "returncode": 0,
+      "finished_utc": "2026-11-10T08:58:57.218992+00:00"
+    },
+    {
+      "stage": "distilled_resume",
+      "returncode": 0,
+      "finished_utc": "2026-11-10T09:05:41.568571+00:00"
+    },
+    {
+      "stage": "distilled_real_t",
+      "returncode": 0,
+      "finished_utc": "2026-11-10T09:08:23.815200+00:00"
+    },
+    {
+      "stage": "inference_checks",
+      "returncode": 0,
+      "finished_utc": "2026-11-10T09:09:59.304428+00:00"
+    }
+  ],
+  "protocol_sha256": "bf528547563aa4aa0fa874ce4ac572fb6db11e7af04abeb594fed08e0e4aa84b",
+  "failed_attempts": [
+    {
+      "stage": "clean_first",
+      "returncode": 1,
+      "finished_utc": "2026-11-10T08:11:47.600514+00:00"
+    }
+  ],
+  "runtime_supplements": {
+    "scripts/continue_distillation_pilot.py": "85f4cfb424990d0d9552e8159a915460e4e978508b6452313cf063cd4d92fa82"
+  },
+  "runtime_environment": {
+    "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True"
+  },
+  "continuation_started_utc": "2026-11-10T08:19:19.742027+00:00"
+}

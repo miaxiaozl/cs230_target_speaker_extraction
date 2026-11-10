@@ -45,7 +45,7 @@
   note         = {Revision 8bde4f147d452de43834b5c0a4efdb85811fd5dd; accessed November 7, 2026}
 }
 
-% Original corpus for the selected REAL-T AMI development example.
+% Synthetic mixture dataset used in the training pilots.
 @misc{cosentino2020librimix,
   title         = {LibriMix: An Open-Source Dataset for Generalizable Speech Separation},
   author        = {Joris Cosentino and Manuel Pariente and Samuele Cornell and Antoine Deleforge and Emmanuel Vincent},
@@ -62,6 +62,7 @@
   note   = {Pinned metadata used for the 5000/500/500 clean 16 kHz min subset; custom enrollment protocol documented separately}
 }
 
+% Original corpus for the selected REAL-T AMI development examples.
 @article{carletta2007ami,
   title   = {Unleashing the killer corpus: experiences in creating the multi-everything {AMI} Meeting Corpus},
   author  = {Jean Carletta},
@@ -142,4 +143,11 @@
   pages     = {434--436},
   doi       = {10.21437/Interspeech.2020-2800},
   issn      = {2958-1796},
+}
+@misc{wesep_voxceleb_legacy_checkpoint,
+  author       = {{WeSep contributors}},
+  title        = {{WeSep VoxCeleb1 BSRNN checkpoint and matching legacy implementation}},
+  howpublished = {\url{https://github.com/wenet-e2e/wesep/tree/4c899c49c300a83f9cfd0d06a4acde7894abae0c}},
+  note         = {Public bsrnn\_ecapa\_vox1 checkpoint; source commit 4c899c49c300a83f9cfd0d06a4acde7894abae0c. Download and weight fingerprints are recorded in results/2026-11-09-voxceleb-teacher/checkpoint\_provenance.json},
+  year         = {2024}
 }

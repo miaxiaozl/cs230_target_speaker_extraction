@@ -1,0 +1,23 @@
+{
+  "model": "bsrnn_ecapa_vox1",
+  "download_url": "https://www.modelscope.cn/datasets/wenet/wesep_pretrained_models/resolve/master/bsrnn_ecapa_vox1.tar.gz",
+  "source_repository": "https://github.com/wenet-e2e/wesep",
+  "upstream_loader": "https://github.com/wenet-e2e/wesep/blob/wesep_2024/wesep/cli/hub.py",
+  "archive_size_bytes": 261570027,
+  "archive_sha256": "a129b8247e47a2a2fe7407768c69a55c0f97433ba1016c943e9afa1ad2414ffb",
+  "sha256": {
+    "avg_model.pt": "3d0502171eab31b7cf25835f35d1969b415bb95f2ac52e2c5e2a743ebd8f90e5",
+    "config.yaml": "3bd99d6029a837f9db4a6e57e2cd7bf2f9af226dc3be95ae9862d34af628530d"
+  },
+  "member_bytes": {
+    "avg_model.pt": 282633800,
+    "config.yaml": 2058
+  },
+  "gzip_crc_verified": true,
+  "integrity_note": "SHA256 fingerprints record the first HTTPS download; no independently published upstream SHA256 was available. Gzip CRC and member lengths verified.",
+  "download_headers": {
+    "Content-Length": "261570027",
+    "ETag": "\"137D7E29E3306E817FEF29FDCBC8696A-25\"",
+    "Last-Modified": "Fri, 11 Oct 2024 12:08:59 GMT"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "matched-distillation-20261109-v1",
+  "batch_size_mixtures": 1,
+  "target_examples_per_batch": 2,
+  "epochs": 2,
+  "updates_per_epoch": 256,
+  "total_updates": 512,
+  "initial_lr": 1e-05,
+  "final_lr": 5e-06,
+  "train_crop_samples": 48000,
+  "training_epoch_seed": "4200+epoch",
+  "validation_seed": 1701,
+  "validation_mixtures": 500,
+  "encoder_policy": "frozen parameters and BatchNorm statistics",
+  "gradient_clip": 5.0,
+  "initial_checkpoint_sha256": {
+    "avg_model.pt": "50edbfe0113e85764912fecadb2769ef2d3497bc68c7539383002b64d2bdf27a"
+  },
+  "initial_student": "existing 512-update short16 final; both arms fresh Adam",
+  "teacher_checkpoint_sha256": "3d0502171eab31b7cf25835f35d1969b415bb95f2ac52e2c5e2a743ebd8f90e5",
+  "loss": "negative SI-SDR(student,clean) + alpha * negative SI-SDR(student,frozen_teacher)",
+  "only_experiment_variable": "teacher-loss alpha:0 vs0.25; fixed before scoring",
+  "teacher_context": "entire exact three-second training crop; bidirectional context within crop",
+  "teacher_preprocessing": "exact cached training-aligned student encoder-input fbank features; teacher own encoder",
+  "teacher_cache": "outputs/distillation_pilot_20261109",
+  "test_split_used": false,
+  "real_t_training_used": false,
+  "validation_uses_teacher_loss": false,
+  "checkpoint_selection": "fixed final update512; no best-on-dev selection",
+  "retention": "retain midpoint and final resumable checkpoints, locally and persistent EC2",
+  "executed_sources_sha256": {
+    "scripts/cache_distillation_training.py": "e2c7f1e853debaffcb8f375c7cc433e5965cf5ff93428b1f761495109448165c",
+    "scripts/distillation_training_worker.py": "c15a7549330c22f81ffc4f0dbe77709fd3567b83b0d6141fe9ba1fa4b0696586",
+    "scripts/run_distillation_pilot.py": "4026af9efaa4a340caf4e3f88a011c8f7761ec46d3e41e499afc70d11e6c66ea",
+    "scripts/check_distilled_inference.py": "9161c6d1d5358b0a58326f79092e067f1e42b83e621211a0c7f61d31afc4c98e",
+    "scripts/evaluate_voxceleb_teacher.py": "7ee8ea2e918c075c19dcd1d2919e396d6556c8842261b21f41adc69017c62409",
+    "scripts/evaluate_real_t.py": "9b42080f92ec9d1010c809edfe7bdff7cdd04141feb157cda0774b6f2bf08831",
+    "scripts/frontend_policy.py": "1e2552629a8edadf2ffe26d83b735617dec8c1233e5e37a4d3e28edb57d5c577",
+    "scripts/training_policy.py": "f8ccc74decbc1066577591b29bb51e3fbe1e0eeb34a087830848f8bb752ac92b",
+    "scripts/validation_policy.py": "3e96b204ae99229e99bb2a0a3b08979fc0c9fbce5a994349cbde450718779c50",
+    "scripts/tiny_training_worker.py": "f05f3f65c4bd78b8a56c1b57a595416df153c52479e24a0d1f0c5e51773866ad",
+    "scripts/probe_fixed_fft.py": "ecff9c0b911c9b7ac44436f10352ef746fefdfbd3575a06a8b8b6eb1da1ee82b",
+    "scripts/streaming_tse.py": "4703990aeac556b002a37f1032f1b4357e9a7ce7e62f7e0bc1c7009e570801d7",
+    "scripts/validate_streaming.py": "82ccb74fc03d751af1079ffe3ed00fe5f51756242861ccea30c9f8c17b1836f8"
+  },
+  "config_sha256": {
+    "configs/distillation_pilot/clean_first.yaml": "ac4b4281c1b312ac7b15074484b45713e06745b05a120d06a5c474fe94abfcaa",
+    "configs/distillation_pilot/clean_resume.yaml": "cda3972deb5e3b3f31a6503d8ee06de44fda7fe1eb65124bbfa82dcea19c6db4",
+    "configs/distillation_pilot/distilled_first.yaml": "4134fa8c89dd293c5e0cc4dab0b9f06ed7d7c2b82ad1489e0dfb0157bd3caeb6",
+    "configs/distillation_pilot/distilled_resume.yaml": "845fb3d1ed2ab56dd97d5db4e325887e396ca4f96258e218a5d1a1d65353e5bf"
+  },
+  "data_manifest_sha256": "5c887f85203622e2cf86ec673880ccee14c6a738dcc4c059d3519ba8d60fb389"
+}

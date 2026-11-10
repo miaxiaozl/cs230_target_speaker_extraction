@@ -1,0 +1,24 @@
+[0;93m2026-11-10 07:51:15.787667422 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+/home/ubuntu/cs230_target_speaker_extraction/.venv/lib/python3.10/site-packages/s3prl/upstream/byol_s/byol_a/common.py:20: UserWarning: torchaudio._backend.set_audio_backend has been deprecated. With dispatcher enabled, this function is no-op. You can remove the function call.
+  torchaudio.set_audio_backend("sox_io")
+ESPnet is not installed, cannot use espnet_hubert upstream
+Cached training inputs 1 64
+Cached training inputs 1 128
+Cached training inputs 1 192
+Cached training inputs 1 256
+Cached training inputs 2 64
+Cached training inputs 2 128
+Cached training inputs 2 192
+Cached training inputs 2 256
+{
+  "complete": true,
+  "batches": 512,
+  "targets": 1024,
+  "distinct_mixtures": 497,
+  "data_manifest_sha256": "5c887f85203622e2cf86ec673880ccee14c6a738dcc4c059d3519ba8d60fb389",
+  "initial_checkpoint_sha256": "50edbfe0113e85764912fecadb2769ef2d3497bc68c7539383002b64d2bdf27a",
+  "weights_unchanged": true,
+  "validation_or_test_used": false,
+  "source_sha256": "e2c7f1e853debaffcb8f375c7cc433e5965cf5ff93428b1f761495109448165c",
+  "seconds": 397.21849383899917
+}

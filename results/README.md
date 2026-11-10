@@ -1,63 +1,57 @@
-# Experiment index — November 9, 2026
+# Experiment index — November 10, 2026
 
-Detailed reports, configurations, transcripts, scores, curves and provenance
-are saved in the linked result directories. Project scripts, configurations
-and compact reports are versioned here. Large audio/data archives and model
-checkpoints remain outside Git, locally and in the shared EC2 checkout.
+Compact reports, scores, transcripts, curves and provenance are versioned here.
+Large audio/data archives and checkpoint files remain outside Git, locally and
+on persistent EC2 storage. Each report records the required paths and hashes.
 
-## Main findings
+## Current comparison
 
-**Baseline reproduction.** The released causal checkpoint scores **0.69984 TER**
-on all 1,991 official REAL-T DEV pairs, versus the published 0.705. This is a
-close approximate reproduction, not an exact published-precision match.
-[Full-DEV report](2026-11-09-full-dev/README.md).
+All rows use the same 500 synthetic validation mixtures / 1,000 targets and
+frozen 100-mixture English REAL-T/AMI panel. Higher SI-SDR and lower WER are
+better. These are our measured development scores, not published test results.
 
-**Lower-delay model.** Keeping FFT512 while shortening the active Hann window
-from 32 to 16 ms preserves all pretrained tensor shapes. Raw streaming output
-matches whole-file output for the trained models. Under 8 ms input pushes,
-sample waiting falls from **24–31.94 to 8–15.94 ms**, excluding computation,
-audio I/O, startup and end-only flush. This is not sub-10 ms total system delay.
-[Frontend feasibility](2026-11-09-fixed-fft/README.md),
-[trained window comparison](2026-11-09-matched-windows/README.md).
+| Model | Synthetic SI-SDR | REAL-T WER |
+|---|---:|---:|
+| Released causal 32 ms | 8.6515 dB | 61.58% |
+| Adapted original 32 ms | 8.0684 dB | 63.64% |
+| Adapted short 16 ms — current student reference | 4.9939 dB | **57.23%** |
+| Lower-LR adapted original 32 ms | 8.7033 dB | 60.75% |
+| Short16 +512 clean-only updates | 5.0765 dB | 62.62% |
+| Short16 +512 teacher-assisted updates | 5.1082 dB | 62.05% |
+| Unchanged noncausal VoxCeleb teacher | **16.8362 dB** | **44.53%** |
 
-**Training matters.** The shorter window initially scores -1.99 dB SI-SDR;
-512 adaptation updates recover it to 4.99 dB. The equally trained original
-window scores 8.07 dB. A separate original-window learning-rate test largely
-avoids the original control's regression, reaching 8.70 dB, only 0.05 dB above
-the unchanged checkpoint. The lower rate is not yet tested for the short window.
-[Learning-rate comparison](2026-11-09-lower-lr/README.md).
+The first three adaptations each start from released weights with fresh Adam
+and 512 updates / 497 distinct mixtures. Original32 and short16 use
+LR 1e-4→5e-5; lower-LR original32 uses 1e-5→5e-6. The two latest continuations
+instead start from the **already adapted short16**, replay the same 512 batches
+with fresh Adam and 1e-5→5e-6, and differ only in teacher loss. They do not fill
+the missing short16/lower-LR **warm-start-from-released** control.
 
-**Real-speech comparison.** On the same frozen 100-mixture English AMI panel,
-word-weighted WER is **61.58% released, 63.64% adapted32, 57.23% adapted16,
-and 60.75% lower-LR adapted32**. The shorter-window gain is concentrated in
-EN2002; the other three meeting families get worse. All 400 output hashes,
-edit counts and matched embeddings pass independent auditing, and the released
-control reproduces the earlier run exactly. The synthetic SI-SDR and real
-WER rankings differ. [Four-checkpoint comparison](2026-11-09-real-t-checkpoints/README.md).
+Distillation saves 26 errors versus its clean-only control, but both worsen
+recognition versus the starting student. One meeting family supplies 25 of the
+26 net fewer errors. Retain the unchanged starting student as the reference.
+All matched-data, save/resume, frozen-encoder, waveform, ASR and streaming checks
+pass. See the new teacher and distillation reports below for exact evidence.
 
-## Synthetic validation experiments
+## Baseline and latency context
 
-All figures below were measured by this project on the **same custom
-500-mixture / 1,000-target Libri2Mix validation subset** with fixed enrollments.
-They are not published benchmark numbers, REAL-T WER, or reserved-test scores.
-Every adaptation starts from the same released weights with fresh Adam.
-Each 512-update pilot consumes 497 distinct training mixtures from the same
-prepared 5,000-mixture pool. Higher SI-SDR is better.
+The unchanged released model scores **0.69984 mean TER** on all 1,991 official
+DEV pairs, versus published 0.705: a close approximate reproduction with an
+unresolved discrepancy. This multilingual mean trial score differs from the
+word-weighted English AMI WER table above.
 
-| Configuration | Active window | LR schedule | Updates | Validation SI-SDR |
-|---|---:|---|---:|---:|
-| Released checkpoint reference | 32 ms | — | 0 | 8.6515 dB |
-| Original-window adaptation | 32 ms | 1e-4 → 5e-5 | 512 | 8.0684 dB |
-| Short-window adaptation | 16 ms | 1e-4 → 5e-5 | 512 | 4.9939 dB |
-| Lower-LR original-window adaptation | 32 ms | 1e-5 → 5e-6 | 512 | 8.7033 dB |
+With FFT512 retained, active 32/16 ms windows and an 8 ms hop give nominal 24/8 ms
+window-minus-hop delay. Under 8 ms input pushes, measured sample waiting is
+24–31.94 / 8–15.94 ms, excluding compute, audio I/O, startup and end-only flush.
+Raw trained streaming/whole-file parity and released-prefix tests pass. These
+are not measurements of physical end-to-end latency or a completed quality curve.
 
-The missing experimental cell is **16 ms at 1e-5 → 5e-6**. The first two
-adaptations form a matched window comparison; the two original-window
-adaptations form a matched LR comparison. Comparing the low-LR original with
-the high-LR short model changes two variables and is not a window-only ablation.
-All completed matched runs verify identical actual audio/enrollment/encoder
-input features, frozen encoder state and exact fresh-process save/resume.
-These are single-seed bounded pilots, not convergence or robust best-model claims.
+The results are single-seed, bounded fine-tuning experiments. The real panel
+covers four related AMI meeting families; development sets have been inspected.
+Synthetic SI-SDR and REAL-T WER rankings differ, so neither longer training nor
+a stronger teacher alone establishes a deployable improvement. Full-pool
+training, broader real-speech validation, asymmetric windows and extra delay
+points remain pending. See the [handoff](../docs/HANDOFF.md) for proposed controls.
 
 ## Report directory
 
@@ -77,35 +71,14 @@ These are single-seed bounded pilots, not convergence or robust best-model claim
 | [Matched window pilots](2026-11-09-matched-windows/README.md) | Equal-budget 32/16 ms adaptation and trained streaming checks |
 | [Original-window lower LR](2026-11-09-lower-lr/README.md) | Equal-data, equal-budget optimization control |
 | [Four checkpoints on REAL-T](2026-11-09-real-t-checkpoints/README.md) | Matched 100-mixture WER; short-window aggregate gain with meeting dependence |
+| [VoxCeleb teacher qualification](2026-11-09-voxceleb-teacher/README.md) | Unchanged noncausal teacher versus short16 on matched 500-mixture SI-SDR and 100-trial WER |
+| [Matched distillation pilot](2026-11-09-distillation-pilot/README.md) | Same student/batches/512-update budget; small teacher-loss gain over control, both worse than starting REAL-T WER |
 
-## Current status and next work
+## Preserving the record
 
-1. Storage is resolved: the root EBS disk and ext4 filesystem were expanded
-   from 75 to 150 GiB, leaving 74 GiB free immediately afterward. The separate
-   temporary NVMe disk has 109 GiB free; it is erased when EC2 stops.
-   [Current storage record](../docs/AWS_GPU_SETUP.md#november-9-storage-expansion).
-2. The four-checkpoint comparison is complete locally and on AWS, using
-   identical ASR, output-gain and enrollment RNG settings. The 100-mixture
-   panel is AMI-only; distinguish its word-weighted WER from mean trial WER
-   and full DEV TER. Extend real-speech coverage across more English corpora
-   and evaluate the causal gain path before broad deployment claims.
-   [Protocol and commands](../docs/REAL_T_CHECKPOINT_COMPARISON.md).
-3. Complete the missing short-window/lower-LR pilot under the same budget and
-   validation protocol. Then decide on longer training and teacher/distillation
-   experiments using the measured recovery and real-conversation results.
-
-The [challenge report](https://arxiv.org/html/2607.15198v1) distinguishes the
-real-conversation evaluation metrics from synthetic reconstruction objectives.
-No distillation or asymmetric-window recovery has been completed. Adapted
-REAL-T scoring is complete on the frozen AMI panel; a wider multi-corpus
-English evaluation is needed before broad generalization claims.
-
-## What belongs in version control
-
-Version project code, tests, configs, data-selection/provenance records,
-compact scores, transcripts, plots and these reports, preserving source
-attribution. Large datasets, environments and checkpoint files remain ignored
-by Git. Checkpoint locations and SHA256 hashes are in each run report; current
-final models are archived locally and on EC2, with verified local midpoint
-archives. Committing/pushing this work remains on hold under the user's latest
-instruction; no Git publication was performed while creating this index.
+Detailed per-run evidence is retained even when a later experiment changes the
+recommendation. Publication flags in provenance JSON describe the run's original
+completion state; subsequent publication is recorded in Git history. Runtime
+failures and source snapshots remain historical evidence. Current overviews
+are the root [README](../README.md) and [handoff](../docs/HANDOFF.md); exact
+commands are indexed in the [reproduction guide](../docs/REPRODUCE.md).

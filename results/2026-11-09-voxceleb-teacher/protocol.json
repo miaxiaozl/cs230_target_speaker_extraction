@@ -1,0 +1,62 @@
+{
+  "id": "voxceleb-teacher-versus-short16-20261109-v1",
+  "teacher": {
+    "checkpoint_dir": "pretrained/bsrnn_ecapa_vox1",
+    "weights_sha256": "3d0502171eab31b7cf25835f35d1969b415bb95f2ac52e2c5e2a743ebd8f90e5",
+    "config_sha256": "3bd99d6029a837f9db4a6e57e2cd7bf2f9af226dc3be95ae9862d34af628530d",
+    "legacy_source_commit": "4c899c49c300a83f9cfd0d06a4acde7894abae0c",
+    "architecture": "Noncausal BSRNN, 32 ms symmetric window, 8 ms hop, 6 recurrent blocks, ECAPA512 speaker encoder"
+  },
+  "student": {
+    "checkpoint_dir": "runs/matched_windows_20261109/short16",
+    "weights_sha256": "50edbfe0113e85764912fecadb2769ef2d3497bc68c7539383002b64d2bdf27a",
+    "architecture": "Causal BSRNN, 16 ms symmetric active window, FFT512, 8 ms hop; nominal window-minus-hop delay8ms",
+    "training_updates": 512
+  },
+  "synthetic": {
+    "mixtures": 500,
+    "targets": 1000,
+    "split": "custom fixed Libri2Mix dev",
+    "validation_seed": 1701,
+    "prior_trace": "runs/matched_windows_20261109/short16/resume_batches.jsonl",
+    "same_actual_audio_and_enrollment_tensors": true,
+    "same_actual_fbank_features": true,
+    "normalization": "none; raw model outputs",
+    "scoring": "mean SI-SDR on the exact student-available prefix; native omitted tail0..127samples; teacher full-length score secondary"
+  },
+  "real_t": {
+    "selection": "configs/real_t_dev100_selection.json",
+    "selection_sha256": "b14cf7fa597e685cd98c4e113598b38c495f5f9f56b3e418faef4689a5d2ed4a",
+    "trials": 100,
+    "corpus": "English AMI only",
+    "student_reference": "outputs/real_t_checkpoint_comparison_20261109/short16/results.json",
+    "student_audio_verified_before_reuse": true,
+    "seed_per_trial": 42,
+    "enrollment_device": "cpu",
+    "asr": "Pinned FP32 Zipformer English, greedy_search, CPU4threads",
+    "normalization": "same available prefix, peak0.9, PCM16; VADoff",
+    "aggregation": [
+      "word-weighted corpus WER",
+      "unweighted mean trial WER"
+    ]
+  },
+  "preprocessing": {
+    "primary": "Teacher enrollment uses saved training recipe: waveform*32768,80melbins,25ms frame,10ms hop,dither1,mean normalization. Synthetic features are the exact cached student encoder inputs; REAL-T uses the same project fbank implementation on CPU.",
+    "legacy_cli_difference": "Legacy official Extractor.compute_fbank omits waveform*32768 and dither, unlike the saved training configuration/processor. Primary evaluation is explicitly training-aligned, not a claim to reproduce that CLI output or published older scores.",
+    "teacher_and_student_encoder_weights": "Retain each checkpoint encoder; equality of embeddings is not required."
+  },
+  "device": "AWS T4, FP32, TF32off, cuDNNbenchmarkoff, deterministic kernels",
+  "gradient_updates": 0,
+  "test_split_used": false,
+  "real_t_training_used": false,
+  "source_sha256": {
+    "download_voxceleb_checkpoint.py": "ca1c5ab1bd81e1c3ce076f6021c24c654e5fb7a6acd1dd3e1c4371a51f38fa93",
+    "export_student_validation.py": "0712f4528729b0ad0df0a4d24c4cc51875278da23e40b9b53b6b53f1df2e7ff8",
+    "evaluate_voxceleb_teacher.py": "7ee8ea2e918c075c19dcd1d2919e396d6556c8842261b21f41adc69017c62409"
+  },
+  "limitations": [
+    "Teacher and student differ in training data, architecture/context and optimization history; this qualifies a teacher and is not a window-only ablation.",
+    "100 related AMI mixtures, not broad English REAL-T or final test.",
+    "Teacher quality is evaluated offline; no distillation or student latency change is implemented."
+  ]
+}

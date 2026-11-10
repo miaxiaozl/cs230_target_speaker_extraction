@@ -1,0 +1,16 @@
+[0;93m2026-11-10 07:43:27.121144788 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+/home/ubuntu/cs230_target_speaker_extraction/.venv/lib/python3.10/site-packages/s3prl/upstream/byol_s/byol_a/common.py:20: UserWarning: torchaudio._backend.set_audio_backend has been deprecated. With dispatcher enabled, this function is no-op. You can remove the function call.
+  torchaudio.set_audio_backend("sox_io")
+ESPnet is not installed, cannot use espnet_hubert upstream
+Cached training inputs 1 64
+Cached training inputs 1 128
+Cached training inputs 1 192
+Cached training inputs 1 256
+Traceback (most recent call last):
+  File "/home/ubuntu/cs230_target_speaker_extraction/scripts/cache_distillation_training.py", line 153, in <module>
+    if __name__=='__main__':main()
+  File "/home/ubuntu/cs230_target_speaker_extraction/scripts/cache_distillation_training.py", line 149, in main
+    report=inputs(config,out,args.limit) if args.task=='inputs' else targets(config,out,args.limit)
+  File "/home/ubuntu/cs230_target_speaker_extraction/scripts/cache_distillation_training.py", line 78, in inputs
+    assert batch['key']==prior['key'] and hashes==prior['tensor_sha256']
+AssertionError

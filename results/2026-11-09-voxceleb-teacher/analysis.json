@@ -1,0 +1,159 @@
+{
+  "passed": true,
+  "complete": true,
+  "synthetic": {
+    "mixtures": 500,
+    "targets": 1000,
+    "student_si_sdr_db": 4.993890292739495,
+    "teacher_si_sdr_db": 16.83623908421397,
+    "gain_db": 11.842348791474476,
+    "teacher_full_length_si_sdr_db": 16.834958900555968,
+    "improved_mixtures": 488,
+    "improved_targets": 977,
+    "student_prior_max_abs_difference": 0.0,
+    "independent_numpy_student_max_abs_difference": 9.073080594390603e-06,
+    "independent_numpy_teacher_max_abs_difference": 0.00021336831837714954
+  },
+  "real_t": {
+    "trials": 100,
+    "aggregate": {
+      "mixture": {
+        "errors": 2939,
+        "reference_words": 4604,
+        "substitutions": 1008,
+        "deletions": 589,
+        "insertions": 1342,
+        "corpus_wer": 0.6383579496090356,
+        "mean_trial_wer": 0.726496387775395
+      },
+      "student": {
+        "errors": 2635,
+        "reference_words": 4604,
+        "substitutions": 872,
+        "deletions": 1028,
+        "insertions": 735,
+        "corpus_wer": 0.5723284100781929,
+        "mean_trial_wer": 0.6410861633034192
+      },
+      "teacher": {
+        "errors": 2050,
+        "reference_words": 4604,
+        "substitutions": 710,
+        "deletions": 702,
+        "insertions": 638,
+        "corpus_wer": 0.44526498696785405,
+        "mean_trial_wer": 0.523154769993894
+      }
+    },
+    "teacher_wer_reduction_percentage_points": 12.706342311033886,
+    "teacher_fewer_errors": 585,
+    "improved": 71,
+    "tied": 8,
+    "worse": 21,
+    "meeting_families": {
+      "EN2002": {
+        "trials": 49,
+        "student": {
+          "errors": 1235,
+          "reference_words": 2448,
+          "substitutions": 421,
+          "deletions": 647,
+          "insertions": 167,
+          "corpus_wer": 0.5044934640522876,
+          "mean_trial_wer": 0.54783622258877
+        },
+        "teacher": {
+          "errors": 934,
+          "reference_words": 2448,
+          "substitutions": 341,
+          "deletions": 441,
+          "insertions": 152,
+          "corpus_wer": 0.3815359477124183,
+          "mean_trial_wer": 0.44886122980803267
+        }
+      },
+      "ES2004": {
+        "trials": 30,
+        "student": {
+          "errors": 941,
+          "reference_words": 1356,
+          "substitutions": 298,
+          "deletions": 304,
+          "insertions": 339,
+          "corpus_wer": 0.693952802359882,
+          "mean_trial_wer": 0.7335302736540694
+        },
+        "teacher": {
+          "errors": 730,
+          "reference_words": 1356,
+          "substitutions": 264,
+          "deletions": 201,
+          "insertions": 265,
+          "corpus_wer": 0.5383480825958702,
+          "mean_trial_wer": 0.5439128691703711
+        }
+      },
+      "IS1009": {
+        "trials": 9,
+        "student": {
+          "errors": 162,
+          "reference_words": 438,
+          "substitutions": 54,
+          "deletions": 33,
+          "insertions": 75,
+          "corpus_wer": 0.3698630136986301,
+          "mean_trial_wer": 0.41926895953106214
+        },
+        "teacher": {
+          "errors": 120,
+          "reference_words": 438,
+          "substitutions": 35,
+          "deletions": 15,
+          "insertions": 70,
+          "corpus_wer": 0.273972602739726,
+          "mean_trial_wer": 0.31873961958618735
+        }
+      },
+      "TS3003": {
+        "trials": 12,
+        "student": {
+          "errors": 297,
+          "reference_words": 362,
+          "substitutions": 99,
+          "deletions": 44,
+          "insertions": 154,
+          "corpus_wer": 0.8204419889502762,
+          "mean_trial_wer": 0.9571093815075455
+        },
+        "teacher": {
+          "errors": 266,
+          "reference_words": 362,
+          "substitutions": 70,
+          "deletions": 45,
+          "insertions": 151,
+          "corpus_wer": 0.7348066298342542,
+          "mean_trial_wer": 0.9279361739507486
+        }
+      }
+    }
+  },
+  "checks": {
+    "all500_synthetic_inputs_and_outputs_hashed": true,
+    "all1000_synthetic_scores_recomputed": true,
+    "exact_student_inputs_and_features_reproduced": true,
+    "all100_real_t_audio_hashed": true,
+    "all_real_t_edits_recomputed": true,
+    "same_trial_pairings_and_output_prefix": true,
+    "strict_teacher_weights": true,
+    "no_gradient_updates": true
+  },
+  "protocol_sha256": "46573e40728f5e567d3af12e11d4b54eabe5ca35e8bd89fac132d93ac8ce45a5",
+  "script_sha256": "563677eef8fe984ca81d145fd113f4c0d77284379fe48dabe3660bef970514d2",
+  "limitations": [
+    "Teacher and student differ in training data, architecture/context and optimization history; this qualifies a teacher and is not a window-only ablation.",
+    "100 related AMI mixtures, not broad English REAL-T or final test.",
+    "Teacher quality is evaluated offline; no distillation or student latency change is implemented.",
+    "Teacher uses explicitly training-aligned preprocessing; native legacy CLI differs.",
+    "Upstream checkpoints may already have used Libri2Mix dev for selection; these are development-set comparisons, not a final independent test."
+  ]
+}

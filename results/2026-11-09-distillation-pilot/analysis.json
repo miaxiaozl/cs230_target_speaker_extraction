@@ -1,0 +1,205 @@
+{
+  "passed": true,
+  "complete": true,
+  "additional_updates_per_arm": 512,
+  "distinct_training_mixtures": 497,
+  "arms": {
+    "clean": {
+      "validation_si_sdr_db": {
+        "0": 4.993890292739495,
+        "1": 5.108932137479075,
+        "2": 5.076504138015211
+      },
+      "final_si_sdr_db": 5.076504138015211,
+      "final_minus_initial_db": 0.08261384527571547,
+      "independent_numpy_max_abs_difference": 1.902685335508636e-05,
+      "train_clean_loss": -8.974985753142391,
+      "train_teacher_loss": -9.328943604617962,
+      "train_combined_loss": -8.974985753142391,
+      "frontend": {
+        "version": 1,
+        "fft_size": 512,
+        "analysis_window": 256,
+        "synthesis_window": 256,
+        "hop_length": 128,
+        "window": "periodic_hann",
+        "center": true,
+        "pad_mode": "reflect"
+      },
+      "checkpoints": [
+        {
+          "stage": "first",
+          "path": "runs/distillation_pilot_20261109/clean/models/checkpoint_1.pt",
+          "sha256": "d2b00fc67d0bc5c8c9917b5ecda1cf55551c72f4869b3883dee0954c13aed8dd",
+          "optimizer_steps": 256,
+          "learning_rate": 7.080647128088656e-06
+        },
+        {
+          "stage": "resume",
+          "path": "runs/distillation_pilot_20261109/clean/models/checkpoint_2.pt",
+          "sha256": "6e5ba49a49a0447b1f4990f95d108255dbe8895327a0a854ea4cddb0bc76ac0f",
+          "optimizer_steps": 512,
+          "learning_rate": 5.006773599460542e-06
+        }
+      ],
+      "real_t": {
+        "errors": 2883,
+        "reference_words": 4604,
+        "substitutions": 939,
+        "deletions": 1363,
+        "insertions": 581,
+        "corpus_wer": 0.6261946133796699,
+        "mean_trial_wer": 0.6775784569685882
+      }
+    },
+    "distilled": {
+      "validation_si_sdr_db": {
+        "0": 4.993890292739495,
+        "1": 5.1212768109948374,
+        "2": 5.108185631813481
+      },
+      "final_si_sdr_db": 5.108185631813481,
+      "final_minus_initial_db": 0.11429533907398604,
+      "independent_numpy_max_abs_difference": 1.6670997901258033e-05,
+      "train_clean_loss": -8.975937126668214,
+      "train_teacher_loss": -9.339620690010634,
+      "train_combined_loss": -11.310842282342492,
+      "frontend": {
+        "version": 1,
+        "fft_size": 512,
+        "analysis_window": 256,
+        "synthesis_window": 256,
+        "hop_length": 128,
+        "window": "periodic_hann",
+        "center": true,
+        "pad_mode": "reflect"
+      },
+      "checkpoints": [
+        {
+          "stage": "first",
+          "path": "runs/distillation_pilot_20261109/distilled/models/checkpoint_1.pt",
+          "sha256": "df3d9b329f432b2c9b8d6fb8b2b41017584448d33e9a884237d9c1dd32236bfe",
+          "optimizer_steps": 256,
+          "learning_rate": 7.080647128088656e-06
+        },
+        {
+          "stage": "resume",
+          "path": "runs/distillation_pilot_20261109/distilled/models/checkpoint_2.pt",
+          "sha256": "f210e522d91f908a18049e23ffdad222517acd8d8701da2359fadef6d8c4aa58",
+          "optimizer_steps": 512,
+          "learning_rate": 5.006773599460542e-06
+        }
+      ],
+      "real_t": {
+        "errors": 2857,
+        "reference_words": 4604,
+        "substitutions": 945,
+        "deletions": 1316,
+        "insertions": 596,
+        "corpus_wer": 0.6205473501303215,
+        "mean_trial_wer": 0.6750409081340092
+      }
+    }
+  },
+  "initial_student": {
+    "synthetic_si_sdr_db": 4.993890292739495,
+    "real_t": {
+      "errors": 2635,
+      "reference_words": 4604,
+      "substitutions": 872,
+      "deletions": 1028,
+      "insertions": 735,
+      "corpus_wer": 0.5723284100781929,
+      "mean_trial_wer": 0.6410861633034192
+    }
+  },
+  "distilled_minus_clean_si_sdr_db": 0.031681493798270566,
+  "synthetic_pairwise": {
+    "improved_targets": 679,
+    "tied_targets": 0,
+    "worse_targets": 321
+  },
+  "distilled_wer_reduction_percentage_points": 0.5647263249348389,
+  "real_t_pairwise": {
+    "improved": 22,
+    "tied": 64,
+    "worse": 14,
+    "fewer_errors": 26
+  },
+  "meeting_families": {
+    "TS3003": {
+      "trials": 12,
+      "initial_errors": 297,
+      "clean_errors": 290,
+      "distilled_errors": 292,
+      "reference_words": 362,
+      "initial_wer": 0.8204419889502762,
+      "clean_wer": 0.8011049723756906,
+      "distilled_wer": 0.8066298342541437
+    },
+    "ES2004": {
+      "trials": 30,
+      "initial_errors": 941,
+      "clean_errors": 962,
+      "distilled_errors": 958,
+      "reference_words": 1356,
+      "initial_wer": 0.693952802359882,
+      "clean_wer": 0.7094395280235988,
+      "distilled_wer": 0.7064896755162242
+    },
+    "EN2002": {
+      "trials": 49,
+      "initial_errors": 1235,
+      "clean_errors": 1448,
+      "distilled_errors": 1423,
+      "reference_words": 2448,
+      "initial_wer": 0.5044934640522876,
+      "clean_wer": 0.5915032679738562,
+      "distilled_wer": 0.5812908496732027
+    },
+    "IS1009": {
+      "trials": 9,
+      "initial_errors": 162,
+      "clean_errors": 183,
+      "distilled_errors": 184,
+      "reference_words": 438,
+      "initial_wer": 0.3698630136986301,
+      "clean_wer": 0.4178082191780822,
+      "distilled_wer": 0.4200913242009132
+    }
+  },
+  "teacher_cache": {
+    "batches": 512,
+    "teacher_mean_training_si_sdr_db": 16.471439411989465,
+    "initial_student_mean_training_si_sdr_db": 8.76078304725467,
+    "independent_numpy_max_abs_difference": 1.4210854715202004e-14
+  },
+  "checks": {
+    "config_difference_only_teacher_weight_and_output_directory": true,
+    "all_actual_batches_features_and_lrs_match": true,
+    "final_raw_validation_scores_independently_recomputed": true,
+    "real_t_audio_and_edits_independently_verified": true,
+    "initial_state_exact": true,
+    "frozen_encoders_unchanged": true,
+    "resume_exact": true,
+    "final_optimizer_steps": 512,
+    "teacher_weights_unchanged": true,
+    "teacher_gradients_absent": true,
+    "validation_teacher_loss_absent": true,
+    "student_state_layout_unchanged": true,
+    "trained_streaming_and_future_prefix_checks": true
+  },
+  "protocol_sha256": "bf528547563aa4aa0fa874ce4ac572fb6db11e7af04abeb594fed08e0e4aa84b",
+  "script_sha256": "d4e73d410b2cc31f13fcab7c530e33c825f2916916f072efc82850fe404002c6",
+  "independent_metric_sources_sha256": {
+    "score_local_example.py": "50210c880e35e4fc7343c032b7995650d6e99801208c3e7885da2f901e33f4ef",
+    "summarize_voxceleb_teacher.py": "563677eef8fe984ca81d145fd113f4c0d77284379fe48dabe3660bef970514d2"
+  },
+  "limitations": [
+    "Single seed, bounded512-update continued-training pilot, fixedalpha0.25; not convergence or a coefficient search.",
+    "Teacher sees only the exact three-second training crop; future context within crop is unavailable to the causal student.",
+    "DEV sets have already been inspected;100 related AMI mixtures cover only four meeting families.",
+    "Offline peak normalization for WER; not a deployable streaming gain policy or end-to-end latency measurement.",
+    "Adding teacher loss changes the total gradient; this tests the declared combined objective."
+  ]
+}

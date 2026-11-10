@@ -1,0 +1,48 @@
+[0;93m2026-11-10 06:31:12.832887381 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+/home/ubuntu/cs230_target_speaker_extraction/.venv/lib/python3.10/site-packages/s3prl/upstream/byol_s/byol_a/common.py:20: UserWarning: torchaudio._backend.set_audio_backend has been deprecated. With dispatcher enabled, this function is no-op. You can remove the function call.
+  torchaudio.set_audio_backend("sox_io")
+ESPnet is not installed, cannot use espnet_hubert upstream
+Student validation 25 / 500
+Student validation 50 / 500
+Student validation 75 / 500
+Student validation 100 / 500
+Student validation 125 / 500
+Student validation 150 / 500
+Student validation 175 / 500
+Student validation 200 / 500
+Student validation 225 / 500
+Student validation 250 / 500
+Student validation 275 / 500
+Student validation 300 / 500
+Student validation 325 / 500
+Student validation 350 / 500
+Student validation 375 / 500
+Student validation 400 / 500
+Student validation 425 / 500
+Student validation 450 / 500
+Student validation 475 / 500
+Student validation 500 / 500
+{
+  "complete": true,
+  "mixtures": 500,
+  "targets": 1000,
+  "mean_si_sdr_db": 4.993890292739495,
+  "checkpoint_sha256": "50edbfe0113e85764912fecadb2769ef2d3497bc68c7539383002b64d2bdf27a",
+  "config_sha256": "26cf795b11e9ff5fc3352ddac346adb3827295640a39b6683f53255b8a09f23c",
+  "dataset_manifest_sha256": "5c887f85203622e2cf86ec673880ccee14c6a738dcc4c059d3519ba8d60fb389",
+  "prior_trace_sha256": "974251bca34b9f614fb82b31d49de13054de069c0f65a0f9147119ae47ebab50",
+  "source_sha256": "0712f4528729b0ad0df0a4d24c4cc51875278da23e40b9b53b6b53f1df2e7ff8",
+  "frontend": {
+    "version": 1,
+    "fft_size": 512,
+    "analysis_window": 256,
+    "synthesis_window": 256,
+    "hop_length": 128,
+    "window": "periodic_hann",
+    "center": true,
+    "pad_mode": "reflect"
+  },
+  "torch": "2.7.1+cu126",
+  "seconds": 561.4718010720001,
+  "scope": "Raw full-utterance validation, fixed native available prefix; identical actual input tensors and encoder features to the prior 512-update short16 validation. No training or test-set use."
+}

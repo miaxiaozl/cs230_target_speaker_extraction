@@ -1,0 +1,6 @@
+{
+  "analysis_sha256": "a6672b740ec1892692ec71f0354a0570d69e2faf9373981c4550791ad87e6554",
+  "script_sha256": "e4ab5a598dbb617d2f5a8a9e078490886caaecc9f2cc55cd66936ca7fa40af74",
+  "matplotlib": "3.8.4",
+  "numpy": "1.26.4"
+}

@@ -1,0 +1,26 @@
+{
+  "clean": {
+    "first": {
+      "checkpoint_bytes_identical": true,
+      "old": "5fcaff7b4d96ae07aecaa4bd16f028299ea5caf56e0504d70a2eac0c0bb411a9",
+      "new": "5fcaff7b4d96ae07aecaa4bd16f028299ea5caf56e0504d70a2eac0c0bb411a9"
+    },
+    "resume": {
+      "checkpoint_bytes_identical": true,
+      "old": "c46fdfb9332f76a896b4d344603fef09ea87316be73ad65e2ae2db2b7e8db79f",
+      "new": "c46fdfb9332f76a896b4d344603fef09ea87316be73ad65e2ae2db2b7e8db79f"
+    }
+  },
+  "distilled": {
+    "first": {
+      "checkpoint_bytes_identical": true,
+      "old": "838ce73f350d07606528da7b4483859ae979db0f92dfa985f27e294ebf2383ae",
+      "new": "838ce73f350d07606528da7b4483859ae979db0f92dfa985f27e294ebf2383ae"
+    },
+    "resume": {
+      "checkpoint_bytes_identical": true,
+      "old": "f312884c7b60d96a8364ec0205994c538e2bdedc710466fde4afb1f0746fa51d",
+      "new": "f312884c7b60d96a8364ec0205994c538e2bdedc710466fde4afb1f0746fa51d"
+    }
+  }
+}

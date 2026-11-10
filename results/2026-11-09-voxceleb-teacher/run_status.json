@@ -1,0 +1,22 @@
+{
+  "started_utc": "2026-11-10T06:31:08.095652+00:00",
+  "complete": true,
+  "stages": [
+    {
+      "stage": "student_synthetic",
+      "returncode": 0,
+      "finished_utc": "2026-11-10T06:40:45.219058+00:00"
+    },
+    {
+      "stage": "teacher_synthetic",
+      "returncode": 0,
+      "finished_utc": "2026-11-10T06:47:37.122853+00:00"
+    },
+    {
+      "stage": "teacher_real_t",
+      "returncode": 0,
+      "finished_utc": "2026-11-10T06:53:08.342652+00:00"
+    }
+  ],
+  "protocol_sha256": "46573e40728f5e567d3af12e11d4b54eabe5ca35e8bd89fac132d93ac8ce45a5"
+}

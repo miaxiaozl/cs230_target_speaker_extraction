@@ -1,0 +1,19 @@
+{
+  "case": "Previously selected REAL-T smoke example, excluded from the frozen 100-trial panel",
+  "native_vs_training_aligned_max_abs_waveform_difference": 0.004365243017673492,
+  "native_vs_training_aligned_waveform_snr_db": 47.59081178870929,
+  "native_fbank_sha256": "5444d2fd936609988fb8b90bd6a84c306be3fb004927c0f68e72763c9be6d187",
+  "training_aligned_fbank_sha256": "8252fa7cdc3c442d37835854f37abeb495bd561a1a8f3db13bbbac41d06b5cc7",
+  "feature_max_abs_difference": 3.361884593963623,
+  "native_output_shape": [
+    1,
+    103040
+  ],
+  "training_aligned_output_shape": [
+    1,
+    103040
+  ],
+  "teacher_weights_sha256": "3d0502171eab31b7cf25835f35d1969b415bb95f2ac52e2c5e2a743ebd8f90e5",
+  "native_extractor_source_sha256": "b4a9cef7a6b76ec634b8cbf76cf5c8fee32d926df15d0e96c7fba4bc87c88edd",
+  "scope": "CPU numerical diagnostic only; no ASR score, model selection, optimization or claim of whole-panel equivalence."
+}
