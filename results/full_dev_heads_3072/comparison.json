@@ -1,0 +1,156 @@
+{
+  "overall": {
+    "trials": 1991,
+    "original_ter": 0.7010065555837846,
+    "clean": {
+      "ter": 0.700332559200019,
+      "delta_pp": -0.06739963837655301,
+      "better": 421,
+      "worse": 443
+    },
+    "distilled_010": {
+      "ter": 0.7012479165088065,
+      "delta_pp": 0.02413609250219413,
+      "better": 416,
+      "worse": 443
+    },
+    "distilled": {
+      "ter": 0.70152169444397,
+      "delta_pp": 0.05151388601854147,
+      "better": 411,
+      "worse": 430
+    }
+  },
+  "AISHELL-4": {
+    "trials": 240,
+    "original_ter": 0.568688513409648,
+    "clean": {
+      "ter": 0.5739548263719698,
+      "delta_pp": 0.5266312962321789,
+      "better": 40,
+      "worse": 53
+    },
+    "distilled_010": {
+      "ter": 0.5738683177331988,
+      "delta_pp": 0.5179804323550821,
+      "better": 39,
+      "worse": 53
+    },
+    "distilled": {
+      "ter": 0.5747305271750509,
+      "delta_pp": 0.6042013765402966,
+      "better": 37,
+      "worse": 53
+    }
+  },
+  "AMI": {
+    "trials": 592,
+    "original_ter": 0.6337901818297722,
+    "clean": {
+      "ter": 0.6311771045293855,
+      "delta_pp": -0.2613077300386708,
+      "better": 151,
+      "worse": 129
+    },
+    "distilled_010": {
+      "ter": 0.631887152805676,
+      "delta_pp": -0.19030290240962117,
+      "better": 148,
+      "worse": 131
+    },
+    "distilled": {
+      "ter": 0.6312481242908742,
+      "delta_pp": -0.25420575388981037,
+      "better": 146,
+      "worse": 120
+    }
+  },
+  "AliMeeting": {
+    "trials": 481,
+    "original_ter": 0.6557580483230067,
+    "clean": {
+      "ter": 0.6564902435927501,
+      "delta_pp": 0.07321952697434313,
+      "better": 89,
+      "worse": 123
+    },
+    "distilled_010": {
+      "ter": 0.657627086810525,
+      "delta_pp": 0.1869038487518262,
+      "better": 88,
+      "worse": 124
+    },
+    "distilled": {
+      "ter": 0.6588325237564177,
+      "delta_pp": 0.3074475433410956,
+      "better": 88,
+      "worse": 125
+    }
+  },
+  "CHiME6": {
+    "trials": 545,
+    "original_ter": 0.8885291826373375,
+    "clean": {
+      "ter": 0.8859393533678515,
+      "delta_pp": -0.2589829269486109,
+      "better": 113,
+      "worse": 107
+    },
+    "distilled_010": {
+      "ter": 0.8867088320849826,
+      "delta_pp": -0.18203505523549435,
+      "better": 114,
+      "worse": 105
+    },
+    "distilled": {
+      "ter": 0.8872534858262089,
+      "delta_pp": -0.12756968111286993,
+      "better": 112,
+      "worse": 103
+    }
+  },
+  "DipCo": {
+    "trials": 133,
+    "original_ter": 0.6341879362786397,
+    "clean": {
+      "ter": 0.6341907248344132,
+      "delta_pp": 0.00027885557734654877,
+      "better": 28,
+      "worse": 31
+    },
+    "distilled_010": {
+      "ter": 0.6376245775182533,
+      "delta_pp": 0.3436641239613579,
+      "better": 27,
+      "worse": 30
+    },
+    "distilled": {
+      "ter": 0.6364201792001029,
+      "delta_pp": 0.2232242921463138,
+      "better": 28,
+      "worse": 29
+    }
+  },
+  "outside_100_selected_pairs": {
+    "trials": 1891,
+    "original_ter": 0.7043008205884683,
+    "clean": {
+      "ter": 0.7038152306405544,
+      "delta_pp": -0.048558994791385056,
+      "better": 396,
+      "worse": 421
+    },
+    "distilled_010": {
+      "ter": 0.7047783946891251,
+      "delta_pp": 0.04775741006567789,
+      "better": 390,
+      "worse": 420
+    },
+    "distilled": {
+      "ter": 0.7050588564485714,
+      "delta_pp": 0.07580358601030879,
+      "better": 386,
+      "worse": 407
+    }
+  }
+}

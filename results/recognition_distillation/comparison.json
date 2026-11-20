@@ -1,0 +1,160 @@
+{
+  "primary": {
+    "clean": {
+      "eligible": 645,
+      "recovered": 35,
+      "other_recovered": 16,
+      "lost": 50,
+      "new_sub": 29,
+      "new_del": 21,
+      "new_ins": 103,
+      "removed_ins": 130,
+      "net": -28
+    },
+    "recognition": {
+      "eligible": 645,
+      "recovered": 33,
+      "other_recovered": 16,
+      "lost": 66,
+      "new_sub": 31,
+      "new_del": 35,
+      "new_ins": 80,
+      "removed_ins": 109,
+      "net": -12
+    }
+  },
+  "reverse": {
+    "clean": {
+      "eligible": 633,
+      "recovered": 38,
+      "other_recovered": 13,
+      "lost": 51,
+      "new_sub": 34,
+      "new_del": 17,
+      "new_ins": 67,
+      "removed_ins": 95,
+      "net": -28
+    },
+    "recognition": {
+      "eligible": 633,
+      "recovered": 30,
+      "other_recovered": 13,
+      "lost": 63,
+      "new_sub": 38,
+      "new_del": 25,
+      "new_ins": 60,
+      "removed_ins": 92,
+      "net": -12
+    }
+  },
+  "full_dev": {
+    "clean": {
+      "overall": {
+        "trials": 1991,
+        "macro_ter": 0.700332559200019,
+        "errors": 50127,
+        "reference_tokens": 86220
+      },
+      "per_language": {
+        "en": {
+          "trials": 1270,
+          "macro_ter": 0.7408198109211435,
+          "errors": 29617,
+          "reference_tokens": 47709
+        },
+        "zh": {
+          "trials": 721,
+          "macro_ter": 0.6290165956967899,
+          "errors": 20510,
+          "reference_tokens": 38511
+        }
+      },
+      "per_corpus": {
+        "AISHELL-4": {
+          "trials": 240,
+          "macro_ter": 0.5739548263719698,
+          "errors": 5488,
+          "reference_tokens": 10545
+        },
+        "AMI": {
+          "trials": 592,
+          "macro_ter": 0.6311771045293855,
+          "errors": 15258,
+          "reference_tokens": 27088
+        },
+        "AliMeeting": {
+          "trials": 481,
+          "macro_ter": 0.6564902435927501,
+          "errors": 15022,
+          "reference_tokens": 27966
+        },
+        "CHiME6": {
+          "trials": 545,
+          "macro_ter": 0.8859393533678515,
+          "errors": 11332,
+          "reference_tokens": 15145
+        },
+        "DipCo": {
+          "trials": 133,
+          "macro_ter": 0.6341907248344132,
+          "errors": 3027,
+          "reference_tokens": 5476
+        }
+      }
+    },
+    "recognition": {
+      "overall": {
+        "trials": 1991,
+        "macro_ter": 0.7009459755058756,
+        "errors": 50205,
+        "reference_tokens": 86220
+      },
+      "per_language": {
+        "en": {
+          "trials": 1270,
+          "macro_ter": 0.7409990931604632,
+          "errors": 29624,
+          "reference_tokens": 47709
+        },
+        "zh": {
+          "trials": 721,
+          "macro_ter": 0.630394714172552,
+          "errors": 20581,
+          "reference_tokens": 38511
+        }
+      },
+      "per_corpus": {
+        "AISHELL-4": {
+          "trials": 240,
+          "macro_ter": 0.5782271293140318,
+          "errors": 5534,
+          "reference_tokens": 10545
+        },
+        "AMI": {
+          "trials": 592,
+          "macro_ter": 0.6301773282652989,
+          "errors": 15253,
+          "reference_tokens": 27088
+        },
+        "AliMeeting": {
+          "trials": 481,
+          "macro_ter": 0.6564242783431234,
+          "errors": 15047,
+          "reference_tokens": 27966
+        },
+        "CHiME6": {
+          "trials": 545,
+          "macro_ter": 0.8865696492677649,
+          "errors": 11351,
+          "reference_tokens": 15145
+        },
+        "DipCo": {
+          "trials": 133,
+          "macro_ter": 0.6377700084947319,
+          "errors": 3020,
+          "reference_tokens": 5476
+        }
+      }
+    }
+  }
+}

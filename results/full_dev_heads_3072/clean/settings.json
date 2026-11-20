@@ -1,0 +1,57 @@
+{
+  "settings": {
+    "protocol_sha256": "903842ceadf054bb973517335db4c60e9db5e4e6e2d4e0522f164f0a0888ec8d",
+    "checkpoint": {
+      "config.yaml": "80820eb78de6639160f7124d09cbacbc8397e321d8075721e89edb7cec50a0fa",
+      "avg_model.pt": "42b73219eefefcbba4b5da0dcb89dce292359c9f93b1a951c7b6d196da2155b3"
+    },
+    "asr_files": {
+      "en": {
+        "encoder-epoch-30-avg-1.onnx": "a43b4e5e83805a9e783d1f56c273a8658ac2ccae469ae39346fb7606f5f2029a",
+        "decoder-epoch-30-avg-1.onnx": "852b65653e65ec5436b61ab8cea819847666c1dd4c5821a94989788f85adbe76",
+        "joiner-epoch-30-avg-1.onnx": "4cfc9594c182ec1bfaf7327585a2991c0c6083010fd3eb91cfd03d82c72b3643",
+        "tokens.txt": "0ef7d736bf4de3ef947292e4b119ef13f6808cd5f3aec225a843a7135ac1c2ce"
+      },
+      "zh": {
+        "encoder-epoch-20-avg-1.onnx": "d677bf669acc14de954cd8b02bb09e004c3ef27dc7aae2e4e18c029a9771a450",
+        "decoder-epoch-20-avg-1.onnx": "f6bbd5fc9cfa2c69988fafb63e5ccd50756134993eb6c23d89887d81e7f7896c",
+        "joiner-epoch-20-avg-1.onnx": "1a0840611336bf90d502b12d21766340fb830895a6304ec5d20d5c83dbd2c8a0",
+        "tokens.txt": "67352babdf908352d3ce19c4496cb05ca173805616c23b520927117b2c2e2ffa"
+      }
+    },
+    "inference_function_sha256": "78dfd71a9529100a4926866cbf1ee11e70dd9b7a7daaa2762f8b2ff90e18d395",
+    "script_sha256": "12e2e5e9c8822fd97df7122e620674336fa51041624613f956fded63b4c27d93",
+    "device": "cuda",
+    "device_name": "Tesla T4",
+    "torch": "2.7.1+cu126",
+    "sherpa_onnx": "1.12.30",
+    "asr_threads": 2,
+    "asr_precision": "fp32",
+    "asr_decoding": "greedy_search",
+    "asr_device": "cpu",
+    "output_normalization": true,
+    "vad": false,
+    "seed": "42 on fresh model initialization per corpus; continuous Torch RNG in CSV row order, preserved across resume",
+    "cudnn_benchmark": false,
+    "deterministic_algorithms": true,
+    "tf32": false,
+    "label": "clean_3072",
+    "trained_checkpoint_dir": "runs/heads_4096/clean/3072",
+    "trained_checkpoint": {
+      "config.yaml": "e3e5cfca68f9bb49f36c6bc10a3e52e0207f130e68fd3ee83aba082506b80118",
+      "avg_model.pt": "fd62dd1723b180ba85e55656cc1f3eefd6789eebb49018a930d6b111d1112b1b"
+    },
+    "frontend": {
+      "version": 1,
+      "fft_size": 512,
+      "analysis_window": 256,
+      "synthesis_window": 256,
+      "hop_length": 128,
+      "window": "periodic_hann",
+      "center": true,
+      "pad_mode": "reflect"
+    },
+    "frontend_policy_sha256": "1e2552629a8edadf2ffe26d83b735617dec8c1233e5e37a4d3e28edb57d5c577"
+  },
+  "signature": "8aee019cb4a6aa3f9c9de39f84b18384ddcb4d2b51aa7bb1f0859bd2309a09a9"
+}

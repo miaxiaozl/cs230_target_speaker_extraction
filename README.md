@@ -12,24 +12,13 @@ supervision and asymmetric analysis/synthesis windows can recover that quality.
 
 ## Current results
 
-The matched distillation pilot is complete. Teacher-assisted training slightly
-outperforms matched clean-only continued training, but **both worsen REAL-T
-recognition relative to the unchanged starting student**. Keep that starting
-checkpoint as our current student reference.
-
-| Model | Synthetic validation SI-SDR ↑ | REAL-T/AMI WER ↓ |
-|---|---:|---:|
-| Starting short-window student | 4.99 dB | **57.23%** |
-| Student +512 clean-only updates | 5.08 dB | 62.62% |
-| Student +512 teacher-assisted updates | 5.11 dB | 62.05% |
-| Frozen noncausal VoxCeleb BSRNN teacher | **16.84 dB** | **44.53%** |
-
-These use the same 500 synthetic mixtures / 1,000 targets and frozen 100-mixture
-English REAL-T/AMI panel. The teacher is an offline reference with different
-training history and architecture. It is not deployed with the student.
-[Teacher qualification](results/2026-11-09-voxceleb-teacher/README.md) and
-[matched distillation results](results/2026-11-09-distillation-pilot/README.md)
-include scores, curves, transcripts, audits and provenance.
+The symmetric 8 ms student scored **70.10%** full-DEV token error rate (TER).
+At 3,072 additional heads-only updates, clean-only training scored **70.03%**,
+waveform distillation scored **70.12%** (weight 0.10) and **70.15%** (0.25),
+and frozen-ASR feature distillation scored **70.09%**. Neither objective improved
+on its matched clean-only control in this single-seed comparison across 1,991 pairs.
+The next architectural comparison is asymmetric versus symmetric windowing at
+the same measured delay. [Checkpoint paths, matched controls and results](docs/SYMMETRIC_8MS_HANDOFF.md).
 
 Earlier results establish the baseline and lower-delay control:
 
@@ -48,14 +37,9 @@ Earlier results establish the baseline and lower-delay control:
   SI-SDR ranks the models differently.
   [Four-checkpoint comparison](results/2026-11-09-real-t-checkpoints/README.md).
 
-These are single-seed adaptation pilots, not converged training or a complete
-latency–quality curve. All training so far fine-tunes existing weights. The
-prepared pool has 5,000 training mixtures, but each 512-update pilot visits
-497 distinct mixtures; the distillation continuation replays those batches.
-Asymmetric windows, broader real-speech evaluation and the proposal's additional
-delay points remain pending. WER above is word-weighted English recognition
-error; full-DEV TER averages per-trial English WER and Mandarin CER and is not
-directly comparable.
+AMI panel WER pools English word errors. Official full-DEV TER averages per-trial
+English WER and Mandarin character error rate across five corpora. Reserved
+test and evaluation splits remain for final assessment.
 
 ## Run the first local check
 

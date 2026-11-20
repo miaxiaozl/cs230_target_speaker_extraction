@@ -1,0 +1,47 @@
+{
+  "mixtures": 500,
+  "paired_targets": 500,
+  "reference_words": 7434,
+  "models": {
+    "control": {
+      "errors": 207,
+      "wer_percent": 2.7845036319612593
+    },
+    "starting": {
+      "errors": 1716,
+      "wer_percent": 23.08313155770783,
+      "paired_mean_si_sdr_db": 4.766093421269312,
+      "all_mean_si_sdr_db": 4.993890142468712
+    },
+    "clean": {
+      "errors": 1750,
+      "wer_percent": 23.540489642184557,
+      "paired_mean_si_sdr_db": 4.836435836770907,
+      "all_mean_si_sdr_db": 5.0765039353699555
+    },
+    "distilled": {
+      "errors": 1743,
+      "wer_percent": 23.44632768361582,
+      "paired_mean_si_sdr_db": 4.8697454101987585,
+      "all_mean_si_sdr_db": 5.108185450491966
+    }
+  },
+  "clean_minus_starting": {
+    "edits": 34,
+    "fewer_edits_targets": 89,
+    "more_edits_targets": 103,
+    "tied": 308
+  },
+  "distilled_minus_starting": {
+    "edits": 27,
+    "fewer_edits_targets": 83,
+    "more_edits_targets": 102,
+    "tied": 315
+  },
+  "distilled_minus_clean": {
+    "edits": -7,
+    "fewer_edits_targets": 25,
+    "more_edits_targets": 20,
+    "tied": 455
+  }
+}

@@ -1,10 +1,17 @@
-# Experiment index — November 10, 2026
+# Experiment index — November 19, 2026
 
 Compact reports, scores, transcripts, curves and provenance are versioned here.
 Large audio/data archives and checkpoint files remain outside Git, locally and
 on persistent EC2 storage. Each report records the required paths and hashes.
 
-## Current comparison
+## Distillation follow-up
+
+- [Symmetric 8 ms control, training stages and next window comparison](../docs/SYMMETRIC_8MS_HANDOFF.md)
+- [Full-DEV per-corpus waveform comparison](full_dev_heads_3072/comparison.json)
+- [Teacher-correct AMI word recovery](ami_word_recovery_3072/summary.json)
+- [Frozen-ASR objective and evaluation](recognition_distillation/README.md)
+
+## November 10 comparison
 
 All rows use the same 500 synthetic validation mixtures / 1,000 targets and
 frozen 100-mixture English REAL-T/AMI panel. Higher SI-SDR and lower WER are

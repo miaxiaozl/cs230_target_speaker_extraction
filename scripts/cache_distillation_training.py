@@ -37,7 +37,7 @@ def seed(value):
     torch.use_deterministic_algorithms(True)
 
 
-def inputs(config,out,limit):
+def inputs(config,out,limit, fresh_lists=None):
     import numpy as np
     import torch
     import yaml
@@ -66,22 +66,24 @@ def inputs(config,out,limit):
     hook=core.spk_ft.encoder.register_forward_pre_hook(lambda _m,inputs:captured.update(features=inputs[0].detach().clone()))
     collect=build_collect_keys(yaml.safe_load((ROOT/config['train_cues']).read_text()),config['dataset_args'],BASE_COLLECT_KEYS)
     records=[]
-    for epoch in [1,2]:
-        dataset=Dataset('raw',str(ROOT/config['train_data']),config['dataset_args'],state='train',repeat_dataset=True,cues_yaml=str(ROOT/config['train_cues']))
+    for epoch in (fresh_lists or [1,2]):
+        train_list = fresh_lists[epoch] if fresh_lists else ROOT/config['train_data']
+        dataset=Dataset('raw',str(train_list),config['dataset_args'],state='train',repeat_dataset=not fresh_lists,cues_yaml=str(ROOT/config['train_cues']))
         dataset.set_epoch(epoch)
         loader=DataLoader(dataset,**config['dataloader_args'],collate_fn=partial(tse_collate_fn,collect_keys=collect),
                           generator=torch.Generator().manual_seed(4200+epoch),worker_init_fn=seed_worker)
         seed(4200+epoch)
         for index,batch in enumerate(loader):
             if index==limit:break
-            step=index+1;prior=previous[(epoch,step)]
+            step=index+1;prior=None if fresh_lists else previous[(epoch,step)]
             hashes={k:tensor_hash(batch[k]) for k in ['wav_mix','wav_target','audio_aux']}
-            assert batch['key']==prior['key'] and hashes==prior['tensor_sha256']
+            if prior: assert batch['key']==prior['key'] and hashes==prior['tensor_sha256']
             assert all(k in keys['train'] and k not in keys['dev']|keys['test'] for k in batch['key'])
             with torch.no_grad():
                 prediction=core(batch['wav_mix'].float().cuda(),[batch['audio_aux'].float().cuda()])
                 if isinstance(prediction,(tuple,list)):prediction=prediction[0]
-            features=captured['features'];assert tensor_hash(features)==prior['encoder_input_sha256']
+            features=captured['features']
+            if prior: assert tensor_hash(features)==prior['encoder_input_sha256']
             assert batch['wav_mix'].shape==(2,1,48000) and prediction.shape==batch['wav_target'].shape
             path=out/'inputs'/f'epoch{epoch}_{step:03d}.npz';path.parent.mkdir(exist_ok=True)
             np.savez_compressed(path,mix=batch['wav_mix'].numpy(),target=batch['wav_target'].numpy(),enrollment=batch['audio_aux'].numpy(),
@@ -89,6 +91,10 @@ def inputs(config,out,limit):
             records.append(dict(epoch=epoch,step=step,key=batch['key'],speakers=batch['spk'],tensor_sha256=hashes,
                                 encoder_input_sha256=tensor_hash(features),path=str(path.relative_to(ROOT)),sha256=sha(path)))
             if step%64==0:print('Cached training inputs',epoch,step,flush=True)
+    if fresh_lists:
+        observed = [r['key'][0] for r in records]
+        expected = {json.loads(line)['key'] for path in fresh_lists.values() for line in path.read_text().splitlines()}
+        assert len(observed) == len(set(observed)) == len(fresh_lists)*limit and set(observed)==expected
     hook.remove()
     assert all(torch.equal(v.detach().cpu(),before[k]) for k,v in core.state_dict().items())
     report=dict(complete=limit==256,rows=records,batches=len(records),targets=2*len(records),

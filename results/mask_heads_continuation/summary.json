@@ -1,0 +1,48 @@
+{
+  "starting": {
+    "errors": 2635,
+    "reference_words": 4604,
+    "deletions": 1028,
+    "insertions": 735,
+    "substitutions": 872,
+    "wer": 57.23284100781929,
+    "si_sdr_db": 4.993890284150839
+  },
+  "full_512": {
+    "errors": 2883,
+    "reference_words": 4604,
+    "deletions": 1363,
+    "insertions": 581,
+    "substitutions": 939,
+    "wer": 62.61946133796698,
+    "si_sdr_db": 5.076504146188498
+  },
+  "heads_256": {
+    "errors": 2655,
+    "reference_words": 4604,
+    "deletions": 1038,
+    "insertions": 730,
+    "substitutions": 887,
+    "wer": 57.66724587315378,
+    "si_sdr_db": 5.029432524263859
+  },
+  "full_256": {
+    "errors": 2867,
+    "reference_words": 4604,
+    "deletions": 1331,
+    "insertions": 612,
+    "substitutions": 924,
+    "wer": 62.27193744569939,
+    "si_sdr_db": 5.108932135522365
+  },
+  "heads_512": {
+    "errors": 2647,
+    "reference_words": 4604,
+    "deletions": 1031,
+    "insertions": 720,
+    "substitutions": 896,
+    "wer": 57.49348392701998,
+    "si_sdr_db": 5.02179992762208
+  },
+  "mask_head_elements": 11054084
+}
