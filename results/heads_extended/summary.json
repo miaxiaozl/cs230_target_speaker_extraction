@@ -1,0 +1,56 @@
+{
+  "original_8ms": {
+    "errors": 2635,
+    "reference_words": 4604,
+    "wer_percent": 57.23284100781929,
+    "delta_errors": 0,
+    "better": 0,
+    "worse": 0,
+    "tied": 100
+  },
+  "distilled_256": {
+    "errors": 2653,
+    "reference_words": 4604,
+    "wer_percent": 57.62380538662033,
+    "delta_errors": 18,
+    "better": 14,
+    "worse": 22,
+    "tied": 64
+  },
+  "clean_1024": {
+    "errors": 2632,
+    "reference_words": 4604,
+    "wer_percent": 57.16768027801911,
+    "delta_errors": -3,
+    "better": 21,
+    "worse": 23,
+    "tied": 56
+  },
+  "clean_2048": {
+    "errors": 2611,
+    "reference_words": 4604,
+    "wer_percent": 56.7115551694179,
+    "delta_errors": -24,
+    "better": 28,
+    "worse": 20,
+    "tied": 52
+  },
+  "distilled_1024": {
+    "errors": 2627,
+    "reference_words": 4604,
+    "wer_percent": 57.05907906168549,
+    "delta_errors": -8,
+    "better": 23,
+    "worse": 21,
+    "tied": 56
+  },
+  "distilled_2048": {
+    "errors": 2619,
+    "reference_words": 4604,
+    "wer_percent": 56.88531711555169,
+    "delta_errors": -16,
+    "better": 24,
+    "worse": 22,
+    "tied": 54
+  }
+}

@@ -1,6 +1,8 @@
-# Project handoff — November 10, 2026
+# Project handoff — November 19, 2026
 
-## Current decision
+Start with the [symmetric 8 ms control and distillation findings](SYMMETRIC_8MS_HANDOFF.md) for the asymmetric-window comparison. The sections below preserve the November 10 project snapshot.
+
+## November 10 decision
 
 Keep the existing short-window student as the REAL-T reference. The stronger
 VoxCeleb teacher qualified successfully, but waveform distillation only slightly

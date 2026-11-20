@@ -1,0 +1,7 @@
+# Distillation restricted to the short16 mask heads
+
+At the fixed 512-update endpoint, heads-only distillation made 2,634 word errors over 4,604 reference words on the 100-trial AMI development panel (57.211% corpus WER). Heads-only clean continuation made 2,647 (57.493%) and the unchanged starting student made 2,635 (57.233%). Against the starting student, 19 clips improved, 18 worsened and 63 tied. Mean trial WER slightly favors the starting student (64.109% vs 64.140%). This is a practical tie on a single seed and panel. Full multilingual DEV has not been evaluated for this checkpoint.
+
+The run reuses the clean-only heads continuation's initial short16 weights, 512 training examples/batches (two targets per batch), optimizer, schedule, and frozen backbone. The only objective change is the additional loss against the frozen teacher waveform with coefficient 0.25. The verifier checks both checkpoint hashes, that all altered tensors belong to the mask heads, and exact correspondence of actual training inputs, enrollment features, cached teacher targets and learning rates. It pairs all 100 trials by their original row, reference, enrollment embedding and output length.
+
+Use scripts/run_mask_heads_distilled.sh on the prepared EC2 checkout and scripts/summarize_mask_heads_distilled.py to verify the retained artifacts. The per-trial evaluation is results.json, the comparison is summary.json, and local checkpoint files and training traces are under runs/mask_heads_distilled.

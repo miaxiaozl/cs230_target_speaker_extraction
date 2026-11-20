@@ -1,0 +1,160 @@
+clip_grad: 5.0
+data_type: raw
+dataloader_args:
+  batch_size: 1
+  drop_last: true
+  num_workers: 2
+  pin_memory: true
+  prefetch_factor: 2
+dataset_args:
+  chunk_len: 48000
+  cue_processing:
+    audio:
+      noise_enroll_prob: 0
+      reverb_enroll_prob: 0
+  cues:
+    audio:
+      required: true
+      use: true
+  noise_lmdb_file: ./data/musan/lmdb
+  noise_prob: 0
+  resample_rate: 16000
+  sample_num_per_epoch: 256
+  shuffle: true
+  shuffle_args:
+    shuffle_size: 128
+  validation_whole_utterance: true
+enable_amp: false
+exp_dir: runs/mask_heads_distilled
+gpus:
+- 0
+log_batch_interval: 64
+loss: SISDR
+loss_args: {}
+model:
+  tse_model: TSE_BSRNN_SPK
+model_args:
+  tse_model:
+    frontend:
+      analysis_window: 256
+      fft_size: 512
+      hop_length: 128
+      synthesis_window: 256
+    separator:
+      causal: true
+      feature_dim: 128
+      nspk: 1
+      num_repeat: 6
+      sr: 16000
+      stride: 128
+      win: 512
+    speaker:
+      features:
+        context:
+          atten_dim: 128
+          embed_dim: 512
+          enabled: false
+          fusion": multiply
+          num_heads: 2
+          speaker_model: null
+        listen:
+          enabled: false
+          glue: 512
+        spkemb:
+          enabled: true
+          fusion: multiply
+          speaker_model: null
+        tfmap:
+          enabled: false
+          type: spec
+        usef:
+          approx_qk_dim: 512
+          enabled: false
+          n_head: 4
+          spec_dim: 2
+          t_ksize: 3
+      speaker_model:
+        fbank:
+          dither: 1.0
+          frame_length: 25
+          frame_shift: 10
+          num_mel_bins: 80
+          sample_rate: 16000
+        speaker_encoder:
+          freeze: true
+          model: ECAPA_TDNN_GLOB_c512
+          pretrained: null
+          spk_args:
+            embed_dim: 192
+            feat_dim: 80
+            pooling_func: ASTP
+model_init:
+  discriminator: null
+  spk_model: null
+  tse_model: null
+num_avg: 1
+num_epochs: 2
+optimizer:
+  tse_model: Adam
+optimizer_args:
+  tse_model:
+    lr: 1.0e-05
+    weight_decay: 0.0001
+pilot_protocol:
+  id: short16-mask-heads-distillation
+  batch_size_mixtures: 1
+  target_examples_per_batch: 2
+  epochs: 2
+  updates_per_epoch: 256
+  total_updates: 512
+  initial_lr: 1.0e-05
+  final_lr: 5.0e-06
+  train_crop_samples: 48000
+  training_epoch_seed: 4200+epoch
+  validation_seed: 1701
+  validation_mixtures: 500
+  encoder_policy: frozen parameters and BatchNorm statistics
+  gradient_clip: 5.0
+  initial_checkpoint_sha256:
+    avg_model.pt: 50edbfe0113e85764912fecadb2769ef2d3497bc68c7539383002b64d2bdf27a
+  initial_student: existing 512-update short16 final; both arms fresh Adam
+  teacher_checkpoint_sha256: 3d0502171eab31b7cf25835f35d1969b415bb95f2ac52e2c5e2a743ebd8f90e5
+  loss: negative SI-SDR(student,clean) + alpha * negative SI-SDR(student,frozen_teacher)
+  only_experiment_variable: teacher loss weight 0.25 versus 0 for matched heads-only
+    clean continuation
+  teacher_context: entire exact three-second training crop; bidirectional context
+    within crop
+  teacher_preprocessing: exact cached training-aligned student encoder-input fbank
+    features; teacher own encoder
+  teacher_cache: outputs/distillation_pilot_20261109
+  test_split_used: false
+  real_t_training_used: false
+  validation_uses_teacher_loss: false
+  checkpoint_selection: fixed final update512; no best-on-dev selection
+  retention: retain midpoint and final resumable checkpoints, locally and persistent
+    EC2
+save_epoch_interval: 1
+scheduler:
+  tse_model: ExponentialDecrease
+scheduler_args:
+  tse_model:
+    final_lr: 5.0e-06
+    initial_lr: 1.0e-05
+    num_epochs: 2
+    warm_from_zero: false
+    warm_up_epoch: 0
+seed: 42
+speaker_encoder_policy: frozen_parameters_and_eval_statistics
+train_cues: data/librimix_subset5000/train/cues.yaml
+train_data: data/librimix_subset5000/train/raw.list
+train_samples: data/librimix_subset5000/train/samples.jsonl
+val_cues: data/librimix_subset5000/dev/cues.yaml
+val_data: data/librimix_subset5000/dev/raw.list
+val_samples: data/librimix_subset5000/dev/samples.jsonl
+distillation:
+  alpha: 0.25
+  teacher_checkpoint_sha256: 3d0502171eab31b7cf25835f35d1969b415bb95f2ac52e2c5e2a743ebd8f90e5
+  cache_dir: outputs/distillation_pilot_20261109
+  objective: negative SI-SDR(student,clean) + alpha * negative SI-SDR(student,frozen_teacher)
+  training_only: true
+checkpoint: runs/mask_heads_distilled/models/checkpoint_1.pt

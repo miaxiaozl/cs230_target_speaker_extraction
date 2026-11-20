@@ -1,0 +1,30 @@
+{
+  "starting": {
+    "errors": 2635,
+    "words": 4604,
+    "wer_pct": 57.23284100781929
+  },
+  "clean": {
+    "errors": 2647,
+    "words": 4604,
+    "wer_pct": 57.49348392701998
+  },
+  "distilled": {
+    "errors": 2634,
+    "words": 4604,
+    "wer_pct": 57.21112076455256,
+    "synthetic_si_sdr_db": 5.03055081987381
+  },
+  "distilled_vs_starting": {
+    "better": 19,
+    "worse": 18,
+    "tied": 63,
+    "net_edits": -1
+  },
+  "distilled_vs_clean": {
+    "better": 9,
+    "worse": 4,
+    "tied": 87,
+    "net_edits": -13
+  }
+}

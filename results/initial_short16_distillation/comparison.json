@@ -1,0 +1,44 @@
+{
+  "previous_short16": {
+    "mean_trial_ter": 0.7010065555837846,
+    "per_corpus": {
+      "AISHELL-4": 0.568688513409648,
+      "AMI": 0.6337901818297722,
+      "AliMeeting": 0.6557580483230067,
+      "CHiME6": 0.8885291826373375,
+      "DipCo": 0.6341879362786397
+    }
+  },
+  "clean": {
+    "mean_trial_ter": 0.7215158832392181,
+    "per_corpus": {
+      "AISHELL-4": 0.6102430505633961,
+      "AMI": 0.6728738215403987,
+      "AliMeeting": 0.6916879201295215,
+      "CHiME6": 0.863187818814632,
+      "DipCo": 0.6661596857584798
+    }
+  },
+  "distilled": {
+    "mean_trial_ter": 0.7204505416861954,
+    "per_corpus": {
+      "AISHELL-4": 0.6054604468429763,
+      "AMI": 0.6719882902153252,
+      "AliMeeting": 0.688955262870975,
+      "CHiME6": 0.8657600788167852,
+      "DipCo": 0.662125782340912
+    }
+  },
+  "distilled_vs_clean": {
+    "ter_points": -0.10653415530226883,
+    "better": 415,
+    "worse": 296,
+    "tied": 1280
+  },
+  "distilled_vs_previous_short16": {
+    "ter_points": 1.9443986102410886,
+    "better": 668,
+    "worse": 1052,
+    "tied": 271
+  }
+}
