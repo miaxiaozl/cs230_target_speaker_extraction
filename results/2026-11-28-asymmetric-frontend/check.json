@@ -1,0 +1,98 @@
+{
+  "windows": {
+    "analysis_peak_index": 384,
+    "analysis_max": 1.0,
+    "synthesis_nonzero": [
+      257,
+      511
+    ],
+    "ola_steady_min": 0.9999999999999998,
+    "ola_steady_max": 1.0000000000000004,
+    "analysis_continuous_jump": 0.012269690237192845
+  },
+  "reconstruction": {
+    "noise_16000": {
+      "input": 16000,
+      "output": 16000,
+      "expected": 16000,
+      "max_abs_error_after_first_hop": 4.76837158203125e-07,
+      "first_hop_max_abs_error": 1.152360200881958
+    },
+    "noise_16077": {
+      "input": 16077,
+      "output": 16000,
+      "expected": 16000,
+      "max_abs_error_after_first_hop": 7.152557373046875e-07,
+      "first_hop_max_abs_error": 1.5880810022354126
+    },
+    "noise_48000": {
+      "input": 48000,
+      "output": 48000,
+      "expected": 48000,
+      "max_abs_error_after_first_hop": 7.152557373046875e-07,
+      "first_hop_max_abs_error": 0.9055147171020508
+    },
+    "speech_val000": {
+      "input": 48000,
+      "output": 48000,
+      "expected": 48000,
+      "max_abs_error_after_first_hop": 5.960464477539063e-08,
+      "first_hop_max_abs_error": 0.04821964353322983
+    }
+  },
+  "future_dependence": {
+    "released32": {
+      "threshold": 1e-06,
+      "perturbations": 10,
+      "earliest_change_before_perturbation_samples": 464,
+      "latest_change_before_perturbation_samples": 375,
+      "max_lookahead_ms": 29.0
+    },
+    "sym16": {
+      "threshold": 1e-06,
+      "perturbations": 10,
+      "earliest_change_before_perturbation_samples": 221,
+      "latest_change_before_perturbation_samples": 123,
+      "max_lookahead_ms": 13.8125
+    },
+    "asym": {
+      "threshold": 1e-06,
+      "perturbations": 10,
+      "earliest_change_before_perturbation_samples": 232,
+      "latest_change_before_perturbation_samples": 127,
+      "max_lookahead_ms": 14.5
+    }
+  },
+  "untrained_si_sdr": {
+    "released32": {
+      "train": {
+        "targets": 32,
+        "mean_si_sdr_db": 13.803
+      },
+      "val": {
+        "targets": 8,
+        "mean_si_sdr_db": 10.563
+      }
+    },
+    "sym16": {
+      "train": {
+        "targets": 32,
+        "mean_si_sdr_db": 0.239
+      },
+      "val": {
+        "targets": 8,
+        "mean_si_sdr_db": -0.224
+      }
+    },
+    "asym": {
+      "train": {
+        "targets": 32,
+        "mean_si_sdr_db": 3.968
+      },
+      "val": {
+        "targets": 8,
+        "mean_si_sdr_db": -0.303
+      }
+    }
+  }
+}
