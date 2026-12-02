@@ -37,6 +37,7 @@ def main():
     parser.add_argument('--checkpoint-dir',default='pretrained/spk_emb_causal_100')
     parser.add_argument('--checkpoint-sha256',help='Required pinned avg_model.pt hash for a trained checkpoint')
     parser.add_argument('--expected-window',type=int,choices=[256,384,512],default=512)
+    parser.add_argument('--frontend',choices=['symmetric','asymmetric'],default='symmetric',help='asymmetric: dual window, analysis 512 / synthesis 256')
     parser.add_argument('--label',default='released32')
     args=parser.parse_args()
     if args.asr_threads<1 or (args.limit_per_corpus is not None and args.limit_per_corpus<1):parser.error('Limits/threads must be positive')
@@ -72,7 +73,7 @@ def main():
         if sha(released/name)!=digest:raise RuntimeError('Checkpoint changed')
     checkpoint=ROOT/args.checkpoint_dir
     is_released=checkpoint.resolve()==released.resolve()
-    if is_released and (args.checkpoint_sha256 or args.expected_window!=512 or args.label!='released32'):
+    if is_released and (args.checkpoint_sha256 or args.expected_window!=512 or args.label!='released32' or args.frontend!='symmetric'):
         parser.error('Released checkpoint uses the default hash, window and label')
     if not is_released:
         if not args.checkpoint_sha256:parser.error('--checkpoint-sha256 is required for trained weights')
@@ -80,7 +81,10 @@ def main():
         from frontend_policy import load_project_extractor,frontend_settings
         probe=load_project_extractor(checkpoint)
         frontend=frontend_settings(probe.model)
-        if frontend['analysis_window']!=args.expected_window or frontend['synthesis_window']!=args.expected_window:
+        if args.frontend=='asymmetric':
+            if (frontend['window'],frontend['analysis_window'],frontend['synthesis_window'])!=('asymmetric_dual',512,256):
+                raise RuntimeError('Restored frontend is not the asymmetric dual window')
+        elif frontend['window']!='periodic_hann' or frontend['analysis_window']!=args.expected_window or frontend['synthesis_window']!=args.expected_window:
             raise RuntimeError('Restored active window does not match --expected-window')
         initial=torch.load(released/'avg_model.pt',map_location='cpu',weights_only=True)['models'][0]
         for key,value in probe.model.spk_ft.encoder.state_dict().items():
@@ -209,7 +213,7 @@ def main():
         matches_published_rounded3=complete and f"{overall['macro_ter']:.3f}"=='0.705',
         trials=trials,seconds=time.perf_counter()-started,source_commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
         label=args.label,
-        scope=('Unchanged model' if is_released else 'Trained project checkpoint '+args.label+' (window '+str(args.expected_window)+', fixed speaker encoder)')+', all official DEV pairs; TER only, no training. Corpus-wise official initialization/order with continuous saved RNG. Original PCM16 output retained losslessly as FLAC. Benchmarking off after constructor. Public release/tool versions may differ from original experiment.')
+        scope=('Unchanged model' if is_released else 'Trained project checkpoint '+args.label+' ('+('asymmetric window 512/256' if args.frontend=='asymmetric' else 'window '+str(args.expected_window))+', fixed speaker encoder)')+', all official DEV pairs; TER only, no training. Corpus-wise official initialization/order with continuous saved RNG. Original PCM16 output retained losslessly as FLAC. Benchmarking off after constructor. Public release/tool versions may differ from original experiment.')
     (out/'results.json').write_text(json.dumps(result,indent=2,allow_nan=False)+'\n')
     print(json.dumps({k:result[k] for k in ['complete','completed_trials','overall','per_corpus','per_language','published_target','difference_from_published','matches_published_rounded3','seconds']},indent=2),flush=True)
 

@@ -31,6 +31,7 @@ def main():
     parser.add_argument('--checkpoint-dir',default='pretrained/spk_emb_causal_100')
     parser.add_argument('--checkpoint-sha256',help='Required pinned weight hash for an adapted checkpoint')
     parser.add_argument('--expected-window',type=int,choices=[256,384,512],default=512)
+    parser.add_argument('--frontend',choices=['symmetric','asymmetric'],default='symmetric',help='asymmetric: dual window, analysis 512 / synthesis 256')
     parser.add_argument('--label',default='released32')
     parser.add_argument('--mixture-reference',help='Verified prior report supplying unchanged mixture ASR only')
     parser.add_argument('--limit',type=int,help='Positive debugging limit; never a completed 100-trial result')
@@ -89,6 +90,7 @@ def main():
         evaluator_source_sha256=sha(ROOT/'configs/evaluation_source.json'),
         script_sha256=sha(Path(__file__)), frontend_policy_sha256=code_sha256['frontend_policy.py'],
         label=args.label, expected_window=args.expected_window,
+        **({'frontend_type':'asymmetric_dual'} if args.frontend=='asymmetric' else {}),
         inference_source_sha256={name:sha(ROOT/'vendor'/name) for name in [
             'wesep-real-tse/wesep/cli/extractor.py',
             'real-tse-evaluation/utils/calculate_TER.py',
@@ -124,7 +126,11 @@ def main():
     pd.DataFrame(rows).to_csv(out/'ground_truth/AMI_meta.csv',index=False)
     extractor = wesep.load_model_local(str(checkpoint)) if is_released else load_project_extractor(checkpoint)
     frontend=frontend_settings(extractor.model)
-    if frontend['analysis_window']!=args.expected_window or frontend['synthesis_window']!=args.expected_window:
+    if args.frontend=='asymmetric':
+        # Asymmetric dual window (Mia Lapiere): analysis 512, synthesis 256.
+        if (frontend['window'],frontend['analysis_window'],frontend['synthesis_window'])!=('asymmetric_dual',512,256):
+            raise RuntimeError('Restored frontend is not the asymmetric dual window')
+    elif frontend['window']!='periodic_hann' or frontend['analysis_window']!=args.expected_window or frontend['synthesis_window']!=args.expected_window:
         raise RuntimeError('Restored active window does not match protocol')
     initial_state=torch.load(released/'avg_model.pt',map_location='cpu',weights_only=True)['models'][0]
     encoder_state=extractor.model.spk_ft.encoder.state_dict()
