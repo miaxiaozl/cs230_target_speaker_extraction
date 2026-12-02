@@ -17,10 +17,10 @@ import torch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / 'vendor/wesep-real-tse'), str(ROOT / 'scripts')]
-from asymmetric_frontend import (asymmetric_windows, AsymmetricSTFT,
-                                 AsymmetricISTFT, install_asymmetric_frontend)
+from asymmetric_frontend import (FFT_SIZE as N, HOP_LENGTH as H, asymmetric_windows,
+                                 AsymmetricSTFT, AsymmetricISTFT, install_asymmetric_frontend)
 
-N, H = 512, 128
+RECONSTRUCTION_ATOL = 2e-6
 
 
 def windows_check():
@@ -46,6 +46,8 @@ def reconstruction_check():
     signals['speech_val000'] = torch.from_numpy(speech).unsqueeze(0)
     for name, x in signals.items():
         y = istft(stft(x)[-1])
+        if not torch.isfinite(y).all():
+            raise RuntimeError(f'{name} reconstruction produced non-finite audio')
         n = y.shape[-1]
         err = (y - x[:, :n])[:, H:]  # first hop has single-frame coverage
         out[name] = dict(input=x.shape[-1], output=n, expected=(x.shape[-1] // H) * H,
@@ -79,21 +81,25 @@ def future_dependence(model, threshold=1e-6):
     model.spk_ft.spkemb.compute = lambda *a, **k: emb
     try:
         base = model(mix, enroll)[0, 0]
+        if not torch.isfinite(base).all():
+            raise RuntimeError('Unperturbed model output contains non-finite samples')
         waits = []
         for p in [20000 + k * 37 for k in range(8)] + [32000, 40001]:
             pert = mix.clone()
             pert[:, p:] += 0.5 * torch.randn(1, mix.shape[1] - p, generator=g)
             out = model(pert, enroll)[0, 0]
+            if not torch.isfinite(out).all():
+                raise RuntimeError(f'Perturbation at sample {p} produced non-finite audio')
             changed = ((out - base).abs() > threshold).nonzero()
-            first = int(changed.min()) if len(changed) else None
-            waits.append(None if first is None else p - first)
+            if changed.numel() == 0:
+                raise RuntimeError(f'No output changed above {threshold} after perturbing sample {p}')
+            waits.append(p - int(changed.min()))
     finally:
         model.spk_ft.spkemb.compute = original
-    valid = [w for w in waits if w is not None]
     return dict(threshold=threshold, perturbations=len(waits),
-                earliest_change_before_perturbation_samples=max(valid),
-                latest_change_before_perturbation_samples=min(valid),
-                max_lookahead_ms=max(valid) / 16)
+                earliest_change_before_perturbation_samples=max(waits),
+                latest_change_before_perturbation_samples=min(waits),
+                max_lookahead_ms=max(waits) / 16)
 
 
 def si_sdr(est, ref, eps=1e-8):
@@ -127,6 +133,23 @@ def untrained_quality(model):
     return result
 
 
+def validate_report(report):
+    windows = report['windows']
+    steady = (windows['ola_steady_min'], windows['ola_steady_max'])
+    if not all(abs(value - 1.0) <= 1e-12 for value in steady):
+        raise RuntimeError(f'Steady overlap-add must equal 1, observed range {steady}')
+    for name, result in report['reconstruction'].items():
+        if result['output'] != result['expected']:
+            raise RuntimeError(f'{name} reconstructed {result["output"]} samples, expected {result["expected"]}')
+        error = result['max_abs_error_after_first_hop']
+        if not error <= RECONSTRUCTION_ATOL:
+            raise RuntimeError(f'{name} reconstruction error {error} exceeds {RECONSTRUCTION_ATOL} after the first hop')
+    wait = report['future_dependence']['asym']['earliest_change_before_perturbation_samples']
+    limit = 2 * H - 1
+    if not wait <= limit:
+        raise RuntimeError(f'Asymmetric lookahead of {wait} samples exceeds the {limit}-sample bound')
+
+
 def main():
     torch.set_num_threads(4)
     report = dict(windows=windows_check(), reconstruction=reconstruction_check())
@@ -139,6 +162,7 @@ def main():
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(report, indent=2) + '\n')
     print(json.dumps(report, indent=2))
+    validate_report(report)
 
 
 if __name__ == '__main__':

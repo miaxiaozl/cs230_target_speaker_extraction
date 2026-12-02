@@ -27,7 +27,8 @@ hop 128 (8 ms) at 16 kHz; frame samples indexed oldest → newest:
   full 32 ms of input per frame.
 - Drop-in modules `AsymmetricSTFT` / `AsymmetricISTFT` keep the call signatures of
   the vendored STFT/iSTFT; `install_asymmetric_frontend(model)` swaps them in.
-  The vendored model is not modified.
+  This offline prototype accepts FFT 512 and hop 128. Project checkpointing and
+  `StreamingTSE` reject models with the asymmetric transforms installed.
 
 ## Results
 
@@ -89,4 +90,12 @@ Reproduce from the repository root (needs `pretrained/spk_emb_causal_100` and
 
 ```bash
 .venv/bin/python scripts/check_asymmetric_frontend.py
+```
+
+The script exits with an error if window overlap-add, reconstruction, or the
+asymmetric 255-sample lookahead bound fails. The regression tests below run
+without the pretrained checkpoint or speech data.
+
+```bash
+.venv/bin/python -m unittest discover -s tests -p test_asymmetric_frontend.py
 ```

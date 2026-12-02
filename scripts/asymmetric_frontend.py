@@ -28,11 +28,15 @@ import torch
 import torch.nn as nn
 
 
-def asymmetric_windows(n_fft=512, hop=128):
+FFT_SIZE = 512
+HOP_LENGTH = 128
+
+
+def asymmetric_windows(n_fft=FFT_SIZE, hop=HOP_LENGTH):
     """Return (analysis, synthesis) windows of length n_fft (float64)."""
+    if type(n_fft) is not int or type(hop) is not int or (n_fft, hop) != (FFT_SIZE, HOP_LENGTH):
+        raise ValueError('The asymmetric prototype requires FFT 512 and hop 128')
     n, m = n_fft, hop
-    if n % m or n < 2 * m:
-        raise ValueError('need n_fft a multiple of hop and at least 2*hop')
     rise = torch.hann_window(2 * (n - m), periodic=True, dtype=torch.float64)[: n - m].sqrt()
     product = torch.hann_window(2 * m, periodic=True, dtype=torch.float64)
     fall = product[m:].sqrt()
@@ -46,7 +50,9 @@ def asymmetric_windows(n_fft=512, hop=128):
 class AsymmetricSTFT(nn.Module):
     """Drop-in for wesep.modules.feature.speech.STFT with an asymmetric window."""
 
-    def __init__(self, n_fft=512, hop_length=128):
+    is_asymmetric_prototype = True
+
+    def __init__(self, n_fft=FFT_SIZE, hop_length=HOP_LENGTH):
         super().__init__()
         self.n_fft, self.hop_length, self.win_length = n_fft, hop_length, n_fft
         analysis, _ = asymmetric_windows(n_fft, hop_length)
@@ -69,7 +75,9 @@ class AsymmetricSTFT(nn.Module):
 class AsymmetricISTFT(nn.Module):
     """Drop-in for wesep.modules.feature.speech.iSTFT (complex input only)."""
 
-    def __init__(self, n_fft=512, hop_length=128):
+    is_asymmetric_prototype = True
+
+    def __init__(self, n_fft=FFT_SIZE, hop_length=HOP_LENGTH):
         super().__init__()
         self.n_fft, self.hop_length, self.win_length = n_fft, hop_length, n_fft
         analysis, synthesis = asymmetric_windows(n_fft, hop_length)
@@ -106,8 +114,8 @@ class AsymmetricISTFT(nn.Module):
         return signal
 
 
-def install_asymmetric_frontend(model, n_fft=512, hop=128):
-    """Swap the parameter-free transforms of a TSE_BSRNN_SPK in place."""
+def install_asymmetric_frontend(model, n_fft=FFT_SIZE, hop=HOP_LENGTH):
+    """Swap the parameter-free transforms in place for whole-file experiments."""
     model = getattr(model, 'module', model)
     sep = model.sep_model
     if (sep.win, sep.stride) != (n_fft, hop):

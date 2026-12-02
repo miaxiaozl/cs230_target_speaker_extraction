@@ -24,6 +24,9 @@ class AlignedWaveformLoss(torch.nn.Module):
 def frontend_settings(model):
     model = getattr(model, 'module', model)
     sep = model.sep_model
+    if (getattr(sep.stft, 'is_asymmetric_prototype', False)
+            or getattr(sep.istft, 'is_asymmetric_prototype', False)):
+        raise ValueError('Project checkpoints do not support the asymmetric frontend prototype')
     return dict(version=1, fft_size=sep.stft.n_fft,
                 analysis_window=sep.stft.win_length,
                 synthesis_window=sep.istft.win_length,
