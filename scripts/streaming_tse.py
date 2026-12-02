@@ -40,6 +40,9 @@ class StreamingTSE:
         if enabled != {"spkemb"}:
             raise ValueError(f"Unsupported speaker cues for streaming: {enabled}")
         sep = model.sep_model
+        if (getattr(sep.stft, "is_asymmetric_prototype", False)
+                or getattr(getattr(sep, "istft", None), "is_asymmetric_prototype", False)):
+            raise ValueError("StreamingTSE does not support the asymmetric frontend prototype")
         if any(block.band_rnn.bidirectional for block in sep.separator.separation):
             raise ValueError("Time-direction RNN is bidirectional; not causal")
         if model.training:
