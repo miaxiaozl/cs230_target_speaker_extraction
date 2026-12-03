@@ -1,0 +1,18 @@
+{
+  "split": "dev",
+  "signature": "3dbd2b06ed47c83a4cb78196470c213fe4206033f56e8643a50c1b94ed46592f",
+  "frontend": {
+    "version": 1,
+    "fft_size": 512,
+    "analysis_window": 512,
+    "synthesis_window": 256,
+    "hop_length": 128,
+    "window": "asymmetric_dual",
+    "center": true,
+    "pad_mode": "reflect"
+  },
+  "targets": 2,
+  "si_sdr_db": 10.21166744373011,
+  "mixture_si_sdr_db": -0.09748945134823975,
+  "improvement_db": 10.309156895078349
+}

@@ -1,0 +1,71 @@
+{
+  "eval1": {
+    "split": "EVAL1",
+    "revision": "39ca3b88ffd4ce6078c1d045a3e8711fa2bd2f17",
+    "expected_trials": 1930,
+    "language_counts": {
+      "en": 1632,
+      "zh": 298
+    },
+    "excluded_pairs": 70,
+    "audio_files": 753,
+    "audio_bytes": 396363916,
+    "manifest": "data/real_t_eval1/manifest.json",
+    "manifest_sha256": "fb03a6af98a36f228b04f77315154cea399e51410b0f405fe74a0ba4feb3ee75"
+  },
+  "eval2": {
+    "split": "EVAL2",
+    "revision": "39ca3b88ffd4ce6078c1d045a3e8711fa2bd2f17",
+    "expected_trials": 3000,
+    "language_counts": {
+      "zh": 1487,
+      "en": 1513
+    },
+    "excluded_pairs": 0,
+    "audio_files": 3099,
+    "audio_bytes": 1116973444,
+    "manifest": "data/real_t_eval2/manifest.json",
+    "manifest_sha256": "1e8895165002373f132b810ec7640e9c15786763204e7b5308a31b0052204354"
+  },
+  "librimix_test": {
+    "expected_mixtures": 500,
+    "expected_targets": 1000,
+    "audio_files": 1620,
+    "manifest": "data/librimix_subset5000/test_manifest.json",
+    "manifest_sha256": "73aaf073c3289ef581cfaaa0d53f44c1c9503eb60a757aca723324eb312e76c5",
+    "fixed_enrollment_sha256": "f0b4fecb0cc675a2b407351e4b27584efed37edc60cfcd55193213bec3812e08"
+  },
+  "dev_rehearsals": {
+    "real_t": {
+      "scored_trials": 2,
+      "official_evaluator_verified": true,
+      "results": "outputs/heldout_setup/real_t_dev_rehearsal/results.json"
+    },
+    "librimix": {
+      "scored_targets": 2,
+      "results": "outputs/heldout_setup/librimix_dev_rehearsal/summary.json"
+    }
+  },
+  "heldout_scoring_performed": false,
+  "trained_asymmetric_dev_rehearsal": {
+    "passed": true,
+    "checkpoint_sha256": "36e3a89a388870108a5fc05030c373246e1f6cba10843d2a67d1c0f88003e71e",
+    "checkpoint_config_sha256": "8a19b120e66b8e43c6d7e6c9a52d286077bbb8d588235cb414450c5a012633a8",
+    "frontend": {
+      "version": 1,
+      "fft_size": 512,
+      "analysis_window": 512,
+      "synthesis_window": 256,
+      "hop_length": 128,
+      "window": "asymmetric_dual",
+      "center": true,
+      "pad_mode": "reflect"
+    },
+    "gpu": "Tesla T4",
+    "real_t_trials": 2,
+    "official_ter_verified": true,
+    "libri_targets": 2,
+    "real_t_results": "outputs/heldout_setup/trained_asym16_dev/real_t_dev/results.json",
+    "libri_results": "outputs/heldout_setup/trained_asym16_dev/librimix_dev/summary.json"
+  }
+}

@@ -12,13 +12,19 @@ supervision and asymmetric analysis/synthesis windows can recover that quality.
 
 ## Current results
 
+The matched 8 ms held-out comparison is complete. The asymmetric model gained
+**1.33 dB** in Libri2Mix separation quality and lowered REAL-T token error by
+**0.13** and **0.40 percentage points** on EVAL1 and EVAL2, respectively.
+English error fell on both splits and Mandarin error rose on both. The
+per-trial records and verification instructions are in the
+[held-out report](results/2026-12-03-matched-8ms/README.md).
+
 The symmetric 8 ms student scored **70.10%** full-DEV token error rate (TER).
 At 3,072 additional heads-only updates, clean-only training scored **70.03%**,
 waveform distillation scored **70.12%** (weight 0.10) and **70.15%** (0.25),
 and frozen-ASR feature distillation scored **70.09%**. Neither objective improved
 on its matched clean-only control in this single-seed comparison across 1,991 pairs.
-The next architectural comparison is asymmetric versus symmetric windowing at
-the same measured delay. [Checkpoint paths, matched controls and results](docs/SYMMETRIC_8MS_HANDOFF.md).
+[Checkpoint paths, matched controls and distillation results](docs/SYMMETRIC_8MS_HANDOFF.md).
 
 Earlier results establish the baseline and lower-delay control:
 
@@ -38,8 +44,7 @@ Earlier results establish the baseline and lower-delay control:
   [Four-checkpoint comparison](results/2026-11-09-real-t-checkpoints/README.md).
 
 AMI panel WER pools English word errors. Official full-DEV TER averages per-trial
-English WER and Mandarin character error rate across five corpora. Reserved
-test and evaluation splits remain for final assessment.
+English WER and Mandarin character error rate across five corpora.
 
 ## Run the first local check
 

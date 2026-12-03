@@ -23,18 +23,26 @@ def main():
     parser.add_argument('--selection',default='configs/real_t_full_dev_selection.json')
     parser.add_argument('--destination',default='data/real_t_full_dev')
     parser.add_argument('--reuse',default='data/real_t_dev100')
+    parser.add_argument('--workers', type=int, default=4)
     args=parser.parse_args()
+    if args.workers < 1: parser.error('--workers must be positive')
     selection_path=ROOT/args.selection
     selection = json.loads(selection_path.read_text())
+    split = selection['split']
+    if split not in {'DEV', 'EVAL1', 'EVAL2'}:
+        parser.error(f'Unsupported REAL-T split: {split}')
+    source_root = 'REAL-T-' + split.lower()
     base = 'https://huggingface.co/datasets/REAL-TSE/REAL-T/resolve/' + selection['revision'] + '/'
     destination = ROOT / args.destination
     destination.mkdir(parents=True, exist_ok=True)
-    metadata_dir=destination/'DEV'
+    metadata_dir=destination/split
     metadata_dir.mkdir(exist_ok=True)
     for name,digest in selection['metadata_sha256'].items():
         path=metadata_dir/name
         if not path.exists():
-            response=requests.get(base+'REAL-T-dev/DEV/'+name,timeout=(20,90))
+            if split != 'DEV':
+                raise RuntimeError('Prepare the pinned held-out metadata first: '+str(path))
+            response=requests.get(base+source_root+'/'+split+'/'+name,timeout=(20,90))
             response.raise_for_status()
             if hashlib.sha256(response.content).hexdigest()!=digest:
                 raise RuntimeError('Published metadata checksum mismatch: '+name)
@@ -53,8 +61,8 @@ def main():
     paths = set()
     for trial in selection['trials']:
         row = trial['row']
-        paths.add('REAL-T-dev/mixtures/' + row['mixture_utterance'] + '.wav')
-        paths.add('REAL-T-dev/enrolment_speakers/' + row['enrolment_speakers_utterance'] + '.wav')
+        paths.add(source_root+'/mixtures/' + row['mixture_utterance'] + '.wav')
+        paths.add(source_root+'/enrolment_speakers/' + row['enrolment_speakers_utterance'] + '.wav')
 
     def fetch(source):
         path = destination / Path(source).parent.name / Path(source).name
@@ -87,7 +95,7 @@ def main():
         return dict(source_path=source, path=str(path.relative_to(ROOT)),
             sha256=digest, samples=info.frames, sample_rate=info.samplerate)
 
-    with ThreadPoolExecutor(max_workers=4) as pool:
+    with ThreadPoolExecutor(max_workers=args.workers) as pool:
         files = list(pool.map(fetch, sorted(paths)))
     manifest = dict(selection_sha256=sha(selection_path), selection=selection, files=files)
     manifest_path.write_text(json.dumps(manifest,indent=2)+'\n')

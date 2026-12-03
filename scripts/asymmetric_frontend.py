@@ -51,10 +51,16 @@ class AsymmetricSTFT(nn.Module):
     """Drop-in for wesep.modules.feature.speech.STFT with an asymmetric window."""
 
     is_asymmetric_prototype = True
+    window_type = 'asymmetric_dual'
+    # Set to True only by frontend_policy.configure_frontend, which records the
+    # window in checkpoint metadata (Mia Lapiere); hand-installed modules stay
+    # rejected by project checkpointing.
+    project_registered = False
 
     def __init__(self, n_fft=FFT_SIZE, hop_length=HOP_LENGTH):
         super().__init__()
         self.n_fft, self.hop_length, self.win_length = n_fft, hop_length, n_fft
+        self.active_length = n_fft  # nonzero analysis samples
         analysis, _ = asymmetric_windows(n_fft, hop_length)
         self.register_buffer('window', analysis.float(), persistent=False)
 
@@ -76,10 +82,13 @@ class AsymmetricISTFT(nn.Module):
     """Drop-in for wesep.modules.feature.speech.iSTFT (complex input only)."""
 
     is_asymmetric_prototype = True
+    window_type = 'asymmetric_dual'
+    project_registered = False
 
     def __init__(self, n_fft=FFT_SIZE, hop_length=HOP_LENGTH):
         super().__init__()
         self.n_fft, self.hop_length, self.win_length = n_fft, hop_length, n_fft
+        self.active_length = 2 * hop_length  # nonzero synthesis samples
         analysis, synthesis = asymmetric_windows(n_fft, hop_length)
         self.register_buffer('synthesis', synthesis.float(), persistent=False)
         self.register_buffer('product', (analysis * synthesis).float(), persistent=False)

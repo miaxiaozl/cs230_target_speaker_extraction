@@ -1,0 +1,64 @@
+{
+  "models": {
+    "short16": {
+      "kind": "symmetric",
+      "directory": "runs/matched_windows_20261109/short16",
+      "config_sha256": "26cf795b11e9ff5fc3352ddac346adb3827295640a39b6683f53255b8a09f23c",
+      "weights_sha256": "50edbfe0113e85764912fecadb2769ef2d3497bc68c7539383002b64d2bdf27a",
+      "frontend": [
+        "periodic_hann",
+        256,
+        256,
+        512,
+        128
+      ]
+    },
+    "asym16": {
+      "kind": "asymmetric",
+      "directory": "runs/asymmetric_20261202/asym16",
+      "config_sha256": "8a19b120e66b8e43c6d7e6c9a52d286077bbb8d588235cb414450c5a012633a8",
+      "weights_sha256": "36e3a89a388870108a5fc05030c373246e1f6cba10843d2a67d1c0f88003e71e",
+      "frontend": [
+        "asymmetric_dual",
+        512,
+        256,
+        512,
+        128
+      ]
+    }
+  },
+  "splits": {
+    "librimix": {
+      "manifest": "data/librimix_subset5000/test_manifest.json",
+      "sha256": "73aaf073c3289ef581cfaaa0d53f44c1c9503eb60a757aca723324eb312e76c5",
+      "audio_files": 1620,
+      "directory": "data/librimix_subset5000",
+      "count": 1000,
+      "enrollment_sha256": "f0b4fecb0cc675a2b407351e4b27584efed37edc60cfcd55193213bec3812e08"
+    },
+    "eval1": {
+      "directory": "data/real_t_eval1",
+      "manifest": "data/real_t_eval1/manifest.json",
+      "sha256": "fb03a6af98a36f228b04f77315154cea399e51410b0f405fe74a0ba4feb3ee75",
+      "audio_files": 753,
+      "count": 1930,
+      "revision": "39ca3b88ffd4ce6078c1d045a3e8711fa2bd2f17"
+    },
+    "eval2": {
+      "directory": "data/real_t_eval2",
+      "manifest": "data/real_t_eval2/manifest.json",
+      "sha256": "1e8895165002373f132b810ec7640e9c15786763204e7b5308a31b0052204354",
+      "audio_files": 3099,
+      "count": 3000,
+      "revision": "39ca3b88ffd4ce6078c1d045a3e8711fa2bd2f17"
+    }
+  },
+  "code": {
+    "scripts/evaluate_full_dev.py": "b02f301d095b511d109ed529024408dff27ba7b861cc2c72eee37f9b0f010eec",
+    "scripts/score_librimix_split.py": "26a0b85e33e900291e8531bbc75e9a97bffae90d2feb869efa22e5f1ed4d0ed4",
+    "scripts/frontend_policy.py": "04e79ca777a31d5def164fcc00aeb408a095a323107aeca63faadc3f10e6987f",
+    "scripts/asymmetric_frontend.py": "fbf33a131e7fa9e673d0fb39d444972aef2e34547995faa060e3e7312cc2f26f",
+    "scripts/score_local_example.py": "50210c880e35e4fc7343c032b7995650d6e99801208c3e7885da2f901e33f4ef",
+    "scripts/summarize_voxceleb_teacher.py": "563677eef8fe984ca81d145fd113f4c0d77284379fe48dabe3660bef970514d2"
+  }
+}

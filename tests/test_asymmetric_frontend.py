@@ -11,7 +11,9 @@ import torch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from asymmetric_frontend import AsymmetricISTFT, AsymmetricSTFT, install_asymmetric_frontend
 from check_asymmetric_frontend import RECONSTRUCTION_ATOL, validate_report, windows_check
-from frontend_policy import frontend_settings, save_project_checkpoint, validate_resume_frontend
+from frontend_policy import (
+    frontend_settings, save_project_checkpoint, validate_resume_frontend, validate_scoring_frontend,
+)
 from streaming_tse import StreamingTSE
 
 
@@ -58,6 +60,24 @@ class AsymmetricFrontendTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'Project checkpoints do not support the asymmetric'):
                 save_project_checkpoint([model], [], [], None, path)
             self.assertFalse(path.exists())
+
+    def test_scoring_requires_the_checkpoint_window_type(self):
+        symmetric = SimpleNamespace(n_fft=512, hop_length=128, win_length=256)
+        model = SimpleNamespace(sep_model=SimpleNamespace(
+            win=512, stride=128, stft=symmetric, istft=symmetric,
+        ))
+        validate_scoring_frontend(model, 'symmetric', 256)
+        with self.assertRaisesRegex(RuntimeError, 'Restored frontend differs'):
+            validate_scoring_frontend(model, 'asymmetric', 256)
+
+        install_asymmetric_frontend(model)
+        model.sep_model.stft.project_registered = True
+        model.sep_model.istft.project_registered = True
+        settings = validate_scoring_frontend(model, 'asymmetric', 512)
+        self.assertEqual((settings['window'], settings['analysis_window'], settings['synthesis_window']),
+                         ('asymmetric_dual', 512, 256))
+        with self.assertRaisesRegex(RuntimeError, 'Restored frontend differs'):
+            validate_scoring_frontend(model, 'symmetric', 256)
 
     def test_report_rejects_failed_reconstruction_and_excess_lookahead(self):
         reconstruction = {'output': 1024, 'expected': 1024, 'max_abs_error_after_first_hop': 0.0}

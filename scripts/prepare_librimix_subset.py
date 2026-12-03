@@ -1,4 +1,5 @@
 """Prepare official clean mixture subsets and leakage-checked custom enrollment cues."""
+import argparse
 import collections
 from concurrent.futures import ThreadPoolExecutor
 from copy import deepcopy
@@ -59,6 +60,9 @@ def make_config(output,config_path):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--split', choices=('dev', 'test'), help='Materialize just one evaluation split')
+    args = parser.parse_args()
     spec_path=ROOT/'configs/librimix_subset5000.json'
     spec=json.loads(spec_path.read_text());signature=sha(spec_path)
     metadata=ROOT/'data/librimix_source_metadata'
@@ -74,12 +78,13 @@ def main():
         selected[split]=rows
         ids={Path(r[f'source_{n}_path']).stem for r in rows for n in [1,2]}
         utterances[split]=ids;speakers[split]={uid.split('-')[0] for uid in ids}
-        if not (originals/conf['source_split']).is_dir():raise RuntimeError('Run download_librispeech.py first')
-        proof_path=originals.parent/(conf['source_split']+'.verified.json')
-        if not proof_path.exists():raise RuntimeError('Source archive extraction is not complete')
-        proof=json.loads(proof_path.read_text())
-        if proof['md5']!=ARCHIVES[conf['source_split']][0]:raise RuntimeError('Source archive proof mismatch')
-        archive_proofs.append(proof)
+        if args.split is None or args.split == split:
+            if not (originals/conf['source_split']).is_dir():raise RuntimeError('Run download_librispeech.py first')
+            proof_path=originals.parent/(conf['source_split']+'.verified.json')
+            if not proof_path.exists():raise RuntimeError('Source archive extraction is not complete')
+            proof=json.loads(proof_path.read_text())
+            if proof['md5']!=ARCHIVES[conf['source_split']][0]:raise RuntimeError('Source archive proof mismatch')
+            archive_proofs.append(proof)
         for r in rows:
             paths=[Path(r[f'source_{n}_path']) for n in [1,2]]
             if any(p.parts[0]!=conf['source_split'] for p in paths):raise RuntimeError('Incorrect native source split')
@@ -91,13 +96,15 @@ def main():
     if selection_path.exists() and json.loads(selection_path.read_text())!=selection:
         raise RuntimeError('Refusing to replace an existing dataset selection')
     selection_path.write_text(json.dumps(selection,indent=2)+'\n')
+    if args.split:
+        selected = {args.split: selected[args.split]}
     estimated=0
     for split,rows in selected.items():
         for row in rows:
             if (output/split/'records'/(row['mixture_ID']+'.json')).exists():continue
             frames=min(sf.info(originals/row[f'source_{i}_path']).frames for i in [1,2])
             estimated+=frames*6+3*44
-    estimated+=sum(len(s) for s in speakers.values())*spec['enrollment_pool_per_speaker']*spec['enrollment_max_seconds']*32000
+    estimated+=sum(len(speakers[split]) for split in selected)*spec['enrollment_pool_per_speaker']*spec['enrollment_max_seconds']*32000
     free=shutil.disk_usage(output).free
     print('Additional audio estimate',round(estimated/1e9,2),'GB; available',round(free/1e9,2),'GB',flush=True)
     if estimated+2*1024**3>free:raise RuntimeError('Insufficient space with 2 GiB reserve; use a larger data volume')
@@ -191,11 +198,13 @@ def main():
             data_files=[f for r in records for f in r['files']],
             max_quantized_sum_error=max(r['quantized_sum_max_error'] for r in records),
             enrollment_policy='random_pool' if split=='train' else 'fixed_per_mixture_target')
-    config_path=ROOT/'configs/baseline_finetune_libri5000.yaml'
-    make_config(output,config_path)
-    report['training_config_sha256']=sha(config_path)
+    if args.split is None:
+        config_path=ROOT/'configs/baseline_finetune_libri5000.yaml'
+        make_config(output,config_path)
+        report['training_config_sha256']=sha(config_path)
     report['complete']=True
-    tmp=output/'manifest.tmp';tmp.write_text(json.dumps(report,indent=2)+'\n');tmp.replace(output/'manifest.json')
+    manifest = output / (f'{args.split}_manifest.json' if args.split else 'manifest.json')
+    tmp=manifest.with_suffix('.tmp');tmp.write_text(json.dumps(report,indent=2)+'\n');tmp.replace(manifest)
     print(json.dumps({s:{k:v[k] for k in ['mixtures','speakers','seconds','enrollment_utterances']} for s,v in report['splits'].items()},indent=2),flush=True)
     print('READY; training was not started',flush=True)
 

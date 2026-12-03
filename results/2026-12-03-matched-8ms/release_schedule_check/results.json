@@ -1,0 +1,198 @@
+{
+  "sample_rate": 16000,
+  "block_samples": 128,
+  "tolerance": 3e-06,
+  "checks": {
+    "AMI development excerpt": [
+      {
+        "input_chunks": [
+          128
+        ],
+        "input_samples": [
+          128,
+          256,
+          384,
+          512,
+          640,
+          768,
+          896,
+          1024,
+          1152,
+          1197
+        ],
+        "output_blocks_released_at": [
+          256,
+          384,
+          512,
+          640,
+          768,
+          896,
+          1024,
+          1152
+        ],
+        "symmetric_whole_file_max_abs_error": 2.3283064365386963e-09,
+        "asymmetric_prefix_max_abs_error": 6.984919309616089e-10,
+        "samples_requiring_end_of_stream": 128
+      },
+      {
+        "input_chunks": [
+          37,
+          93,
+          111,
+          255
+        ],
+        "input_samples": [
+          37,
+          130,
+          241,
+          496,
+          533,
+          626,
+          737,
+          992,
+          1029,
+          1122,
+          1197
+        ],
+        "output_blocks_released_at": [
+          496,
+          496,
+          533,
+          737,
+          992,
+          992,
+          1029,
+          1197
+        ],
+        "symmetric_whole_file_max_abs_error": 2.561137080192566e-09,
+        "asymmetric_prefix_max_abs_error": 6.984919309616089e-10,
+        "samples_requiring_end_of_stream": 128
+      }
+    ],
+    "seeded noise": [
+      {
+        "input_chunks": [
+          128
+        ],
+        "input_samples": [
+          128,
+          256,
+          384,
+          512,
+          640,
+          768,
+          896,
+          1024,
+          1152,
+          1197
+        ],
+        "output_blocks_released_at": [
+          256,
+          384,
+          512,
+          640,
+          768,
+          896,
+          1024,
+          1152
+        ],
+        "symmetric_whole_file_max_abs_error": 1.6391277313232422e-07,
+        "asymmetric_prefix_max_abs_error": 5.960464477539063e-08,
+        "samples_requiring_end_of_stream": 128
+      },
+      {
+        "input_chunks": [
+          37,
+          93,
+          111,
+          255
+        ],
+        "input_samples": [
+          37,
+          130,
+          241,
+          496,
+          533,
+          626,
+          737,
+          992,
+          1029,
+          1122,
+          1197
+        ],
+        "output_blocks_released_at": [
+          496,
+          496,
+          533,
+          737,
+          992,
+          992,
+          1029,
+          1197
+        ],
+        "symmetric_whole_file_max_abs_error": 1.341104507446289e-07,
+        "asymmetric_prefix_max_abs_error": 5.960464477539063e-08,
+        "samples_requiring_end_of_stream": 128
+      }
+    ]
+  },
+  "first_32_block_arrivals": [
+    256,
+    384,
+    512,
+    640,
+    768,
+    896,
+    1024,
+    1152,
+    1280,
+    1408,
+    1536,
+    1664,
+    1792,
+    1920,
+    2048,
+    2176,
+    2304,
+    2432,
+    2560,
+    2688,
+    2816,
+    2944,
+    3072,
+    3200,
+    3328,
+    3456,
+    3584,
+    3712,
+    3840,
+    3968,
+    4096,
+    4224
+  ],
+  "last_required_sample_deltas": {
+    "symmetric_trained": [
+      2.4557113647460938e-05,
+      2.9221177101135254e-05,
+      8.83638858795166e-06,
+      2.5115907192230225e-05,
+      4.827976226806641e-06,
+      1.0505318641662598e-05
+    ],
+    "asymmetric_released_weights": [
+      0.0007773544639348984,
+      0.0006860382854938507,
+      0.0006372928619384766,
+      0.0028367191553115845,
+      0.0003407299518585205,
+      0.000610649585723877
+    ]
+  },
+  "asymmetric_repo_commit": "2686a647af792e416d7486dc316c79aff4fccafd",
+  "asymmetric_frontend_sha256": "fbf33a131e7fa9e673d0fb39d444972aef2e34547995faa060e3e7312cc2f26f",
+  "symmetric_checkpoint_sha256": "50edbfe0113e85764912fecadb2769ef2d3497bc68c7539383002b64d2bdf27a",
+  "asymmetric_checkpoint_sha256": "42b73219eefefcbba4b5da0dcb89dce292359c9f93b1a951c7b6d196da2155b3",
+  "mixture_sha256": "9e3b839a2cc7806eab46d25f9024ecc1daad705e355782b6f43b4158341cf310",
+  "enrollment_sha256": "d971b9f0d97d772f819e7fe7e253bb3226b2a8254ada4138e6bfee915d77be03",
+  "scope": "Symmetric streamer and asymmetric whole-file prefix replay; released weights in asymmetric arm; no wall-clock timing."
+}

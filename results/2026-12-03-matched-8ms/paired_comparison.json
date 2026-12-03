@@ -1,0 +1,116 @@
+{
+  "librimix": {
+    "targets": 1000,
+    "short16_si_sdr_db": 4.074836110081917,
+    "asym16_si_sdr_db": 5.408716126745776,
+    "asymmetric_gain_db": 1.3338800166638585
+  },
+  "eval1": {
+    "overall": {
+      "trials": 1930,
+      "short16_percent": 70.80389375101174,
+      "asym16_percent": 70.67290931955519,
+      "asymmetric_reduction_points": 0.13098443145654892,
+      "asym16_lower_error": 940,
+      "asym16_higher_error": 796
+    },
+    "per_language": {
+      "en": {
+        "trials": 1632,
+        "short16_percent": 73.69612501916201,
+        "asym16_percent": 72.46591780616528,
+        "asymmetric_reduction_points": 1.2302072129967256,
+        "asym16_lower_error": 829,
+        "asym16_higher_error": 633
+      },
+      "zh": {
+        "trials": 298,
+        "short16_percent": 54.9645600945646,
+        "asym16_percent": 60.85348029221404,
+        "asymmetric_reduction_points": -5.888920197649439,
+        "asym16_lower_error": 111,
+        "asym16_higher_error": 163
+      }
+    },
+    "per_corpus": {
+      "AMI": {
+        "trials": 878,
+        "short16_percent": 64.63646670483567,
+        "asym16_percent": 62.66645590971234,
+        "asymmetric_reduction_points": 1.9700107951233337,
+        "asym16_lower_error": 450,
+        "asym16_higher_error": 348
+      },
+      "AliMeeting": {
+        "trials": 298,
+        "short16_percent": 54.9645600945646,
+        "asym16_percent": 60.85348029221404,
+        "asymmetric_reduction_points": -5.888920197649439,
+        "asym16_lower_error": 111,
+        "asym16_higher_error": 163
+      },
+      "CHiME6": {
+        "trials": 528,
+        "short16_percent": 83.54393665926855,
+        "asym16_percent": 83.25916713059719,
+        "asymmetric_reduction_points": 0.2847695286713581,
+        "asym16_lower_error": 264,
+        "asym16_higher_error": 207
+      },
+      "DipCo": {
+        "trials": 226,
+        "short16_percent": 85.88521994837556,
+        "asym16_percent": 85.32030675211941,
+        "asymmetric_reduction_points": 0.5649131962561449,
+        "asym16_lower_error": 115,
+        "asym16_higher_error": 78
+      }
+    }
+  },
+  "eval2": {
+    "overall": {
+      "trials": 3000,
+      "short16_percent": 74.89724952908715,
+      "asym16_percent": 74.49993804081022,
+      "asymmetric_reduction_points": 0.3973114882769302,
+      "asym16_lower_error": 1413,
+      "asym16_higher_error": 1220
+    },
+    "per_language": {
+      "en": {
+        "trials": 1513,
+        "short16_percent": 80.811447966021,
+        "asym16_percent": 79.6900946573739,
+        "asymmetric_reduction_points": 1.1213533086470995,
+        "asym16_lower_error": 726,
+        "asym16_higher_error": 585
+      },
+      "zh": {
+        "trials": 1487,
+        "short16_percent": 68.87964210805089,
+        "asym16_percent": 69.21903221642498,
+        "asymmetric_reduction_points": -0.33939010837409356,
+        "asym16_lower_error": 687,
+        "asym16_higher_error": 635
+      }
+    },
+    "per_corpus": {
+      "unseen_CN": {
+        "trials": 1487,
+        "short16_percent": 68.87964210805089,
+        "asym16_percent": 69.21903221642498,
+        "asymmetric_reduction_points": -0.33939010837409356,
+        "asym16_lower_error": 687,
+        "asym16_higher_error": 635
+      },
+      "unseen_EN": {
+        "trials": 1513,
+        "short16_percent": 80.811447966021,
+        "asym16_percent": 79.6900946573739,
+        "asymmetric_reduction_points": 1.1213533086470995,
+        "asym16_lower_error": 726,
+        "asym16_higher_error": 585
+      }
+    }
+  }
+}

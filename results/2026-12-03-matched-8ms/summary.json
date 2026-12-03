@@ -1,0 +1,190 @@
+{
+  "librimix_short16": {
+    "targets": 1000,
+    "si_sdr_db": 4.074836110081917,
+    "mixture_si_sdr_db": 0.003956336501042254,
+    "improvement_db": 4.070879773580875
+  },
+  "librimix_asym16": {
+    "targets": 1000,
+    "si_sdr_db": 5.408716126745776,
+    "mixture_si_sdr_db": 0.003956336501042254,
+    "improvement_db": 5.404759790244733
+  },
+  "eval1_short16": {
+    "trials": 1930,
+    "official_evaluator_verified": true,
+    "overall": {
+      "trials": 1930,
+      "macro_ter": 0.7080389375101174,
+      "errors": 47929,
+      "reference_tokens": 81359
+    },
+    "per_language": {
+      "en": {
+        "trials": 1632,
+        "macro_ter": 0.7369612501916201,
+        "errors": 39219,
+        "reference_tokens": 62222
+      },
+      "zh": {
+        "trials": 298,
+        "macro_ter": 0.549645600945646,
+        "errors": 8710,
+        "reference_tokens": 19137
+      }
+    },
+    "per_corpus": {
+      "AMI": {
+        "trials": 878,
+        "macro_ter": 0.6463646670483567,
+        "errors": 19578,
+        "reference_tokens": 34667
+      },
+      "AliMeeting": {
+        "trials": 298,
+        "macro_ter": 0.549645600945646,
+        "errors": 8710,
+        "reference_tokens": 19137
+      },
+      "CHiME6": {
+        "trials": 528,
+        "macro_ter": 0.8354393665926855,
+        "errors": 13828,
+        "reference_tokens": 19858
+      },
+      "DipCo": {
+        "trials": 226,
+        "macro_ter": 0.8588521994837556,
+        "errors": 5813,
+        "reference_tokens": 7697
+      }
+    }
+  },
+  "eval1_asym16": {
+    "trials": 1930,
+    "official_evaluator_verified": true,
+    "overall": {
+      "trials": 1930,
+      "macro_ter": 0.7067290931955519,
+      "errors": 48164,
+      "reference_tokens": 81359
+    },
+    "per_language": {
+      "en": {
+        "trials": 1632,
+        "macro_ter": 0.7246591780616528,
+        "errors": 38504,
+        "reference_tokens": 62222
+      },
+      "zh": {
+        "trials": 298,
+        "macro_ter": 0.6085348029221403,
+        "errors": 9660,
+        "reference_tokens": 19137
+      }
+    },
+    "per_corpus": {
+      "AMI": {
+        "trials": 878,
+        "macro_ter": 0.6266645590971234,
+        "errors": 19176,
+        "reference_tokens": 34667
+      },
+      "AliMeeting": {
+        "trials": 298,
+        "macro_ter": 0.6085348029221403,
+        "errors": 9660,
+        "reference_tokens": 19137
+      },
+      "CHiME6": {
+        "trials": 528,
+        "macro_ter": 0.8325916713059719,
+        "errors": 13705,
+        "reference_tokens": 19858
+      },
+      "DipCo": {
+        "trials": 226,
+        "macro_ter": 0.8532030675211941,
+        "errors": 5623,
+        "reference_tokens": 7697
+      }
+    }
+  },
+  "eval2_short16": {
+    "trials": 3000,
+    "official_evaluator_verified": true,
+    "overall": {
+      "trials": 3000,
+      "macro_ter": 0.7489724952908715,
+      "errors": 80943,
+      "reference_tokens": 122547
+    },
+    "per_language": {
+      "en": {
+        "trials": 1513,
+        "macro_ter": 0.8081144796602101,
+        "errors": 33097,
+        "reference_tokens": 45299
+      },
+      "zh": {
+        "trials": 1487,
+        "macro_ter": 0.6887964210805089,
+        "errors": 47846,
+        "reference_tokens": 77248
+      }
+    },
+    "per_corpus": {
+      "unseen_CN": {
+        "trials": 1487,
+        "macro_ter": 0.6887964210805089,
+        "errors": 47846,
+        "reference_tokens": 77248
+      },
+      "unseen_EN": {
+        "trials": 1513,
+        "macro_ter": 0.8081144796602101,
+        "errors": 33097,
+        "reference_tokens": 45299
+      }
+    }
+  },
+  "eval2_asym16": {
+    "trials": 3000,
+    "official_evaluator_verified": true,
+    "overall": {
+      "trials": 3000,
+      "macro_ter": 0.7449993804081022,
+      "errors": 80146,
+      "reference_tokens": 122547
+    },
+    "per_language": {
+      "en": {
+        "trials": 1513,
+        "macro_ter": 0.7969009465737391,
+        "errors": 32316,
+        "reference_tokens": 45299
+      },
+      "zh": {
+        "trials": 1487,
+        "macro_ter": 0.6921903221642498,
+        "errors": 47830,
+        "reference_tokens": 77248
+      }
+    },
+    "per_corpus": {
+      "unseen_CN": {
+        "trials": 1487,
+        "macro_ter": 0.6921903221642498,
+        "errors": 47830,
+        "reference_tokens": 77248
+      },
+      "unseen_EN": {
+        "trials": 1513,
+        "macro_ter": 0.7969009465737391,
+        "errors": 32316,
+        "reference_tokens": 45299
+      }
+    }
+  }
+}

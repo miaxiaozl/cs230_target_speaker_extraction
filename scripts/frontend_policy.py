@@ -24,14 +24,37 @@ class AlignedWaveformLoss(torch.nn.Module):
 def frontend_settings(model):
     model = getattr(model, 'module', model)
     sep = model.sep_model
-    if (getattr(sep.stft, 'is_asymmetric_prototype', False)
-            or getattr(sep.istft, 'is_asymmetric_prototype', False)):
-        raise ValueError('Project checkpoints do not support the asymmetric frontend prototype')
+    prototype = [getattr(t, 'is_asymmetric_prototype', False) for t in (sep.stft, sep.istft)]
+    if any(prototype):
+        # Asymmetric dual windows are recorded only when installed through
+        # configure_frontend (Mia Lapiere); hand-installed prototypes stay rejected.
+        registered = all(getattr(t, 'project_registered', False) for t in (sep.stft, sep.istft))
+        if not (all(prototype) and registered):
+            raise ValueError('Project checkpoints do not support the asymmetric frontend prototype')
+        return dict(version=1, fft_size=sep.stft.n_fft,
+                    analysis_window=sep.stft.active_length,
+                    synthesis_window=sep.istft.active_length,
+                    hop_length=sep.stft.hop_length, window=sep.stft.window_type,
+                    center=True, pad_mode='reflect')
     return dict(version=1, fft_size=sep.stft.n_fft,
                 analysis_window=sep.stft.win_length,
                 synthesis_window=sep.istft.win_length,
                 hop_length=sep.stft.hop_length, window='periodic_hann',
                 center=True, pad_mode='reflect')
+
+
+def validate_scoring_frontend(model, kind, symmetric_window):
+    """Verify the scorer is using the window recorded for this model."""
+    settings = frontend_settings(model)
+    if kind == 'asymmetric':
+        expected = ('asymmetric_dual', 512, 256, 512, 128)
+    else:
+        expected = ('periodic_hann', symmetric_window, symmetric_window, 512, 128)
+    actual = tuple(settings[field] for field in
+                   ('window', 'analysis_window', 'synthesis_window', 'fft_size', 'hop_length'))
+    if actual != expected:
+        raise RuntimeError(f'Restored frontend differs from the scoring configuration: {settings}')
+    return settings
 
 
 def configure_frontend(model, settings=None):
@@ -41,19 +64,35 @@ def configure_frontend(model, settings=None):
     if settings is None:
         return frontend_settings(model)
     settings = dict(settings)
+    # Optional 'window': 'asymmetric_dual' selects the dual-window frontend
+    # (scripts/asymmetric_frontend.py); omitted means symmetric periodic Hann.
+    window = settings.pop('window', 'periodic_hann')
     expected_keys = {'fft_size', 'analysis_window', 'synthesis_window', 'hop_length'}
     if set(settings) != expected_keys:
-        raise ValueError('frontend requires exactly ' + str(sorted(expected_keys)))
+        raise ValueError('frontend requires exactly ' + str(sorted(expected_keys)) + ' plus optional window')
     if any(type(v) is not int for v in settings.values()):
         raise ValueError('Frontend dimensions must be integer sample counts')
     n, a, s, h = (settings[k] for k in ['fft_size','analysis_window','synthesis_window','hop_length'])
     if (n,h) != (sep.win,sep.stride):
         raise ValueError('FFT/hop must match separator.win/stride; active windows are separate')
-    if n != 512 or h != 128 or a != s or a not in (512,384,256):
-        raise ValueError('Validated frontend supports FFT512/hop128 and symmetric windows512/384/256')
     cues = {k for k,v in model.spk_configs['features'].items() if v.get('enabled')}
     if cues != {'spkemb'}:
         raise ValueError('Independent windows are validated only for the speaker-embedding model')
+    if window == 'asymmetric_dual':
+        if (n, h, a, s) != (512, 128, 512, 256):
+            raise ValueError('Validated asymmetric frontend is FFT512/hop128, analysis 512, synthesis 256')
+        import sys
+        here = str(Path(__file__).resolve().parent)
+        if here not in sys.path:
+            sys.path.insert(0, here)
+        from asymmetric_frontend import AsymmetricSTFT, AsymmetricISTFT
+        sep.stft, sep.istft = AsymmetricSTFT(n, h), AsymmetricISTFT(n, h)
+        sep.stft.project_registered = sep.istft.project_registered = True
+        return frontend_settings(model)
+    if window != 'periodic_hann':
+        raise ValueError('Unknown frontend window: ' + str(window))
+    if n != 512 or h != 128 or a != s or a not in (512,384,256):
+        raise ValueError('Validated frontend supports FFT512/hop128 and symmetric windows512/384/256')
     sep.stft = STFT(n,h,a)
     sep.istft = iSTFT(n,h,s)
     return frontend_settings(model)

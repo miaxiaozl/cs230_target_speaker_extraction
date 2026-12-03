@@ -1,8 +1,13 @@
-# Experiment index — November 19, 2026
+# Experiment index — December 3, 2026
 
 Compact reports, scores, transcripts, curves and provenance are versioned here.
 Large audio/data archives and checkpoint files remain outside Git, locally and
 on persistent EC2 storage. Each report records the required paths and hashes.
+
+## Final 8 ms comparison
+
+- [REAL-T EVAL1 and EVAL2, Libri2Mix TEST, and per-trial evidence](2026-12-03-matched-8ms/README.md)
+- [Mia Lapiere's matched asymmetric training and DEV evaluation](https://github.com/miaxiaozl/cs230_target_speaker_extraction/tree/67a3d05af24169d9f530fee118412859d1041624/results/2026-12-02-asymmetric-pilot)
 
 ## Distillation follow-up
 
