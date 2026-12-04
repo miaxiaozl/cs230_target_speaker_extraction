@@ -65,25 +65,22 @@ scales~\cite{xu2020spex}. These systems are typically trained and evaluated
 on synthetic mixtures. REAL-T instead evaluates on real meeting and
 dinner-party recordings~\cite{li25da_interspeech}, and the REAL-TSE challenge
 releases synthetic-data-trained baselines that leave high error on this
-data~\cite{wang2026slt2026realtsechallenge}. We start from its causal
-band-split recurrent network~\cite{luo2023music}, released in
-WeSep~\cite{wang24fa_interspeech,real_tse_wesep_baseline}.
+data~\cite{wang2026slt2026realtsechallenge}.
+We start from the REAL-TSE challenge's causal band-split recurrent neural
+network, released in WeSep~\cite{wang2026slt2026realtsechallenge,real_tse_wesep_baseline,wang24fa_interspeech,luo2023music}.
 
-\textbf{Low-delay processing and distillation.} An STFT system's algorithmic
-delay is tied to its window length, so shorter windows trade frequency
-resolution and context for delay. Low-delay analysis--synthesis designs
-decouple the two windows, keeping a long analysis window while a short
-synthesis window sets the output delay~\cite{mauler2007low}. Wang et al.\
-use such dual windows for neural STFT-domain speech enhancement at very low
-algorithmic latency~\cite{wang2023verylowlatency}, and low-latency
-enhancement has been designed specifically for hearing aids~\cite{ouyang2023multi}.
-Knowledge distillation trains a student to match a stronger
-teacher~\cite{hinton2015distilling}; here the teacher is offline and sees
-the whole training crop, while the student must stay causal. Our work
-differs from these studies in three ways: we change only the
+\textbf{Low-delay processing and distillation.}
+Prior low-delay speech enhancement used separate analysis and synthesis
+windows to preserve frequency resolution with a short output window~\cite{mauler2007low,ouyang2023multi}.
+Wang et al.\ use such dual windows for neural STFT-domain speech enhancement
+at very low algorithmic latency~\cite{wang2023verylowlatency}.
+We test this design change within a fixed target-speaker model and evaluate
+it on conversation recordings. We also test knowledge distillation, using
+the output of a stronger model as an additional training target~\cite{hinton2015distilling}.
+Here the teacher is offline and sees the whole training crop, while the
+student must stay causal. Unlike these studies, we change only the
 parameter-free frontend of a pretrained target-speaker model, so its released
-weights load unchanged; we evaluate on real conversations, including two
-held-out REAL-T splits; and we compare distillation and asymmetric windows
+weights load unchanged, and we compare distillation and asymmetric windows
 under matched data, update budget and measured delay.
 
 \section{Data and metrics}
