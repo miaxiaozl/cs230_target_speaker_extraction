@@ -1,0 +1,13 @@
+eval1 overall     n=1930  asym-sym -0.13 pp  95% CI [-1.00, +0.75]
+eval1 en          n=1632  asym-sym -1.23 pp  95% CI [-2.12, -0.29]
+eval1 zh          n=298   asym-sym +5.89 pp  95% CI [+3.15, +8.60]
+eval1 AMI         n=878   asym-sym -1.97 pp  95% CI [-3.10, -0.77]
+eval1 AliMeeting  n=298   asym-sym +5.89 pp  95% CI [+3.15, +8.60]
+eval1 CHiME6      n=528   asym-sym -0.28 pp  95% CI [-2.12, +1.63]
+eval1 DipCo       n=226   asym-sym -0.56 pp  95% CI [-2.68, +1.71]
+eval2 overall     n=3000  asym-sym -0.40 pp  95% CI [-1.08, +0.34]
+eval2 en          n=1513  asym-sym -1.12 pp  95% CI [-2.13, -0.04]
+eval2 zh          n=1487  asym-sym +0.34 pp  95% CI [-0.68, +1.35]
+eval2 unseen_CN   n=1487  asym-sym +0.34 pp  95% CI [-0.68, +1.35]
+eval2 unseen_EN   n=1513  asym-sym -1.12 pp  95% CI [-2.13, -0.04]
+librimix_test n=1000 asym-sym +1.33 dB  95% CI [+1.04, +1.62]  asym higher on 720/1000
