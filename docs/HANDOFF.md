@@ -1,6 +1,11 @@
 # Project handoff — November 19, 2026
 
-Start with the [symmetric 8 ms control and distillation findings](SYMMETRIC_8MS_HANDOFF.md) for the asymmetric-window comparison. The sections below preserve the November 10 project snapshot.
+This handoff preserves the November project snapshot. The matched asymmetric
+comparison, held-out scoring and symmetric laptop timing were completed in
+December. [Final review and archived scores](../results/2026-12-03-matched-8ms/README.md).
+
+The November 19 checkpoint selection and distillation follow-up are summarized
+in the [symmetric 8 ms control notes](SYMMETRIC_8MS_HANDOFF.md).
 
 ## November 10 decision
 
@@ -110,7 +115,7 @@ loading weights alone can silently retain the wrong window. Do not overwrite
 old run directories. Publication flags inside preserved provenance JSON describe
 state **at experiment completion**; Git history records subsequent publication.
 
-## Next decisions
+## Decisions open in November
 
 1. Diagnose the adaptation regression before longer training. Score SI-SDR and
    ASR WER on the **same synthetic clips**, with aligned target transcripts and

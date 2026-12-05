@@ -1,10 +1,19 @@
 # Reproduction guide
 
-Run commands from the repository root. Local inference/scoring was verified on
-an M2 MacBook Air with 16 GB RAM, Python 3.10.22 and four CPU threads. CUDA setup
-is separate: [AWS environment](AWS_GPU_SETUP.md), then trainer dependencies in
-[TINY_TRAINING.md](TINY_TRAINING.md). Read each experiment's prerequisites before
-launching; a fresh clone does not contain our trained checkpoints or raw caches.
+Run commands from the repository root. Local inference and scoring were
+verified on an M2 MacBook Air with 16 GB RAM and Python 3.10.22. For Linux CUDA,
+use the separate environment and trainer setup. [AWS environment](AWS_GPU_SETUP.md) · [Training dependencies](TINY_TRAINING.md).
+
+## Verify the final results without model assets
+
+```bash
+bash scripts/verify_heldout_results.sh
+```
+
+The command uses Python 3 and the checked-in scores and manifests to recompute
+the matched 8 ms comparison. It works in a fresh checkout. To rerun inference
+and scoring, stage both trained checkpoints and datasets using the pinned paths
+and hashes. [Archived evidence](../results/2026-12-03-matched-8ms/README.md) · [Held-out scoring setup](HELDOUT_EVALUATION.md).
 
 ## Local environment
 
@@ -113,6 +122,7 @@ source/config hashes and preprocessing decisions; the
 | Small English DEV pilot | [20 trials](DEV20_EVALUATION.md); inference/scoring assets above |
 | Fixed larger English panel | [100 distinct mixtures](DEV100_EVALUATION.md); frozen selection, AMI only |
 | Full official multilingual DEV | [Full-DEV TER](FULL_DEV_REPRODUCTION.md); all 1,991 pairs, English/Mandarin ASR, native extraction and corpus-wise RNG |
+| Full DEV checkpoint comparison | Recompute from archived scores with `python3 scripts/compare_full_dev_trained.py` |
 | Training data preparation | [Libri2Mix subset](LIBRIMIX_DATA.md); verified sources, custom enrollments, 5,000/500/500 train/dev/test |
 | Encoder training policy | [Frozen parameters and BatchNorm](TRAINING_POLICY.md); remains fixed across parent train/eval transitions |
 | Frontend feasibility | [Fixed-FFT investigation](FIXED_FFT_FEASIBILITY.md); framing, reconstruction, tensor compatibility and timing |
@@ -121,6 +131,8 @@ source/config hashes and preprocessing decisions; the
 | Adapted real-speech evaluation | [Four checkpoints](REAL_T_CHECKPOINT_COMPARISON.md); prior models, frozen 100-mixture panel and identical ASR/gain/enrollment policy |
 | Stronger teacher qualification | [VoxCeleb BSRNN](VOXCELEB_TEACHER_COMPARISON.md); public weights, pinned legacy code, saved student traces/caches and prior REAL-T audio |
 | Matched student continuation | [Distillation pilot](DISTILLATION_PILOT.md); identical starting short16, cached crops/features/teacher targets, clean-only versus clean+teacher loss |
+| Asymmetric training | [Training configs, commands and DEV results at the recorded revision](https://github.com/miaxiaozl/cs230_target_speaker_extraction/tree/67a3d05af24169d9f530fee118412859d1041624/results/2026-12-02-asymmetric-pilot) |
+| Final matched 8 ms scoring and timing | [REAL-T EVAL1/EVAL2, Libri2Mix TEST and laptop benchmark with pinned checkpoints and manifests](HELDOUT_EVALUATION.md) |
 
 Teacher download entry points:
 
@@ -151,4 +163,5 @@ are in `configs/evaluation_source.json`. The verified English path does not
 need them. Other CUDA/VAD paths require separate setup/validation. Full-DEV TER,
 word-weighted AMI WER and synthetic SI-SDR measure different quantities; do not
 compare them as interchangeable scores or use DEV/test audio for training.
-See the [handoff](HANDOFF.md) for the current reference and proposed next work.
+See the final comparison for measured outcomes and evaluation limits.
+[Matched 8 ms report](../results/2026-12-03-matched-8ms/README.md).

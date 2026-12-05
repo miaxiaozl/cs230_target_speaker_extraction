@@ -1,5 +1,8 @@
 # Asymmetric analysis/synthesis frontend — design checks, November 28, 2026
 
+These checks were run before asymmetric fine-tuning. The trained model and
+its later evaluations are documented in the [final 8 ms report](../2026-12-03-matched-8ms/README.md).
+
 Author: Mia Lapiere. First step of the asymmetric-window comparison in
 [the symmetric 8 ms handoff](../../docs/SYMMETRIC_8MS_HANDOFF.md). CPU-only checks
 on a laptop; **no training yet**. Code: [`scripts/asymmetric_frontend.py`](../../scripts/asymmetric_frontend.py),

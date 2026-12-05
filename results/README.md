@@ -1,12 +1,14 @@
-# Experiment index — December 3, 2026
+# Experiment index
 
-Compact reports, scores, transcripts, curves and provenance are versioned here.
-Large audio/data archives and checkpoint files remain outside Git, locally and
-on persistent EC2 storage. Each report records the required paths and hashes.
+This directory holds reports, scores, transcripts, plots and run provenance.
+The dated directories record what was measured at each stage. Model checkpoints
+and working datasets are stored on project storage. Each report identifies the
+assets it used.
 
 ## Final 8 ms comparison
 
 - [REAL-T EVAL1 and EVAL2, Libri2Mix TEST, and per-trial evidence](2026-12-03-matched-8ms/README.md)
+- [Laptop timing on symmetric models and the 8 ms deadline](2026-12-03-matched-8ms/laptop_timing_quiet/summary.json)
 - [Mia Lapiere's matched asymmetric training and DEV evaluation](https://github.com/miaxiaozl/cs230_target_speaker_extraction/tree/67a3d05af24169d9f530fee118412859d1041624/results/2026-12-02-asymmetric-pilot)
 
 ## Distillation follow-up
@@ -16,7 +18,7 @@ on persistent EC2 storage. Each report records the required paths and hashes.
 - [Teacher-correct AMI word recovery](ami_word_recovery_3072/summary.json)
 - [Frozen-ASR objective and evaluation](recognition_distillation/README.md)
 
-## November 10 comparison
+## Historical November 10 comparison
 
 All rows use the same 500 synthetic validation mixtures / 1,000 targets and
 frozen 100-mixture English REAL-T/AMI panel. Higher SI-SDR and lower WER are
@@ -58,12 +60,10 @@ window-minus-hop delay. Under 8 ms input pushes, measured sample waiting is
 Raw trained streaming/whole-file parity and released-prefix tests pass. These
 are not measurements of physical end-to-end latency or a completed quality curve.
 
-The results are single-seed, bounded fine-tuning experiments. The real panel
-covers four related AMI meeting families; development sets have been inspected.
-Synthetic SI-SDR and REAL-T WER rankings differ, so neither longer training nor
-a stronger teacher alone establishes a deployable improvement. Full-pool
-training, broader real-speech validation, asymmetric windows and extra delay
-points remain pending. See the [handoff](../docs/HANDOFF.md) for proposed controls.
+These November runs used one seed and bounded fine-tuning. The real panel
+covers four related AMI meeting families and was used during development.
+Synthetic SI-SDR and REAL-T WER ranked the models differently. The final
+comparison above extends the evaluation to held-out splits at 8 ms.
 
 ## Report directory
 
@@ -85,12 +85,13 @@ points remain pending. See the [handoff](../docs/HANDOFF.md) for proposed contro
 | [Four checkpoints on REAL-T](2026-11-09-real-t-checkpoints/README.md) | Matched 100-mixture WER; short-window aggregate gain with meeting dependence |
 | [VoxCeleb teacher qualification](2026-11-09-voxceleb-teacher/README.md) | Unchanged noncausal teacher versus short16 on matched 500-mixture SI-SDR and 100-trial WER |
 | [Matched distillation pilot](2026-11-09-distillation-pilot/README.md) | Same student/batches/512-update budget; small teacher-loss gain over control, both worse than starting REAL-T WER |
+| [Trained models on full DEV](2026-11-10-full-dev-trained/README.md) | Released and adapted checkpoints on the same 1,991 trials |
+| [Asymmetric frontend design checks](2026-11-28-asymmetric-frontend/README.md) | Reconstruction and input perturbation checks with released weights |
 
 ## Preserving the record
 
 Detailed per-run evidence is retained even when a later experiment changes the
 recommendation. Publication flags in provenance JSON describe the run's original
-completion state; subsequent publication is recorded in Git history. Runtime
-failures and source snapshots remain historical evidence. Current overviews
-are the root [README](../README.md) and [handoff](../docs/HANDOFF.md); exact
-commands are indexed in the [reproduction guide](../docs/REPRODUCE.md).
+completion state. Subsequent publication is recorded in Git history. Runtime
+failures, source snapshots and data-preparation records provide historical
+provenance. [Project overview](../README.md) · [Reproduction commands](../docs/REPRODUCE.md).

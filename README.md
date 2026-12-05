@@ -1,83 +1,97 @@
 # Target speaker extraction at low latency
 
-CS230 project by Mia Xiao and Mia Lapiere. We study how reducing a target
-speaker extractor's delay affects speech quality, and whether teacher
-supervision and asymmetric analysis/synthesis windows can recover that quality.
+CS230 project by Mia Xiao and Mia Lapiere. Given a mixture and an enrollment
+recording of one speaker, we try to extract that speaker's voice. We study how
+shorter delays affect separation and recognition, and whether asymmetric
+windows or teacher supervision recover quality.
 
 ## Start here
 
-- [Project handoff](docs/HANDOFF.md): current findings, limitations and next decisions.
-- [Reproduction guide](docs/REPRODUCE.md): environment setup and experiment commands.
-- [Experiment index](results/README.md): all completed reports and detailed evidence.
+- Read the final scores, per-trial evidence and checkpoint provenance. [Matched 8 ms evaluation](results/2026-12-03-matched-8ms/README.md).
+- Recompute the final comparison from the checked-in scores with Bash and
+  Python 3. This works from a fresh checkout without a GPU, model weights or
+  audio downloads.
 
-## Current results
+  ```bash
+  bash scripts/verify_heldout_results.sh
+  ```
 
-The matched 8 ms held-out comparison is complete. The asymmetric model gained
-**1.33 dB** in Libri2Mix separation quality and lowered REAL-T token error by
-**0.13** and **0.40 percentage points** on EVAL1 and EVAL2, respectively.
-English error fell on both splits and Mandarin error rose on both. The
-per-trial records and verification instructions are in the
-[held-out report](results/2026-12-03-matched-8ms/README.md).
+- Run inference, set up training or rerun scoring. [Reproduction guide](docs/REPRODUCE.md) · [Held-out evaluation protocol](docs/HELDOUT_EVALUATION.md).
+- Find earlier experiments and their raw evidence. [Experiment index](results/README.md).
 
-The symmetric 8 ms student scored **70.10%** full-DEV token error rate (TER).
-At 3,072 additional heads-only updates, clean-only training scored **70.03%**,
-waveform distillation scored **70.12%** (weight 0.10) and **70.15%** (0.25),
-and frozen-ASR feature distillation scored **70.09%**. Neither objective improved
-on its matched clean-only control in this single-seed comparison across 1,991 pairs.
-[Checkpoint paths, matched controls and distillation results](docs/SYMMETRIC_8MS_HANDOFF.md).
+## Final results
 
-Earlier results establish the baseline and lower-delay control:
+The symmetric and asymmetric models used the same training budget of 512
+updates, one seed and an 8 ms nominal delay. The symmetric model uses 16 ms
+analysis and synthesis windows. The asymmetric model uses 32 ms analysis and
+16 ms synthesis.
 
-- **Released baseline:** mean TER **0.69984** on all 1,991 official DEV pairs,
-  versus published **0.705**. This is a close approximate reproduction;
-  the remaining discrepancy is unresolved. [Full-DEV report](results/2026-11-09-full-dev/README.md).
-- **Shorter window:** reducing the active Hann window from 32 to 16 ms while
-  keeping FFT512 preserves pretrained tensor shapes. With an 8 ms hop, nominal
-  window-minus-hop delay falls from **24 to 8 ms**. Measured sample waiting
-  falls from **24–31.94 to 8–15.94 ms** under 8 ms input pushes, excluding
-  compute, audio I/O, startup and end-only flush.
-  [Window pilots](results/2026-11-09-matched-windows/README.md).
-- **Quality depends on the evaluation:** released32/adapted32/adapted16/lower-LR
-  adapted32 score **61.58/63.64/57.23/60.75% WER** on the frozen AMI panel.
-  The short-window gain is concentrated in one meeting family; synthetic
-  SI-SDR ranks the models differently.
-  [Four-checkpoint comparison](results/2026-11-09-real-t-checkpoints/README.md).
+| Held-out test | Trials or targets | Symmetric | Asymmetric | Asymmetric change |
+|---|---:|---:|---:|---:|
+| REAL-T EVAL1 mean token error rate ↓ | 1,930 | 70.80% | 70.67% | −0.13 percentage points |
+| REAL-T EVAL2 mean token error rate ↓ | 3,000 | 74.90% | 74.50% | −0.40 percentage points |
+| Libri2Mix TEST mean SI-SDR ↑ | 1,000 | 4.07 dB | 5.41 dB | +1.33 dB |
 
-AMI panel WER pools English word errors. Official full-DEV TER averages per-trial
-English WER and Mandarin character error rate across five corpora.
+REAL-T token error rate (TER) averages trial-level English word error and
+Mandarin character error. English error fell and Mandarin error rose on both
+splits. Differences use the unrounded scores. [Per-language and per-corpus results](results/2026-12-03-matched-8ms/paired_comparison.json).
+
+Under 8 ms input pushes, the symmetric 8 ms control waited 8–15.94 ms for
+the needed audio samples. In the recorded-audio timing check on an M2 MacBook
+Air, the tested symmetric streamers missed 99.2–99.6% of 8 ms processing
+deadlines. The trained asymmetric model was evaluated offline. [Timing records](results/2026-12-03-matched-8ms/laptop_timing_quiet/summary.json) · [Trained asymmetric delay check](https://github.com/miaxiaozl/cs230_target_speaker_extraction/blob/67a3d05af24169d9f530fee118412859d1041624/results/2026-12-02-asymmetric-pilot/trained_asym16_delay.json).
+
+On the 1,991 REAL-T DEV pairs, the released 24 ms baseline scored **69.98%**
+TER versus the published **70.50%**. The adapted symmetric 8 ms model scored
+**70.10%**. In a separate 3,072-update comparison, clean-only adaptation scored
+**70.03%**, waveform distillation **70.12–70.15%**, and frozen ASR feature
+distillation **70.09%**. [Baseline reproduction](results/2026-11-09-full-dev/README.md) · [Distillation and matched controls](docs/SYMMETRIC_8MS_HANDOFF.md).
 
 ## Run the first local check
 
-Follow the [reproduction guide](docs/REPRODUCE.md) to create the Python 3.10
-inference/scoring environment, then run from the repository root:
+Activate the Python 3.10 environment, then run from the repository root.
+[Local environment setup](docs/REPRODUCE.md#local-environment).
 
 ```bash
 python scripts/download_causal_checkpoint.py
 python scripts/download_first_example.py
 python scripts/run_local_example.py
-python vendor/real-tse-evaluation/utils/download_zipformer.py --only en --dest "$PWD/pretrained/asr"
-python scripts/score_local_example.py
 ```
 
-The initial example is a functional check, not a representative benchmark.
-For stateful raw-output streaming, run `python scripts/validate_streaming.py`.
-The offline example retains whole-file peak normalization; the streaming path
-must use raw output or past-only gain. See [AWS setup](docs/AWS_GPU_SETUP.md)
-for the separately verified CUDA environment and the reproduction guide for
-training prerequisites. Fast regression checks:
+This downloads the released checkpoint and one pinned REAL-T example, then
+writes the extracted audio to `outputs/first_local_baseline/extracted.wav`.
+That recording is a functional check. To score it, download the English ASR
+model and run the scorer. [Example and scoring commands](docs/REPRODUCE.md#first-extraction-and-quantitative-score).
+
+The full streaming check uses the same extraction assets and can take several
+minutes on a laptop. [Streaming validation](docs/REPRODUCE.md#future-dependence-and-streaming-validation).
+
+The unit tests use the installed Python dependencies and synthetic fixtures.
 
 ```bash
 python -m unittest discover -s tests -v
 ```
 
-## Repository and assets
+## Where to find the code
 
-`vendor/` contains pinned upstream code; `scripts/` contains our wrappers,
-training policies, streaming implementation and audits. `configs/` records
-selections and protocols, `docs/` explains reproduction, and `results/` stores
-compact evidence. Large datasets, model checkpoints, environments and working
-output remain outside Git. Each report records asset locations and hashes;
-a fresh clone does not include the trained student checkpoints.
+| Task | Entry points |
+|---|---|
+| Single example | [Extract the target](scripts/run_local_example.py) · [Score the extraction](scripts/score_local_example.py) |
+| Streaming and delay | [Original-window streamer](scripts/streaming_tse.py) · [Short-window streaming probe](scripts/probe_fixed_fft.py) · [Laptop timing](scripts/benchmark_laptop_streaming.py) |
+| Model windows and training | [Window configuration and checkpoint loading](scripts/frontend_policy.py) · [Asymmetric windows](scripts/asymmetric_frontend.py) · [Symmetric training entry point](scripts/train_with_frozen_encoder.py) · [Asymmetric training at its recorded revision](https://github.com/miaxiaozl/cs230_target_speaker_extraction/tree/67a3d05af24169d9f530fee118412859d1041624/results/2026-12-02-asymmetric-pilot) |
+| Full evaluation | [REAL-T scorer](scripts/evaluate_full_dev.py) · [Libri2Mix scorer](scripts/score_librimix_split.py) · [Pinned final run plan](results/2026-12-03-matched-8ms/plan.json) |
+| Evidence and history | [Experiment index](results/README.md) · [Reproduction protocols](docs/REPRODUCE.md) · [November project handoff](docs/HANDOFF.md) |
+
+`configs/` contains experiment settings and dataset selections. `results/`
+contains reports, per-trial records and historical run artifacts. `vendor/`
+contains the pinned upstream snapshots. Local inputs and outputs go in
+`data/`, `pretrained/`, `runs/` and `outputs/`.
+
+The released checkpoint is downloadable. The two trained checkpoints used
+for the final comparison require access to project storage. Their paths,
+configuration hashes and weight hashes are recorded in the final run plan.
+The archived results can be verified with the command above using the files
+in Git. [Final model and input manifest pins](results/2026-12-03-matched-8ms/plan.json).
 
 ## Upstream attribution
 

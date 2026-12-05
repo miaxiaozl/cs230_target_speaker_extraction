@@ -1,5 +1,9 @@
 # Symmetric 8 ms control for asymmetric windowing
 
+The matched asymmetric comparison used the original 512-update symmetric
+control and later completed both REAL-T evaluation splits and Libri2Mix TEST.
+[Final matched 8 ms results](../results/2026-12-03-matched-8ms/README.md).
+
 **November 19, 2026.** The symmetric student reduced nominal algorithmic delay from 24 to 8 ms with full-DEV TER close to the released baseline (70.10% versus 69.98%). A stronger offline teacher scored 44.53% WER on the same AMI panel where the student scored 57.23%. Neither waveform matching nor frozen-ASR feature matching gave a meaningful recognition gain over matched clean-only training. We are closing this distillation comparison and moving on to window design. [Released and adapted baselines](../results/2026-11-10-full-dev-trained/README.md) · [Teacher qualification](../results/2026-11-09-voxceleb-teacher/README.md)
 
 ## Which control to use
@@ -31,11 +35,20 @@ Full DEV averages per-trial TER on 1,991 pairs from five corpora. Clean-only gai
 
 The word analysis follows 645 reference-word occurrences where the teacher was right and the original student was wrong. Clean-only gained one net correct reference word and eliminated 27 net insertions. The ASR experiment replayed the same 1,024 updates from the clean 2,048 checkpoint, adding five times the cosine distance between frozen Whisper base.en encoder features on student and teacher audio. Independent Zipformer scoring found fewer recoveries and more losses than clean-only. The experiment covers one layer, coefficient and seed. [Word alignments](../results/ami_word_recovery_3072/summary.json) · [Recognition-aware protocol and scores](../results/recognition_distillation/README.md)
 
-## Next milestone work
+## November handoff and comparison scripts
 
-Prioritize the symmetric/asymmetric comparison at 8 ms. The proposed 4 and 16 ms quality–delay points, reserved Libri2Mix test and REAL-T evaluation splits, and final laptop deadline measurements remain open. Controlled noise/overlap experiments and reference-dependent intelligibility and target-absent metrics remain additional scope. The current DEV findings support using clean-only as the primary architectural control.
+The DEV findings supported using clean-only training for the primary 8 ms
+architectural control. The December report records that comparison along with
+the symmetric laptop timing checks. A complete 4/8/16/24 ms quality–delay
+curve and live-audio timing remain outside the evaluated scope.
 
-To inspect the recorded comparisons from a checkout, run the following from the repository root. Both commands use saved predictions and require only Python's standard library.
+The recorded CUDA launchers expect the prepared project environment, caches
+and parent checkpoints. The full-DEV launchers also use the separate scoring
+checkout from the November runs. [Initial short-window adaptation](../scripts/run_initial_short16_distillation.sh) · [Heads through 2,048 updates](../scripts/run_extended_heads.sh) · [Heads through 4,096 updates](../scripts/run_heads_4096.sh) · [Full-DEV heads scoring](../scripts/run_full_dev_heads_3072.sh) · [ASR feature continuation](../scripts/run_recognition_distillation.sh).
+
+To regenerate the comparison JSON in `results/` from the saved predictions,
+run these commands from the repository root. Both use only Python's standard
+library.
 
 ```bash
 python3 scripts/analyze_ami_word_recovery.py

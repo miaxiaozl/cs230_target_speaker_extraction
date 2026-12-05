@@ -2,6 +2,11 @@
 
 [Completed held-out comparison and archived per-trial scores](../results/2026-12-03-matched-8ms/README.md).
 
+Verify the published aggregates from a checkout with
+`bash scripts/verify_heldout_results.sh`. The remaining steps rerun scoring
+from audio. Activate the local Python environment for data preparation or the
+Linux CUDA environment for GPU scoring. [Environment setup](REPRODUCE.md#local-environment) · [CUDA setup](AWS_GPU_SETUP.md).
+
 Use DEV to choose a saved model and fix its settings. Keep the model weights
 and configuration fixed while scoring the reserved recordings. Report
 recognition on the official REAL-T splits and signal quality on the reserved
@@ -16,10 +21,10 @@ mixture and enrollment pair. Both released splits contain transcripts.
 [Dataset card and documented exclusions](https://huggingface.co/datasets/REAL-TSE/REAL-T).
 
 ```bash
-.venv/bin/python scripts/prepare_real_t_heldout.py
-.venv/bin/python scripts/download_real_t_full_dev.py \
+python scripts/prepare_real_t_heldout.py
+python scripts/download_real_t_full_dev.py \
   --selection data/real_t_eval1/selection.json --destination data/real_t_eval1
-.venv/bin/python scripts/download_real_t_full_dev.py \
+python scripts/download_real_t_full_dev.py \
   --selection data/real_t_eval2/selection.json --destination data/real_t_eval2
 ```
 
@@ -36,7 +41,7 @@ directory for the chosen model and repeat with EVAL2. Use `--device cuda` on
 the shared GPU host with the inputs and Zipformer weights staged there.
 
 ```bash
-.venv/bin/python scripts/evaluate_full_dev.py \
+python scripts/evaluate_full_dev.py \
   --device cuda \
   --selection data/real_t_eval1/selection.json --dataset-dir data/real_t_eval1 \
   --checkpoint-dir runs/matched_windows_20261109/short16 \
@@ -71,9 +76,9 @@ and fixed enrollment from different utterances by the same speaker. Use the
 archived selection and manifest to reproduce it locally.
 
 ```bash
-.venv/bin/python scripts/download_librimix_metadata.py
-.venv/bin/python scripts/download_librispeech.py --splits test-clean
-.venv/bin/python scripts/prepare_librimix_subset.py --split test
+python scripts/download_librimix_metadata.py
+python scripts/download_librispeech.py --splits test-clean
+python scripts/prepare_librimix_subset.py --split test
 ```
 
 Once the models are fixed, use the waveform scorer. It reports mean SI-SDR
@@ -82,11 +87,30 @@ checks inputs against the prepared manifest and saves both target scores for
 each completed mixture.
 
 ```bash
-.venv/bin/python scripts/score_librimix_split.py \
+python scripts/score_librimix_split.py \
   --split test --device cuda --checkpoint-dir runs/matched_windows_20261109/short16 \
   --checkpoint-sha256 50edbfe0113e85764912fecadb2769ef2d3497bc68c7539383002b64d2bdf27a \
   --expected-window 256 --output-dir outputs/heldout/librimix_short16
 ```
+
+## Replay the pinned six-run comparison
+
+Stage both checkpoint directories from project storage, including each
+`config.yaml` and `avg_model.pt`. The pinned runner checks source files,
+checkpoint hashes and every input file before scoring. The REAL-T scorer also
+needs the English and Mandarin Zipformer checkpoints. [Run plan](../results/2026-12-03-matched-8ms/plan.json).
+
+```bash
+python vendor/real-tse-evaluation/utils/download_zipformer.py --dest pretrained/asr
+report=results/2026-12-03-matched-8ms
+run_dir=outputs/heldout_full_matched_8ms
+mkdir -p "$run_dir"
+cp "$report/run.py" "$report/plan.json" "$run_dir/"
+python "$run_dir/run.py" --verify-only
+```
+
+Once verification passes on the CUDA host, run `python "$run_dir/run.py"` to
+score or resume the six jobs. The runner keeps its status and logs in `run_dir`.
 
 ## Laptop timing on DEV
 
@@ -100,7 +124,7 @@ Run after scoring and data preparation jobs finish so they do not compete
 with the timing process.
 
 ```bash
-.venv/bin/python scripts/benchmark_laptop_streaming.py \
+python scripts/benchmark_laptop_streaming.py \
   --repeats 1 --blocks 256 --output-dir outputs/laptop_streaming_quiet
 ```
 

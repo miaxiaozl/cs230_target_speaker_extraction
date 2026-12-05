@@ -60,3 +60,10 @@ Paired per-trial difference versus released32 (95% paired bootstrap CI,
 - `comparison.txt`: output of `scripts/compare_full_dev_trained.py`.
 - `run_three.sh`, `run_three.log`: exact commands and timings.
 - Extracted audio (FLAC) remains on EC2 under `~/fulldev_trained/outputs/`.
+
+Recompute the table and bootstrap intervals from the checked-in reports using
+Python 3. Run from the repository root.
+
+```bash
+python3 scripts/compare_full_dev_trained.py
+```

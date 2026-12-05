@@ -43,24 +43,15 @@ the official evaluator. [Exact scores and language/corpus breakdowns](paired_com
 
 ## Verify the comparison from a fresh checkout
 
-Run from the repository root with Python 3. The verification uses the downloaded
-records and pinned manifests, so there is no GPU or dataset download dependency.
+Run from the repository root with Bash and Python 3. The verification uses the
+checked-in records and pinned manifests and compares the recomputed JSON with
+the published aggregate.
 
 ```bash
-report="$PWD/results/2026-12-03-matched-8ms"
-audit_dir=$(mktemp -d)
-run_dir="$audit_dir/outputs/heldout_full_matched_8ms"
-mkdir -p "$run_dir"
-tar -xzf "$report/input_manifests.tar.gz" -C "$audit_dir"
-tar -xzf "$report/final_results.tar.gz" -C "$run_dir"
-cp "$report/summarize_matched.py" "$report/final_results.tar.gz" "$run_dir/"
-python3 "$run_dir/summarize_matched.py"
-cmp "$report/paired_comparison.json" "$run_dir/paired_comparison.json"
+bash scripts/verify_heldout_results.sh
 ```
 
 For a new scoring run, follow the [preparation and scoring guide](../../docs/HELDOUT_EVALUATION.md).
-The archived [EC2 runner](run.py) expects to find its [plan](plan.json) alongside
-it in `outputs/heldout_full_matched_8ms/`. Prepare the pinned datasets and model
-assets before using `--verify-only` or starting a run. The evaluation establishes
-offline quality at the matched design setting. End-to-end live latency and a
-complete 4/8/16/24 ms quality curve are outside this evaluation.
+The evaluation establishes offline quality at the matched design setting.
+End-to-end live latency and a complete 4/8/16/24 ms quality curve are outside
+this evaluation.
