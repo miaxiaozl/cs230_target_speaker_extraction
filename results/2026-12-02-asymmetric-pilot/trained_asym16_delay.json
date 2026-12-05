@@ -1,0 +1,22 @@
+{
+  "checkpoint_dir": "runs/asymmetric_20261202/asym16",
+  "frontend": {
+    "version": 1,
+    "fft_size": 512,
+    "analysis_window": 512,
+    "synthesis_window": 256,
+    "hop_length": 128,
+    "window": "asymmetric_dual",
+    "center": true,
+    "pad_mode": "reflect"
+  },
+  "future_dependence": {
+    "threshold": 1e-06,
+    "perturbations": 10,
+    "earliest_change_before_perturbation_samples": 231,
+    "latest_change_before_perturbation_samples": 127,
+    "max_lookahead_ms": 14.4375
+  },
+  "bound_samples": 255,
+  "passed": true
+}
